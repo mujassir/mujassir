@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support · RunCheck</title>
+  <meta name="description" content="Get help with RunCheck. How to report issues, contact the developer, and answers to common questions.">
+  <meta name="theme-color" content="#f2f2f7">
+  <link rel="canonical" href="https://mujassir.com/runcheck/support/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mujassir.com/runcheck/support/">
+  <meta property="og:title" content="RunCheck Support">
+  <meta property="og:description" content="Get help with RunCheck. Report issues and find answers to common questions.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=20261126c">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="/runcheck/">Run<span>Check</span></a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="/runcheck/">Home</a></li>
+          <li><a href="/runcheck/privacy/">Privacy</a></li>
+          <li><a href="/runcheck/support/" aria-current="page">Support</a></li>
+          <li>
+            <a class="btn btn--primary btn--sm" href="https://apps.apple.com/kr/app/runcheck-walk-run-stats/id6838771772?l=en-GB" target="_blank" rel="noopener noreferrer">
+              <svg class="apple-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+              App Store
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="privacy-page">
+    <h1>Support</h1>
+    <p class="updated">Last updated: November 29, 2026</p>
+
+    <p>Need help with RunCheck? This page covers how to get support, how to report a problem, and answers to a few common questions.</p>
+
+    <h2>How to get help</h2>
+    <p>The fastest way to reach the developer is to open an issue on GitHub. Describe what you expected, what happened instead, and which iPhone and iOS version you are on. Screenshots help when something looks wrong on a screen.</p>
+    <p>Open an issue at <a href="https://github.com/mujassir/ios-fitness-app/issues" target="_blank" rel="noopener noreferrer">github.com/mujassir/ios-fitness-app/issues</a>.</p>
+
+    <h2>How to report issues</h2>
+    <ul>
+      <li>Bugs — unexpected behavior, crashes, or incorrect stats.</li>
+      <li>Feature ideas — something you wish RunCheck did.</li>
+      <li>Privacy questions — see the <a href="/runcheck/privacy/">privacy policy</a>, or open an issue if something is unclear.</li>
+    </ul>
+    <p>Please do not include Health data or other personal information in an issue. RunCheck keeps your data on your iPhone; support does not need your Health records to investigate most problems.</p>
+
+    <h2>Contact</h2>
+    <p>Questions, bug reports, and feedback: <a href="https://github.com/mujassir/ios-fitness-app/issues" target="_blank" rel="noopener noreferrer">github.com/mujassir/ios-fitness-app/issues</a>.</p>
+
+    <h2>FAQ</h2>
+    <p><strong>Why is my data missing or incomplete?</strong><br>
+    RunCheck only reads what you allow in Apple Health. Open the Health app → your profile → Apps → RunCheck, and check that the categories you care about are turned on. If Health itself has no steps or workouts for a day, RunCheck will show nothing for that day.</p>
+
+    <p><strong>Does RunCheck upload my Health data?</strong><br>
+    No. Your Health data stays on your iPhone. Details are in the <a href="/runcheck/privacy/">privacy policy</a>.</p>
+
+    <p><strong>Is RunCheck free?</strong><br>
+    Yes. It is free on the App Store, with no accounts, ads, or in-app purchases.</p>
+
+    <p><strong>Which devices does it support?</strong><br>
+    iPhone, iOS 18 and later. It uses the Health data already on your phone.</p>
+
+    <p style="margin-top: 2.5rem;">
+      <a class="btn btn--ghost" href="/runcheck/">← Back to RunCheck</a>
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p>© 2026 Mujassir Nasir · RunCheck</p>
+      <p>
+        <a href="/runcheck/">Home</a>
+        ·
+        <a href="/runcheck/privacy/">Privacy</a>
+        ·
+        <a href="https://apps.apple.com/kr/app/runcheck-walk-run-stats/id6838771772?l=en-GB" target="_blank" rel="noopener noreferrer">App Store</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    const header = document.getElementById("site-header");
+    const onScroll = () => header.classList.toggle("is-scrolled", window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+  </script>
+</body>
+</html>
