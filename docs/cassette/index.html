@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261126d">
+  <link rel="stylesheet" href="styles.css?v=20261129cp2">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -163,7 +163,7 @@
         </div>
       </article>
 
-      <article class="showcase reveal" id="carplay">
+      <article class="showcase showcase--carplay reveal" id="carplay">
         <div class="showcase__copy">
           <p class="showcase__label" style="--tab: var(--accent)">CarPlay</p>
           <h3>Built for the dash</h3>
@@ -174,53 +174,78 @@
             <li>Ask Siri: “Play Road Trip in Cassette” or “Shuffle Cassette” — even with the app closed. Also in Shortcuts and Spotlight.</li>
           </ul>
         </div>
-        <div class="showcase__media">
-          <div class="carplay" role="img" aria-label="CarPlay Library showing music folders">
+        <div class="showcase__media carplay-pair" aria-label="CarPlay song list and Now Playing on iPad landscape">
+          <div class="carplay" role="img" aria-label="CarPlay song list for Favorites">
             <div class="carplay__bezel">
-              <div class="carplay__screen">
+              <div class="carplay__screen carplay__screen--list">
                 <header class="carplay__bar">
+                  <span class="carplay__back" aria-hidden="true">‹</span>
+                  <span class="carplay__title">Favorites</span>
                   <span class="carplay__app">Cassette</span>
-                  <span class="carplay__title">Library</span>
                 </header>
                 <ul class="carplay__list">
                   <li>
-                    <span class="carplay__icon" aria-hidden="true"></span>
+                    <span class="carplay__thumb carplay__thumb--a" aria-hidden="true"></span>
                     <span>
-                      <strong>Road Trip</strong>
-                      <small>24 songs</small>
-                    </span>
-                  </li>
-                  <li>
-                    <span class="carplay__icon" aria-hidden="true"></span>
-                    <span>
-                      <strong>Morning Mix</strong>
-                      <small>18 songs</small>
+                      <strong>Windows Down</strong>
+                      <small>Coastline · Road Trip</small>
                     </span>
                   </li>
                   <li class="is-active">
-                    <span class="carplay__icon" aria-hidden="true"></span>
+                    <span class="carplay__thumb carplay__thumb--b" aria-hidden="true"></span>
                     <span>
-                      <strong>Favorites</strong>
-                      <small>Now Playing</small>
+                      <strong>Night Drive</strong>
+                      <small>Kite Line · Favorites</small>
                     </span>
                   </li>
                   <li>
-                    <span class="carplay__icon" aria-hidden="true"></span>
+                    <span class="carplay__thumb carplay__thumb--c" aria-hidden="true"></span>
                     <span>
-                      <strong>Focus</strong>
-                      <small>12 songs</small>
+                      <strong>Soft Static</strong>
+                      <small>Amber Room · Focus</small>
+                    </span>
+                  </li>
+                  <li>
+                    <span class="carplay__thumb carplay__thumb--d" aria-hidden="true"></span>
+                    <span>
+                      <strong>Golden Hour</strong>
+                      <small>Field Notes · Morning Mix</small>
                     </span>
                   </li>
                 </ul>
-                <footer class="carplay__now">
-                  <div class="carplay__art" aria-hidden="true"></div>
-                  <div>
-                    <strong>Windows Down</strong>
-                    <small>Favorites</small>
-                  </div>
-                </footer>
               </div>
             </div>
+            <p class="carplay__caption">Song list</p>
+          </div>
+
+          <div class="carplay" role="img" aria-label="CarPlay Now Playing with artwork and playback controls">
+            <div class="carplay__bezel">
+              <div class="carplay__screen carplay__screen--play">
+                <header class="carplay__bar carplay__bar--play">
+                  <span class="carplay__app">Cassette</span>
+                  <span class="carplay__title">Now Playing</span>
+                </header>
+                <div class="carplay__playbody">
+                  <div class="carplay__cover" aria-hidden="true"></div>
+                  <div class="carplay__meta">
+                    <strong>Night Drive</strong>
+                    <small>Kite Line</small>
+                  </div>
+                  <div class="carplay__controls" aria-hidden="true">
+                    <span class="carplay__ctrl carplay__ctrl--prev" title="Previous">
+                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 6h2.2v12H6V6zm3.4 6 8.6 5.5V6.5L9.4 12z"/></svg>
+                    </span>
+                    <span class="carplay__ctrl carplay__ctrl--play" title="Play">
+                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5L8 5.5z"/></svg>
+                    </span>
+                    <span class="carplay__ctrl carplay__ctrl--next" title="Next">
+                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M15.8 6H18v12h-2.2V6zM6 17.5 14.6 12 6 6.5v11z"/></svg>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="carplay__caption">Song play</p>
           </div>
         </div>
       </article>
