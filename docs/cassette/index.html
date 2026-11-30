@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261129cp2">
+  <link rel="stylesheet" href="styles.css?v=20261201fav">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -67,6 +67,7 @@
         </div>
         <div class="hero__meta" aria-label="Highlights">
           <span class="chip">Your files, your device</span>
+          <span class="chip">Favorites</span>
           <span class="chip">CarPlay</span>
           <span class="chip">Free · iPhone &amp; iPad</span>
         </div>
@@ -97,6 +98,7 @@
           <h3>Now Playing</h3>
           <p>Large artwork, seek bar, shuffle and repeat — with Lock Screen and Control Center controls, including scrubbing. Audio keeps going in the background and with the screen locked.</p>
           <ul>
+            <li>Tap the heart to save a song to Favorites.</li>
             <li>Shuffle, repeat one and repeat all.</li>
             <li>Plays straight through a folder and wraps from the top.</li>
             <li>Picks up where you left off next time.</li>
@@ -145,7 +147,26 @@
         </div>
       </article>
 
-      <article class="showcase showcase--flip reveal" id="search">
+      <article class="showcase showcase--flip reveal" id="favorites">
+        <div class="showcase__copy">
+          <p class="showcase__label" style="--tab: #c62828">Favorites</p>
+          <h3>Save the ones you love</h3>
+          <p>Tap the heart on any song — in a folder or on Now Playing — and play them all from Favorites. Your favorites stay on device with the rest of your library.</p>
+          <ul>
+            <li>Heart a track from the song list or Now Playing.</li>
+            <li>Open Favorites from the library when it has songs.</li>
+            <li>Play the whole list, or jump in at any track.</li>
+            <li>Also available as a CarPlay tab.</li>
+          </ul>
+        </div>
+        <div class="showcase__media">
+          <div class="phone">
+            <img src="screenshots/05-favorites.png" alt="Cassette Favorites list with hearted songs and music-note artwork" width="1320" height="2868" loading="lazy">
+          </div>
+        </div>
+      </article>
+
+      <article class="showcase reveal" id="search">
         <div class="showcase__copy">
           <p class="showcase__label" style="--tab: #e85a1c">Search</p>
           <h3>Find any song</h3>
