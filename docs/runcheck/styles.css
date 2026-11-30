@@ -185,7 +185,7 @@ a {
   margin: 0 auto;
   padding: 2.5rem 1.25rem 3.5rem;
   display: grid;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: minmax(0, 1fr) auto;
   gap: 2.5rem;
   align-items: center;
   min-height: min(88vh, 860px);
@@ -193,6 +193,9 @@ a {
 
 .hero__copy {
   max-width: 34rem;
+  min-width: 0;
+  /* Lets the title scale to the copy column so it never runs under the phones. */
+  container-type: inline-size;
 }
 
 .hero__eyebrow {
@@ -212,6 +215,8 @@ a {
   font-family: var(--font-display);
   font-weight: 800;
   font-size: clamp(3.4rem, 8vw, 5.6rem);
+  /* "RunCheck" in Syne is ~8.1em wide: 12cqi keeps it inside the column. */
+  font-size: clamp(2.25rem, 12cqi, 5.6rem);
   line-height: 0.92;
   letter-spacing: -0.055em;
   opacity: 0;
@@ -683,6 +688,22 @@ a {
   }
   50% {
     translate: 0 -10px;
+  }
+}
+
+@media (min-width: 961px) {
+  :root {
+    /* Cap the phones by width too, so the stage leaves room for the copy. */
+    --phone-max-h: min(62vh, 580px, 36vw);
+  }
+
+  .hero__copy {
+    min-width: 24rem;
+  }
+
+  /* Tuck the side phones behind the main one to keep the stage compact. */
+  .phone--main {
+    margin-inline: -2rem;
   }
 }
 
