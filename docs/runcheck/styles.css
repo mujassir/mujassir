@@ -693,8 +693,9 @@ a {
 
 @media (min-width: 961px) {
   :root {
-    /* Cap the phones by width too, so the stage leaves room for the copy. */
-    --phone-max-h: min(62vh, 580px, 36vw);
+    /* Cap the phones by width too, so the stage leaves room for the copy.
+       The hero stops growing at --max, so the px cap must fit inside it. */
+    --phone-max-h: min(62vh, 460px, 36vw);
   }
 
   .hero__copy {
@@ -704,6 +705,11 @@ a {
   /* Tuck the side phones behind the main one to keep the stage compact. */
   .phone--main {
     margin-inline: -2rem;
+  }
+
+  /* If the phones ever outgrow their column, overflow right, never over the copy. */
+  .hero__stage {
+    justify-content: safe center;
   }
 }
 
