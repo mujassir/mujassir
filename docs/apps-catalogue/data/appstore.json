@@ -1,0 +1,110 @@
+{
+  "_note": "Written from App Store Connect. See catalogue-sync/APP_STORE_UPDATE.md in mujassir/mobile-apps.",
+  "checkedAt": "2026-12-04T19:29:15Z",
+  "apps": {
+    "cassette": {
+      "live": {
+        "version": "1.3.0",
+        "build": "3",
+        "date": ""
+      },
+      "review": {
+        "version": "1.4.0",
+        "build": "3",
+        "status": "Waiting for Review",
+        "date": "2026-12-04"
+      },
+      "testflight": {
+        "version": "1.4.0",
+        "build": "3",
+        "status": "Ready to Submit",
+        "date": "2026-12-04"
+      },
+      "notes": "1.4.0 adds the iPhone tab bar and equalizer",
+      "checkedAt": "2026-12-04T19:29:15Z"
+    },
+    "offload": {
+      "live": {
+        "version": "1.0.2",
+        "build": "1",
+        "date": ""
+      },
+      "review": {
+        "version": "1.1.0",
+        "build": "2",
+        "status": "Waiting for Review",
+        "date": "2026-12-04"
+      },
+      "testflight": {
+        "version": "1.1.0",
+        "build": "2",
+        "status": "Ready to Submit",
+        "date": "2026-12-04"
+      },
+      "notes": "1.1.0 adds pCloud",
+      "checkedAt": "2026-12-04T19:29:15Z"
+    },
+    "staylow": {
+      "live": null,
+      "review": {
+        "version": "1.0.0",
+        "build": "3",
+        "status": "In Review",
+        "date": "2026-12-02"
+      },
+      "testflight": {
+        "version": "1.2.0",
+        "build": "1",
+        "status": "Ready to Submit",
+        "date": "2026-12-03"
+      },
+      "notes": "First version in review; TestFlight is at 1.2.0 (1)",
+      "checkedAt": "2026-12-04T19:29:15Z"
+    },
+    "runcheck": {
+      "live": {
+        "version": "1.3.0",
+        "build": "3",
+        "date": ""
+      },
+      "review": null,
+      "testflight": {
+        "version": "1.3.0",
+        "build": "3",
+        "status": "Ready to Submit",
+        "date": "2026-12-01"
+      },
+      "notes": "",
+      "checkedAt": "2026-12-04T19:29:15Z"
+    },
+    "cutnweld": {
+      "live": null,
+      "review": {
+        "version": "1.0.0",
+        "build": "2",
+        "status": "Rejected",
+        "date": "2026-11-24"
+      },
+      "testflight": {
+        "version": "1.1.0",
+        "build": "8",
+        "status": "Ready to Submit",
+        "date": "2026-12-01"
+      },
+      "notes": "1.0.0 rejected; message from App Review to answer",
+      "checkedAt": "2026-12-04T19:29:15Z"
+    },
+    "receiptvault": {
+      "live": null,
+      "review": {
+        "version": "1.0",
+        "build": "",
+        "status": "Prepare for Submission",
+        "date": ""
+      },
+      "testflight": null,
+      "notes": "Not submitted; no builds in TestFlight",
+      "checkedAt": "2026-12-04T19:29:15Z"
+    }
+  }
+}
