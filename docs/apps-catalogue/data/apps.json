@@ -1,6 +1,6 @@
 {
   "_note": "Seed data. App Store status as shown in App Store Connect on 4 Dec 2026 (app list: version and status icon; builds are not shown there). 'version' is the newest version in App Store Connect, 'live' the version on sale. Edits made in the web app are saved in the browser; use Export to save them back to this file.",
-  "updated": "2026-12-04c",
+  "updated": "2026-12-04T19:30:44.808Z",
   "apps": [
     {
       "id": "offload",
@@ -19,16 +19,16 @@
         "version": "1.1.0",
         "build": "2",
         "status": "Waiting for Review",
-        "date": "",
-        "live": "1.0 (4)",
-        "notes": "App Store Connect, 4 Dec 2026. 1.1.0 adds pCloud"
+        "date": "2026-12-04",
+        "live": "1.0.2 (1)",
+        "notes": "1.1.0 adds pCloud. App Store Connect, checked 2026-12-04"
       },
       "testflight": [
         {
           "version": "1.1.0",
           "build": "2",
-          "date": "",
-          "status": "Submitted for Review",
+          "date": "2026-12-04",
+          "status": "Ready to Submit",
           "notes": "pCloud provider"
         }
       ],
@@ -46,7 +46,16 @@
           "notes": "See roadmap issues (#16)"
         }
       ],
-      "icon": "icons/offload.png"
+      "icon": "icons/offload.png",
+      "github": {
+        "defaultBranch": "main",
+        "pushedAt": "2026-12-04T14:47:10Z",
+        "stars": 0,
+        "openIssues": 10,
+        "archived": false,
+        "latestRelease": null,
+        "versionBranch": "develop"
+      }
     },
     {
       "id": "staylow",
@@ -63,13 +72,20 @@
       "devVersion": "1.1.0 (4)",
       "appStore": {
         "version": "1.0.0",
-        "build": "",
-        "status": "Waiting for Review",
-        "date": "",
+        "build": "3",
+        "status": "In Review",
+        "date": "2026-12-02",
         "live": "",
-        "notes": "App Store Connect, 4 Dec 2026. First version; repo is at 1.1.0 (4)"
+        "notes": "First version in review; TestFlight is at 1.2.0 (1). App Store Connect, checked 2026-12-04"
       },
       "testflight": [
+        {
+          "version": "1.2.0",
+          "build": "1",
+          "date": "2026-12-03",
+          "status": "Ready to Submit",
+          "notes": ""
+        },
         {
           "version": "1.1.0",
           "build": "4",
@@ -79,7 +95,17 @@
         }
       ],
       "releases": [],
-      "icon": "icons/staylow.png"
+      "icon": "icons/staylow.png",
+      "mainVersion": "1.1.0 (4)",
+      "github": {
+        "defaultBranch": "main",
+        "pushedAt": "2026-12-03T21:15:54Z",
+        "stars": 0,
+        "openIssues": 32,
+        "archived": false,
+        "latestRelease": null,
+        "versionBranch": "develop"
+      }
     },
     {
       "id": "cassette",
@@ -93,16 +119,24 @@
       "minOS": "iOS 17.0 / macOS 15.0",
       "category": "Music",
       "description": "Offline music player for local audio files. Now Playing widget, CarPlay, Siri and App Intents.",
-      "devVersion": "1.3.0 (3)",
+      "devVersion": "1.3.1 (1)",
       "appStore": {
-        "version": "1.3.0",
-        "build": "",
-        "status": "Ready for Distribution",
-        "date": "",
-        "live": "1.3.0",
-        "notes": "App Store Connect, 4 Dec 2026"
+        "version": "1.4.0",
+        "build": "3",
+        "status": "Waiting for Review",
+        "date": "2026-12-04",
+        "live": "1.3.0 (3)",
+        "notes": "1.4.0 adds the iPhone tab bar and equalizer. App Store Connect, checked 2026-12-04"
       },
-      "testflight": [],
+      "testflight": [
+        {
+          "version": "1.4.0",
+          "build": "3",
+          "date": "2026-12-04",
+          "status": "Ready to Submit",
+          "notes": ""
+        }
+      ],
       "releases": [
         {
           "version": "1.3.0",
@@ -111,7 +145,17 @@
           "notes": "What's New screen"
         }
       ],
-      "icon": "icons/cassette.png"
+      "icon": "icons/cassette.png",
+      "mainVersion": "1.2.0 (2)",
+      "github": {
+        "defaultBranch": "main",
+        "pushedAt": "2026-12-04T16:53:11Z",
+        "stars": 0,
+        "openIssues": 9,
+        "archived": false,
+        "latestRelease": null,
+        "versionBranch": "develop"
+      }
     },
     {
       "id": "runcheck",
@@ -128,13 +172,20 @@
       "devVersion": "1.3.0 (3)",
       "appStore": {
         "version": "1.3.0",
-        "build": "",
+        "build": "3",
         "status": "Ready for Distribution",
         "date": "",
-        "live": "1.3.0",
-        "notes": "Live on the App Store (confirmed 4 Dec 2026). Replaced 1.2.0 (21), submitted 29 Nov 2026"
+        "live": "1.3.0 (3)",
+        "notes": "App Store Connect, checked 2026-12-04"
       },
       "testflight": [
+        {
+          "version": "1.3.0",
+          "build": "3",
+          "date": "2026-12-01",
+          "status": "Ready to Submit",
+          "notes": ""
+        },
         {
           "version": "1.3.0",
           "build": "2",
@@ -151,7 +202,17 @@
           "notes": "Widgets, What's New screen"
         }
       ],
-      "icon": "icons/runcheck.png"
+      "icon": "icons/runcheck.png",
+      "mainVersion": "1.3.0 (3)",
+      "github": {
+        "defaultBranch": "main",
+        "pushedAt": "2026-12-01T17:07:00Z",
+        "stars": 0,
+        "openIssues": 5,
+        "archived": false,
+        "latestRelease": null,
+        "versionBranch": "develop"
+      }
     },
     {
       "id": "cutnweld",
@@ -168,13 +229,20 @@
       "devVersion": "1.1.0 (8)",
       "appStore": {
         "version": "1.0.0",
-        "build": "",
+        "build": "2",
         "status": "Rejected",
-        "date": "",
+        "date": "2026-11-24",
         "live": "",
-        "notes": "App Store Connect, 4 Dec 2026. Rejected; App Store Connect flags it as needing action (message from App Review)"
+        "notes": "1.0.0 rejected; message from App Review to answer. App Store Connect, checked 2026-12-04"
       },
       "testflight": [
+        {
+          "version": "1.1.0",
+          "build": "8",
+          "date": "2026-12-01",
+          "status": "Ready to Submit",
+          "notes": ""
+        },
         {
           "version": "1.1.0",
           "build": "7",
@@ -197,7 +265,17 @@
           "notes": "Review prompt, What's New"
         }
       ],
-      "icon": "icons/cutnweld.png"
+      "icon": "icons/cutnweld.png",
+      "mainVersion": "1.1.0 (5)",
+      "github": {
+        "defaultBranch": "main",
+        "pushedAt": "2026-12-01T14:23:37Z",
+        "stars": 0,
+        "openIssues": 7,
+        "archived": false,
+        "latestRelease": null,
+        "versionBranch": "develop"
+      }
     },
     {
       "id": "receiptvault",
@@ -208,10 +286,10 @@
       "appStoreId": "",
       "website": "",
       "platforms": "iOS",
-      "minOS": "",
+      "minOS": "iOS 18.0",
       "category": "",
       "description": "Privacy-first app to store and organize receipts, purchases and warranties.",
-      "devVersion": "",
+      "devVersion": "0.1.0 (1)",
       "icon": "",
       "appStore": {
         "version": "1.0",
@@ -219,7 +297,7 @@
         "status": "Prepare for Submission",
         "date": "",
         "live": "",
-        "notes": "Not submitted for review; on TestFlight only (4 Dec 2026). No app icon in App Store Connect yet"
+        "notes": "Not submitted; no builds in TestFlight. App Store Connect, checked 2026-12-04"
       },
       "testflight": [
         {
@@ -237,7 +315,16 @@
           "status": "In TestFlight",
           "notes": "First version"
         }
-      ]
+      ],
+      "github": {
+        "defaultBranch": "main",
+        "pushedAt": "2026-12-01T14:09:59Z",
+        "stars": 0,
+        "openIssues": 0,
+        "archived": false,
+        "latestRelease": null,
+        "versionBranch": "develop"
+      }
     }
   ]
 }

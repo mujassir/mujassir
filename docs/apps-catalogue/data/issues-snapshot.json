@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T15:05:51Z",
+ "generated_at": "2026-12-04T19:30:44Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
@@ -468,7 +468,7 @@
     },
     {
      "number": 22,
-     "title": "Idea: new power-ups, 2\u00d7 Picker and Auto Burst pickup",
+     "title": "Idea: new power-ups, 2× Picker and Auto Burst pickup",
      "state": "open",
      "html_url": "https://github.com/mujassir/game-stay-low/issues/22",
      "labels": [
@@ -802,129 +802,36 @@
     }
    ]
   },
-  "mujassir/ios-fitness-app": {
-   "issues": [
-    {
-     "number": 18,
-     "title": "CI: build and test on every push to develop",
-     "state": "open",
-     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/18",
-     "labels": [
-      "enhancement"
-     ],
-     "milestone": null,
-     "created_at": "2026-12-04T14:58:36Z",
-     "closed_at": null,
-     "updated_at": "2026-12-04T14:58:36Z",
-     "assignees": [],
-     "comments": 0
-    },
-    {
-     "number": 17,
-     "title": "iPad layout",
-     "state": "open",
-     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/17",
-     "labels": [
-      "enhancement"
-     ],
-     "milestone": null,
-     "created_at": "2026-12-04T14:58:34Z",
-     "closed_at": null,
-     "updated_at": "2026-12-04T14:58:34Z",
-     "assignees": [],
-     "comments": 0
-    },
-    {
-     "number": 16,
-     "title": "Optional Pro tier (StoreKit 2)",
-     "state": "open",
-     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/16",
-     "labels": [
-      "enhancement"
-     ],
-     "milestone": null,
-     "created_at": "2026-12-04T14:58:31Z",
-     "closed_at": null,
-     "updated_at": "2026-12-04T14:58:31Z",
-     "assignees": [],
-     "comments": 0
-    },
-    {
-     "number": 15,
-     "title": "Siri and Shortcuts: ask for steps, distance and goal progress (App Intents)",
-     "state": "open",
-     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/15",
-     "labels": [
-      "enhancement"
-     ],
-     "milestone": null,
-     "created_at": "2026-12-04T14:58:29Z",
-     "closed_at": null,
-     "updated_at": "2026-12-04T14:58:29Z",
-     "assignees": [],
-     "comments": 0
-    },
-    {
-     "number": 14,
-     "title": "Localize the app and App Store listing (Arabic first)",
-     "state": "open",
-     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/14",
-     "labels": [
-      "enhancement"
-     ],
-     "milestone": null,
-     "created_at": "2026-12-04T14:58:27Z",
-     "closed_at": null,
-     "updated_at": "2026-12-04T14:58:27Z",
-     "assignees": [],
-     "comments": 0
-    },
-    {
-     "number": 12,
-     "title": "Clicking on app widget should open the period view selected on widget",
-     "state": "closed",
-     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/12",
-     "labels": [],
-     "milestone": null,
-     "created_at": "2026-12-01T13:08:14Z",
-     "closed_at": "2026-12-01T16:58:31Z",
-     "updated_at": "2026-12-01T17:03:19Z",
-     "assignees": [],
-     "comments": 1
-    },
-    {
-     "number": 11,
-     "title": "Idea: What's New popup on first launch after each version update",
-     "state": "closed",
-     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/11",
-     "labels": [
-      "enhancement"
-     ],
-     "milestone": null,
-     "created_at": "2026-12-01T07:54:59Z",
-     "closed_at": "2026-12-01T16:35:02Z",
-     "updated_at": "2026-12-01T16:35:02Z",
-     "assignees": [],
-     "comments": 1
-    },
-    {
-     "number": 10,
-     "title": "Submit RunCheck 1.3.0 (3) for App Review after current version is approved",
-     "state": "closed",
-     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/10",
-     "labels": [],
-     "milestone": null,
-     "created_at": "2026-11-30T21:26:15Z",
-     "closed_at": "2026-12-01T17:10:57Z",
-     "updated_at": "2026-12-01T17:10:57Z",
-     "assignees": [],
-     "comments": 5
-    }
-   ],
-   "milestones": []
-  },
   "mujassir/ios-music-player": {
    "issues": [
+    {
+     "number": 19,
+     "title": "Release Cassette 1.4.0 (3) to TestFlight",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/19",
+     "labels": [],
+     "milestone": null,
+     "created_at": "2026-12-04T17:56:53Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T19:03:08Z",
+     "assignees": [],
+     "comments": 2
+    },
+    {
+     "number": 18,
+     "title": "CarPlay: next/previous after playing from Favorites steps through the song's folder, not Favorites",
+     "state": "closed",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/18",
+     "labels": [
+      "bug"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T16:47:34Z",
+     "closed_at": "2026-12-04T18:56:24Z",
+     "updated_at": "2026-12-04T18:56:24Z",
+     "assignees": [],
+     "comments": 0
+    },
     {
      "number": 17,
      "title": "CI: build and test on every push to develop",
@@ -1078,6 +985,127 @@
    ],
    "milestones": []
   },
+  "mujassir/ios-fitness-app": {
+   "issues": [
+    {
+     "number": 18,
+     "title": "CI: build and test on every push to develop",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/18",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:36Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:36Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 17,
+     "title": "iPad layout",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/17",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:34Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:34Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 16,
+     "title": "Optional Pro tier (StoreKit 2)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/16",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:31Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:31Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 15,
+     "title": "Siri and Shortcuts: ask for steps, distance and goal progress (App Intents)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/15",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:29Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:29Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 14,
+     "title": "Localize the app and App Store listing (Arabic first)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/14",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:27Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:27Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 12,
+     "title": "Clicking on app widget should open the period view selected on widget",
+     "state": "closed",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/12",
+     "labels": [],
+     "milestone": null,
+     "created_at": "2026-12-01T13:08:14Z",
+     "closed_at": "2026-12-01T16:58:31Z",
+     "updated_at": "2026-12-01T17:03:19Z",
+     "assignees": [],
+     "comments": 1
+    },
+    {
+     "number": 11,
+     "title": "Idea: What's New popup on first launch after each version update",
+     "state": "closed",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/11",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-01T07:54:59Z",
+     "closed_at": "2026-12-01T16:35:02Z",
+     "updated_at": "2026-12-01T16:35:02Z",
+     "assignees": [],
+     "comments": 1
+    },
+    {
+     "number": 10,
+     "title": "Submit RunCheck 1.3.0 (3) for App Review after current version is approved",
+     "state": "closed",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/10",
+     "labels": [],
+     "milestone": null,
+     "created_at": "2026-11-30T21:26:15Z",
+     "closed_at": "2026-12-01T17:10:57Z",
+     "updated_at": "2026-12-01T17:10:57Z",
+     "assignees": [],
+     "comments": 5
+    }
+   ],
+   "milestones": []
+  },
   "mujassir/video-editor": {
    "issues": [
     {
@@ -1201,6 +1229,10 @@
      "comments": 2
     }
    ],
+   "milestones": []
+  },
+  "mujassir/receipt-vault": {
+   "issues": [],
    "milestones": []
   }
  }
