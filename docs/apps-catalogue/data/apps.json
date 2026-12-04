@@ -1,6 +1,6 @@
 {
   "_note": "Seed data. App Store status as shown in App Store Connect on 4 Dec 2026 (app list: version and status icon; builds are not shown there). 'version' is the newest version in App Store Connect, 'live' the version on sale. Edits made in the web app are saved in the browser; use Export to save them back to this file.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-04b",
   "apps": [
     {
       "id": "offload",
@@ -132,7 +132,7 @@
         "status": "Ready for Distribution",
         "date": "",
         "live": "1.3.0",
-        "notes": "App Store Connect, 4 Dec 2026. 1.2.0 (21) was submitted 29 Nov 2026"
+        "notes": "Live on the App Store (confirmed 4 Dec 2026). Replaced 1.2.0 (21), submitted 29 Nov 2026"
       },
       "testflight": [
         {
