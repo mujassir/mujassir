@@ -1,6 +1,6 @@
 {
   "_note": "Seed data. App Store status as shown in App Store Connect on 4 Dec 2026 (app list: version and status icon; builds are not shown there). 'version' is the newest version in App Store Connect, 'live' the version on sale. Edits made in the web app are saved in the browser; use Export to save them back to this file.",
-  "updated": "2026-12-04b",
+  "updated": "2026-12-04c",
   "apps": [
     {
       "id": "offload",
@@ -216,17 +216,25 @@
       "appStore": {
         "version": "1.0",
         "build": "",
-        "status": "Waiting for Review",
+        "status": "Prepare for Submission",
         "date": "",
         "live": "",
-        "notes": "App Store Connect, 4 Dec 2026. No app icon in App Store Connect yet"
+        "notes": "Not submitted for review; on TestFlight only (4 Dec 2026). No app icon in App Store Connect yet"
       },
-      "testflight": [],
+      "testflight": [
+        {
+          "version": "1.0",
+          "build": "",
+          "date": "",
+          "status": "Testing",
+          "notes": ""
+        }
+      ],
       "releases": [
         {
           "version": "1.0",
           "target": "",
-          "status": "In review",
+          "status": "In TestFlight",
           "notes": "First version"
         }
       ]
