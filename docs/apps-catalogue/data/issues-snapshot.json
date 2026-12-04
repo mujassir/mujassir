@@ -1,0 +1,1207 @@
+{
+ "generated_at": "2026-12-04T15:05:51Z",
+ "repos": {
+  "mujassir/ios-storage-manager": {
+   "issues": [
+    {
+     "number": 16,
+     "title": "Roadmap after 1.1.0",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-storage-manager/issues/16",
+     "labels": [
+      "roadmap"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:46:45Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:47:26Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 15,
+     "title": "iPad layout",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-storage-manager/issues/15",
+     "labels": [
+      "enhancement",
+      "roadmap"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:46:35Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:46:35Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 14,
+     "title": "Find duplicate and near-duplicate videos",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-storage-manager/issues/14",
+     "labels": [
+      "enhancement",
+      "roadmap"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:46:33Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:46:33Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 13,
+     "title": "Shortcuts and Siri actions (App Intents)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-storage-manager/issues/13",
+     "labels": [
+      "enhancement",
+      "roadmap"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:46:31Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:46:31Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 12,
+     "title": "Offload Pro: optional paid tier",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-storage-manager/issues/12",
+     "labels": [
+      "enhancement",
+      "roadmap"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:46:28Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:46:28Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 11,
+     "title": "Network storage: WebDAV (NAS, Nextcloud), then SMB",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-storage-manager/issues/11",
+     "labels": [
+      "enhancement",
+      "roadmap"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:46:26Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:46:26Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 10,
+     "title": "Shrink instead of move: re-encode large videos on the iPhone",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-storage-manager/issues/10",
+     "labels": [
+      "enhancement",
+      "roadmap"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:46:24Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:46:24Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 9,
+     "title": "Localize the app and App Store listing (Arabic first)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-storage-manager/issues/9",
+     "labels": [
+      "enhancement",
+      "roadmap"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:46:22Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:47:24Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 8,
+     "title": "Archive iCloud-only videos to another cloud (copy only, streamed)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-storage-manager/issues/8",
+     "labels": [
+      "enhancement",
+      "roadmap"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:46:19Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:46:19Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 7,
+     "title": "Add Koofr as a fifth cloud provider",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-storage-manager/issues/7",
+     "labels": [
+      "enhancement",
+      "roadmap"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:46:16Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:46:16Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 6,
+     "title": "Submit Offload 1.1.0 (2) for App Review (pCloud)",
+     "state": "closed",
+     "html_url": "https://github.com/mujassir/ios-storage-manager/issues/6",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-03T23:40:54Z",
+     "closed_at": "2026-12-04T14:36:52Z",
+     "updated_at": "2026-12-04T14:36:52Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 5,
+     "title": "Ship pCloud provider: implementation and testing",
+     "state": "closed",
+     "html_url": "https://github.com/mujassir/ios-storage-manager/issues/5",
+     "labels": [
+      "enhancement",
+      "dev complete"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-03T07:04:00Z",
+     "closed_at": "2026-12-04T14:36:47Z",
+     "updated_at": "2026-12-04T14:36:47Z",
+     "assignees": [],
+     "comments": 3
+    },
+    {
+     "number": 4,
+     "title": "Submit Offload 1.0.2 (1) for App Review after 1.0.1 is approved",
+     "state": "closed",
+     "html_url": "https://github.com/mujassir/ios-storage-manager/issues/4",
+     "labels": [],
+     "milestone": null,
+     "created_at": "2026-12-01T08:33:49Z",
+     "closed_at": "2026-12-01T15:17:25Z",
+     "updated_at": "2026-12-01T15:17:25Z",
+     "assignees": [],
+     "comments": 2
+    },
+    {
+     "number": 3,
+     "title": "Idea: What's New popup on first launch after each version update",
+     "state": "closed",
+     "html_url": "https://github.com/mujassir/ios-storage-manager/issues/3",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-01T07:55:03Z",
+     "closed_at": "2026-12-01T08:34:01Z",
+     "updated_at": "2026-12-01T08:34:01Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 1,
+     "title": "Submit Offload 1.0.1 (1) for App Review after 1.0 is approved",
+     "state": "closed",
+     "html_url": "https://github.com/mujassir/ios-storage-manager/issues/1",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-11-30T21:33:36Z",
+     "closed_at": "2026-11-30T23:07:54Z",
+     "updated_at": "2026-11-30T23:07:54Z",
+     "assignees": [],
+     "comments": 0
+    }
+   ],
+   "milestones": []
+  },
+  "mujassir/game-stay-low": {
+   "issues": [
+    {
+     "number": 38,
+     "title": "CI: build and test on every push to develop",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/38",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:25Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:25Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 37,
+     "title": "Optional Pro / supporter purchases (StoreKit 2)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/37",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:22Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:22Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 36,
+     "title": "In-app What's New sheet after each update",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/36",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:20Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:20Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 35,
+     "title": "Localize the game and App Store listing (Arabic first)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/35",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:17Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:17Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 34,
+     "title": "Idea: How it works guide with animations for every feature, score and power-up",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/34",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:44:58Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:44:58Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 33,
+     "title": "Idea: opt-in daily reminders and a Home Screen widget",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/33",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": "1.5.0",
+     "created_at": "2026-12-03T21:25:32Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T23:16:02Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 32,
+     "title": "Idea: gentler first runs and help after quick deaths",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/32",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": "1.3.0",
+     "created_at": "2026-12-03T21:25:29Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T23:15:55Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 31,
+     "title": "Idea: new bar types that unlock by level",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/31",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-03T21:25:26Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T23:14:18Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 30,
+     "title": "Idea: ball styles earned by playing",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/30",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": "1.4.0",
+     "created_at": "2026-12-03T21:25:24Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T23:16:10Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 29,
+     "title": "Idea: Ring Road, a free monthly reward track",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/29",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": "1.4.0",
+     "created_at": "2026-12-03T21:25:21Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T23:16:30Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 28,
+     "title": "Idea: weekly twist that changes one rule, with its own missions",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/28",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": "1.5.0",
+     "created_at": "2026-12-03T21:25:19Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T23:15:36Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 27,
+     "title": "Idea: show your best during the run and near misses at Game Over",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/27",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": "1.4.0",
+     "created_at": "2026-12-03T21:25:16Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T23:17:33Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 26,
+     "title": "Idea: Daily Run with the same layout for everyone and a daily leaderboard",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/26",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": "1.4.0",
+     "created_at": "2026-12-03T21:25:13Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T23:17:23Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 24,
+     "title": "Idea: show a preview (animation or image) for each Look in the Shop and Inventory",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/24",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": "1.3.0",
+     "created_at": "2026-12-03T21:09:41Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T23:17:11Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 23,
+     "title": "Idea: ask how the player holds the phone and guide them to the right controls",
+     "state": "closed",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/23",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-03T16:57:57Z",
+     "closed_at": "2026-12-03T23:17:01Z",
+     "updated_at": "2026-12-03T23:17:01Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 22,
+     "title": "Idea: new power-ups, 2\u00d7 Picker and Auto Burst pickup",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/22",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": "1.3.0",
+     "created_at": "2026-12-03T15:53:09Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T23:16:55Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 21,
+     "title": "Shop items: Burst and landing effects, bar styles, doublers, head start",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/21",
+     "labels": [
+      "enhancement",
+      "dev complete"
+     ],
+     "milestone": "1.2.0",
+     "created_at": "2026-12-03T15:48:07Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T21:13:34Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 20,
+     "title": "Ask for App Store review",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/20",
+     "labels": [],
+     "milestone": "1.3.0",
+     "created_at": "2026-12-03T14:14:41Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:59:07Z",
+     "assignees": [],
+     "comments": 1
+    },
+    {
+     "number": 19,
+     "title": "Idea: Playground for practice with no score and free resumes",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/19",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-03T13:56:04Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T13:58:28Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 18,
+     "title": "App Review: Stay Low 1.2.0 readiness, What's New and release tasks",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/18",
+     "labels": [
+      "release"
+     ],
+     "milestone": "1.2.0",
+     "created_at": "2026-12-03T13:46:39Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T21:16:26Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 17,
+     "title": "Improvement: sound volume defaults and death sound volume",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/17",
+     "labels": [
+      "enhancement",
+      "dev complete"
+     ],
+     "milestone": "1.2.0",
+     "created_at": "2026-12-03T13:36:20Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T21:13:31Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 16,
+     "title": "Idea: keep progress after reinstall with iCloud",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/16",
+     "labels": [
+      "enhancement",
+      "dev complete"
+     ],
+     "milestone": "1.2.0",
+     "created_at": "2026-12-03T09:13:41Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T21:13:28Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 15,
+     "title": "Idea: player ranks from Novice to Legend",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/15",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": "1.5.0",
+     "created_at": "2026-12-03T09:09:40Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T23:18:02Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 14,
+     "title": "Idea: daily silver and day 7 gold mystery boxes",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/14",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-03T09:06:45Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T09:06:45Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 13,
+     "title": "Idea: missed streak days recovered with gems",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/13",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": "1.3.0",
+     "created_at": "2026-12-03T09:06:32Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T23:14:41Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 12,
+     "title": "Idea: gem shop and Inventory (Forge moves inside)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/12",
+     "labels": [
+      "enhancement",
+      "dev complete"
+     ],
+     "milestone": "1.2.0",
+     "created_at": "2026-12-03T09:00:13Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T21:13:25Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 11,
+     "title": "Idea: Auto Burst, bought with gems",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/11",
+     "labels": [
+      "enhancement",
+      "dev complete"
+     ],
+     "milestone": "1.2.0",
+     "created_at": "2026-12-03T08:56:40Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T21:13:22Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 10,
+     "title": "Idea: one-thumb Slide controls",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/10",
+     "labels": [
+      "enhancement",
+      "dev complete"
+     ],
+     "milestone": "1.2.0",
+     "created_at": "2026-12-03T08:02:23Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T21:13:19Z",
+     "assignees": [],
+     "comments": 1
+    },
+    {
+     "number": 9,
+     "title": "Idea: Vault gift that fills bars with rings",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/9",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": "1.4.0",
+     "created_at": "2026-12-02T21:53:19Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T23:18:16Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 8,
+     "title": "Idea: Journeys with a Home rest stop",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/8",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-02T14:52:57Z",
+     "closed_at": null,
+     "updated_at": "2026-12-02T14:52:57Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 7,
+     "title": "Bug: Slow-down power up is showing very frequently after level 10",
+     "state": "closed",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/7",
+     "labels": [],
+     "milestone": null,
+     "created_at": "2026-12-02T14:48:27Z",
+     "closed_at": "2026-12-02T15:19:55Z",
+     "updated_at": "2026-12-02T15:19:55Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 6,
+     "title": "Idea: badges for how players play",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/6",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-02T14:28:33Z",
+     "closed_at": null,
+     "updated_at": "2026-12-02T14:28:33Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 5,
+     "title": "Idea: more reasons to spend gems",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/5",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-02T14:23:32Z",
+     "closed_at": null,
+     "updated_at": "2026-12-02T14:23:32Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 4,
+     "title": "App Review: Stay Low 1.1.0 readiness, What's New and release tasks",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/4",
+     "labels": [
+      "release"
+     ],
+     "milestone": "1.1.0",
+     "created_at": "2026-12-02T12:37:11Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T13:42:09Z",
+     "assignees": [],
+     "comments": 0
+    }
+   ],
+   "milestones": [
+    {
+     "title": "1.1.0",
+     "state": "open",
+     "due_on": null,
+     "open_issues": 0,
+     "closed_issues": 0,
+     "html_url": "https://github.com/mujassir/game-stay-low/milestone/1",
+     "description": "Stay Low 1.1.0 (4), frozen on release/1.1.0. Submit after 1.0.0 (3) is approved."
+    },
+    {
+     "title": "1.2.0",
+     "state": "open",
+     "due_on": null,
+     "open_issues": 7,
+     "closed_issues": 0,
+     "html_url": "https://github.com/mujassir/game-stay-low/milestone/2",
+     "description": "Next release after 1.1.0: sound defaults (#17), Slide controls (#10), gem shop (#12) and Auto Burst (#11, needs #12). Built on develop."
+    },
+    {
+     "title": "1.3.0",
+     "state": "open",
+     "due_on": null,
+     "open_issues": 5,
+     "closed_issues": 0,
+     "html_url": "https://github.com/mujassir/game-stay-low/milestone/3",
+     "description": null
+    },
+    {
+     "title": "1.4.0",
+     "state": "open",
+     "due_on": null,
+     "open_issues": 5,
+     "closed_issues": 0,
+     "html_url": "https://github.com/mujassir/game-stay-low/milestone/4",
+     "description": ""
+    },
+    {
+     "title": "1.5.0",
+     "state": "open",
+     "due_on": null,
+     "open_issues": 3,
+     "closed_issues": 0,
+     "html_url": "https://github.com/mujassir/game-stay-low/milestone/5",
+     "description": ""
+    }
+   ]
+  },
+  "mujassir/ios-fitness-app": {
+   "issues": [
+    {
+     "number": 18,
+     "title": "CI: build and test on every push to develop",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/18",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:36Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:36Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 17,
+     "title": "iPad layout",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/17",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:34Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:34Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 16,
+     "title": "Optional Pro tier (StoreKit 2)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/16",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:31Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:31Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 15,
+     "title": "Siri and Shortcuts: ask for steps, distance and goal progress (App Intents)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/15",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:29Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:29Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 14,
+     "title": "Localize the app and App Store listing (Arabic first)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/14",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:27Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:27Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 12,
+     "title": "Clicking on app widget should open the period view selected on widget",
+     "state": "closed",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/12",
+     "labels": [],
+     "milestone": null,
+     "created_at": "2026-12-01T13:08:14Z",
+     "closed_at": "2026-12-01T16:58:31Z",
+     "updated_at": "2026-12-01T17:03:19Z",
+     "assignees": [],
+     "comments": 1
+    },
+    {
+     "number": 11,
+     "title": "Idea: What's New popup on first launch after each version update",
+     "state": "closed",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/11",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-01T07:54:59Z",
+     "closed_at": "2026-12-01T16:35:02Z",
+     "updated_at": "2026-12-01T16:35:02Z",
+     "assignees": [],
+     "comments": 1
+    },
+    {
+     "number": 10,
+     "title": "Submit RunCheck 1.3.0 (3) for App Review after current version is approved",
+     "state": "closed",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/10",
+     "labels": [],
+     "milestone": null,
+     "created_at": "2026-11-30T21:26:15Z",
+     "closed_at": "2026-12-01T17:10:57Z",
+     "updated_at": "2026-12-01T17:10:57Z",
+     "assignees": [],
+     "comments": 5
+    }
+   ],
+   "milestones": []
+  },
+  "mujassir/ios-music-player": {
+   "issues": [
+    {
+     "number": 17,
+     "title": "CI: build and test on every push to develop",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/17",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:52Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:52Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 16,
+     "title": "Find duplicate songs across folders",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/16",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:49Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:49Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 15,
+     "title": "Play music from a NAS or Nextcloud (WebDAV)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/15",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:47Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:47Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 14,
+     "title": "Optional Pro tier (StoreKit 2)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/14",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:45Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:45Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 13,
+     "title": "Appearance setting: System, Light or Dark",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/13",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:43Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:43Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 12,
+     "title": "Ask for an App Store rating after real use",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/12",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:41Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:41Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 11,
+     "title": "Localize the app and App Store listing (Arabic first)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/11",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:38Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:38Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 10,
+     "title": "iPhone: bottom tab bar (Library, Favorites, On iPhone, Settings)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/10",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-03T07:02:31Z",
+     "closed_at": null,
+     "updated_at": "2026-12-03T07:02:31Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 9,
+     "title": "Idea: What's New popup on first launch after each version update",
+     "state": "closed",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/9",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-11-30T21:47:35Z",
+     "closed_at": "2026-12-01T07:55:38Z",
+     "updated_at": "2026-12-01T07:55:38Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 8,
+     "title": "Submit Cassette 1.3.0 (3) for App Review after current version is approved",
+     "state": "closed",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/8",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-11-30T21:27:57Z",
+     "closed_at": "2026-12-03T07:12:11Z",
+     "updated_at": "2026-12-03T07:12:11Z",
+     "assignees": [],
+     "comments": 1
+    }
+   ],
+   "milestones": []
+  },
+  "mujassir/video-editor": {
+   "issues": [
+    {
+     "number": 41,
+     "title": "Importing iCloud-only videos: progress, space check and errors",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/video-editor/issues/41",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:59:05Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:59:05Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 40,
+     "title": "Shortcuts and Siri actions (App Intents)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/video-editor/issues/40",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:59:03Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:59:03Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 39,
+     "title": "Optional Pro tier (StoreKit 2)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/video-editor/issues/39",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:59:01Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:59:01Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 38,
+     "title": "Compress tool: shrink large videos without editing",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/video-editor/issues/38",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:58Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:58Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 37,
+     "title": "Localize the app and App Store listing (Arabic first)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/video-editor/issues/37",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:56Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:56Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 36,
+     "title": "Auto captions in the video's language (not only English)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/video-editor/issues/36",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-04T14:58:54Z",
+     "closed_at": null,
+     "updated_at": "2026-12-04T14:58:54Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 34,
+     "title": "Idea: What's New popup on first launch after each version update",
+     "state": "closed",
+     "html_url": "https://github.com/mujassir/video-editor/issues/34",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-01T07:55:01Z",
+     "closed_at": "2026-12-01T12:31:51Z",
+     "updated_at": "2026-12-01T12:31:51Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 33,
+     "title": "Submit 1.1.0 (8) for App Review after current version is approved",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/video-editor/issues/33",
+     "labels": [
+      "documentation"
+     ],
+     "milestone": null,
+     "created_at": "2026-11-30T21:45:17Z",
+     "closed_at": null,
+     "updated_at": "2026-12-01T12:32:38Z",
+     "assignees": [],
+     "comments": 2
+    }
+   ],
+   "milestones": []
+  }
+ }
+}

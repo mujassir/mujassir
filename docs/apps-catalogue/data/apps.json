@@ -1,0 +1,109 @@
+{
+  "_note": "Seed data. Edits made in the web app are saved in the browser (localStorage); use Export to save them back to this file. Versions as of 4 Dec 2026, from the README catalog, project.yml and issues. Fields marked unknown need confirming in App Store Connect.",
+  "apps": [
+    {
+      "id": "runcheck",
+      "name": "RunCheck",
+      "appStoreName": "RunCheck: Walk & Run Stats",
+      "repo": "mujassir/ios-fitness-app",
+      "bundleId": "com.mujassir.runcheck",
+      "appStoreId": "6838771772",
+      "website": "https://mujassir.com/runcheck/",
+      "platforms": "iOS (iPhone only)",
+      "minOS": "iOS 18.0",
+      "category": "Health & Fitness / Sports",
+      "description": "Personal fitness app to track walks and runs, progress and goals. Includes a WidgetKit extension.",
+      "devVersion": "1.3.0 (3)",
+      "appStore": { "version": "1.2.0", "build": "21", "status": "Waiting for Review", "date": "2026-11-29", "notes": "Submitted 29 Nov 2026, automatic release" },
+      "testflight": [
+        { "version": "1.3.0", "build": "2", "date": "2026-12-01", "status": "Testing", "notes": "Branch cursor/improve-widgets-c5c3" }
+      ],
+      "releases": [
+        { "version": "1.3.0", "target": "", "status": "In TestFlight", "notes": "Widgets, What's New screen" }
+      ]
+    },
+    {
+      "id": "cassette",
+      "name": "Cassette",
+      "appStoreName": "Cassette: Offline Music Player",
+      "repo": "mujassir/ios-music-player",
+      "bundleId": "com.mujassir.Cassette",
+      "appStoreId": "6838230184",
+      "website": "https://mujassir.com/cassette/",
+      "platforms": "iOS (iPhone, iPad), macOS",
+      "minOS": "iOS 17.0 / macOS 15.0",
+      "category": "Music",
+      "description": "Offline music player for local audio files. Now Playing widget, CarPlay, Siri and App Intents.",
+      "devVersion": "1.3.0 (3)",
+      "appStore": { "version": "1.2.0", "build": "2", "status": "Unknown", "date": "", "notes": "Version on main; confirm App Store status" },
+      "testflight": [],
+      "releases": [
+        { "version": "1.3.0", "target": "", "status": "In development", "notes": "On develop; What's New screen" }
+      ]
+    },
+    {
+      "id": "offload",
+      "name": "Offload",
+      "appStoreName": "Offload",
+      "repo": "mujassir/ios-storage-manager",
+      "bundleId": "com.mujassir.offload",
+      "appStoreId": "6838749858",
+      "website": "https://mujassir.com/offload/",
+      "platforms": "iOS (iPhone, iPad)",
+      "minOS": "iOS 26.0",
+      "category": "Utilities",
+      "description": "Frees iPhone storage by moving videos to cloud storage. File Provider and Home Screen widget extensions.",
+      "devVersion": "1.1.0 (2)",
+      "appStore": { "version": "1.0", "build": "4", "status": "Ready for Sale", "date": "2026-12-01", "notes": "1.0.1 (2) and 1.0.2 (1) followed; 1.1.0 (2) submitted (issue #6 closed)" },
+      "testflight": [
+        { "version": "1.1.0", "build": "2", "date": "", "status": "Submitted for Review", "notes": "pCloud provider" },
+        { "version": "1.0.2", "build": "1", "date": "", "status": "Submitted for Review", "notes": "What's New screen" },
+        { "version": "1.0.1", "build": "2", "date": "2026-12-01", "status": "Submitted for Review", "notes": "" }
+      ],
+      "releases": [
+        { "version": "1.1.0", "target": "", "status": "In review", "notes": "pCloud provider" },
+        { "version": "Next", "target": "", "status": "Planned", "notes": "See roadmap issues (#16)" }
+      ]
+    },
+    {
+      "id": "cutnweld",
+      "name": "Cut & Weld",
+      "appStoreName": "Cut & Weld: Video Editor",
+      "repo": "mujassir/video-editor",
+      "bundleId": "com.mujassir.cutnweld",
+      "appStoreId": "6838707697",
+      "website": "https://mujassir.com/cutnweld/",
+      "platforms": "iOS (iPhone, iPad); Android port in progress",
+      "minOS": "iOS 26.0",
+      "category": "Photo & Video / Entertainment",
+      "description": "Video editor to trim, merge and enhance videos. EditorKit framework holds the editing engine.",
+      "devVersion": "1.1.0 (8)",
+      "appStore": { "version": "1.1.0", "build": "5", "status": "Unknown", "date": "", "notes": "Version on main; App Review follow-up mentioned in docs" },
+      "testflight": [
+        { "version": "1.1.0", "build": "7", "date": "2026-12-01", "status": "Testing", "notes": "To submit once current version is approved; replaces 1.1.0 (6)" }
+      ],
+      "releases": [
+        { "version": "1.1.0 (7)", "target": "", "status": "Ready to submit", "notes": "Review prompt, What's New" }
+      ]
+    },
+    {
+      "id": "staylow",
+      "name": "Stay Low",
+      "appStoreName": "Stay Low",
+      "repo": "mujassir/game-stay-low",
+      "bundleId": "com.mujassir.staylow",
+      "appStoreId": "",
+      "website": "",
+      "platforms": "iOS (iPhone)",
+      "minOS": "iOS 17.0",
+      "category": "Games",
+      "description": "Rising bars, falling ball: hit the top or the saw at the bottom and it's game over. SpriteKit, SwiftUI, Game Center.",
+      "devVersion": "1.1.0 (4)",
+      "appStore": { "version": "", "build": "", "status": "Unknown", "date": "", "notes": "1.1.0 App Review readiness tracked in issue #4" },
+      "testflight": [
+        { "version": "1.1.0", "build": "4", "date": "", "status": "Unknown", "notes": "" }
+      ],
+      "releases": []
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mobile Apps Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Mobile Apps</h1>
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-view="overview" aria-selected="true">Issues dashboard</button>
+      <button role="tab" data-view="apps">Apps &amp; versions</button>
+      <button role="tab" data-view="issues">All issues</button>
+    </nav>
+    <div class="topbar-actions">
+      <span id="sync-status" class="muted"></span>
+      <button id="refresh" class="btn">Refresh issues</button>
+      <button id="theme" class="btn" title="Toggle light / dark">Theme</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="view-overview" class="view"></section>
+    <section id="view-apps" class="view" hidden></section>
+    <section id="view-issues" class="view" hidden></section>
+  </main>
+
+  <dialog id="editor">
+    <form method="dialog" id="editor-form"></form>
+  </dialog>
+
+  <div id="tooltip" class="tooltip" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
