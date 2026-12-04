@@ -18,7 +18,7 @@
   ];
   const CAT_BY_ID = Object.fromEntries(CATS.map(c => [c.id, c]));
 
-  const AS_STATUSES = ["Ready for Sale", "Pending Developer Release", "In Review", "Waiting for Review",
+  const AS_STATUSES = ["Ready for Distribution", "Ready for Sale", "Pending Developer Release", "In Review", "Waiting for Review",
     "Rejected", "Developer Removed from Sale", "Prepare for Submission", "Not released", "Unknown"];
   const TF_STATUSES = ["Testing", "Submitted for Review", "Ready to Submit", "Processing", "Approved", "Expired", "Unknown"];
   const REL_STATUSES = ["Planned", "In development", "In TestFlight", "Ready to submit", "In review", "Released", "Cancelled"];
@@ -49,13 +49,26 @@
   }
 
   /* ---------- app data (manual entry) ---------- */
+  // Browser edits (localStorage) win over data/apps.json, except in read-only
+  // mode, and except when apps.json has been updated since the edits began.
   async function loadApps() {
-    const saved = localStorage.getItem(LS_APPS);
-    if (saved) { try { state.apps = JSON.parse(saved).apps; return; } catch { /* fall through */ } }
-    const res = await fetch("data/apps.json");
-    state.apps = (await res.json()).apps;
+    const seed = await (await fetch("data/apps.json", { cache: "no-cache" })).json();
+    state.seedUpdated = seed.updated || "";
+    let saved = null;
+    try { saved = JSON.parse(localStorage.getItem(LS_APPS) || "null"); } catch { /* ignore */ }
+    if (state.editable && saved?.apps) {
+      if ((saved.seedUpdated || "") === state.seedUpdated
+        || !confirm("apps.json has been updated since you edited in this browser.\nOK: load the new data (your browser edits are discarded).\nCancel: keep your edits.")) {
+        state.apps = saved.apps; return;
+      }
+    }
+    state.apps = seed.apps;
+    if (state.editable) saveApps();
   }
-  function saveApps() { localStorage.setItem(LS_APPS, JSON.stringify({ apps: state.apps })); }
+  function saveApps() { localStorage.setItem(LS_APPS, JSON.stringify({ seedUpdated: state.seedUpdated, apps: state.apps })); }
+  const icon = (a, size = 40) => a.icon
+    ? `<img class="app-icon" src="${esc(a.icon)}" alt="" width="${size}" height="${size}">`
+    : `<span class="app-icon placeholder" style="width:${size}px;height:${size}px">${esc((a.name || "?")[0])}</span>`;
 
   /* ---------- issues: GitHub API with snapshot fallback ---------- */
   function normalizeIssue(i) {
@@ -114,7 +127,7 @@
   /* ---------- helpers ---------- */
   function statusPill(s) {
     const t = (s || "Unknown");
-    const cls = /ready for sale|released|approved|testing/i.test(t) ? "good"
+    const cls = /ready for (sale|distribution)|released|approved|testing/i.test(t) ? "good"
       : /reject|expired|removed|cancel/i.test(t) ? "crit"
       : /review|submit|pending|processing/i.test(t) ? "warn" : "";
     const icon = cls === "good" ? "●" : cls === "crit" ? "✕" : cls === "warn" ? "◔" : "○";
@@ -166,7 +179,7 @@
     const maxTotal = Math.max(1, ...per.map(p => p.c?.total || 0));
 
     el.innerHTML = `
-      ${state.errors.length ? `<div class="banner">Couldn't reach GitHub for some repos (${esc(state.errors.join("; "))}). Showing the committed snapshot. Add a token under Apps &amp; versions → Settings to raise the rate limit.</div>` : ""}
+      ${state.errors.length ? `<div class="banner">Couldn't load issues from GitHub for: ${esc(state.errors.join("; "))}. Those apps show the saved snapshot, or no issues if there isn't one. A 404 usually means the repo is private; a 403 means the hourly limit was reached.</div>` : ""}
       <div class="tiles">
         <div class="tile"><div class="label">Apps</div><div class="value">${state.apps.length}</div></div>
         <div class="tile"><div class="label">Total issues</div><div class="value">${all}</div></div>
@@ -193,12 +206,13 @@
           const tf = latestTF(app);
           return `<article class="card">
             <div class="card-head">
-              <div><h3>${esc(app.name)}</h3><div class="sub">${esc(app.appStoreName || "")}</div>
-                <div class="sub"><a href="https://github.com/${esc(app.repo)}/issues" target="_blank" rel="noopener">${esc(app.repo)}</a></div></div>
+              <div class="title-row">${icon(app, 44)}<div><h3>${esc(app.name)}</h3><div class="sub">${esc(app.appStoreName || "")}</div>
+                <div class="sub"><a href="https://github.com/${esc(app.repo)}/issues" target="_blank" rel="noopener">${esc(app.repo)}</a></div></div></div>
               <button class="btn small" data-goto-app="${esc(app.id)}">Details</button>
             </div>
             <div class="versions">
-              <div class="ver"><div class="k">App Store</div><div class="v">${ver(app.appStore?.version, app.appStore?.build)}</div>${statusPill(app.appStore?.status)}</div>
+              <div class="ver"><div class="k">App Store</div><div class="v">${ver(app.appStore?.version, app.appStore?.build)}</div>${statusPill(app.appStore?.status)}
+                <div class="muted" style="font-size:12px;margin-top:2px">Live: ${esc(app.appStore?.live || "none")}</div></div>
               <div class="ver"><div class="k">TestFlight</div><div class="v">${tf ? ver(tf.version, tf.build) : "—"}</div>${tf ? statusPill(tf.status) : '<span class="muted" style="font-size:12px">No build entered</span>'}</div>
             </div>
             <div class="minirow">
@@ -227,11 +241,11 @@
 
       <div class="panel" style="overflow-x:auto">
         <table>
-          <thead><tr><th>App</th><th>Bundle ID</th><th>Platforms</th><th>Dev version</th><th>App Store</th><th>TestFlight (latest)</th><th class="num">Open issues</th></tr></thead>
+          <thead><tr><th>App</th><th>Bundle ID</th><th>Platforms</th><th>Dev version</th><th>App Store (latest)</th><th>Live</th><th>TestFlight (latest)</th><th class="num">Open issues</th></tr></thead>
           <tbody>${state.apps.map(a => { const tf = latestTF(a); const c = countsFor(a.repo); return `<tr>
-            <td><a href="#app-${esc(a.id)}"><strong>${esc(a.name)}</strong></a></td><td><code>${esc(a.bundleId)}</code></td>
+            <td><a href="#app-${esc(a.id)}" class="title-row">${icon(a, 28)}<strong>${esc(a.name)}</strong></a></td><td><code>${esc(a.bundleId)}</code></td>
             <td>${esc(a.platforms)}</td><td>${esc(a.devVersion || "—")}</td>
-            <td>${ver(a.appStore?.version, a.appStore?.build)} ${statusPill(a.appStore?.status)}</td>
+            <td>${ver(a.appStore?.version, a.appStore?.build)} ${statusPill(a.appStore?.status)}</td><td>${esc(a.appStore?.live || "—")}</td>
             <td>${tf ? `${ver(tf.version, tf.build)} ${statusPill(tf.status)}` : "—"}</td>
             <td class="num">${c ? c.open : "—"}</td></tr>`; }).join("")}</tbody>
         </table>
@@ -240,7 +254,7 @@
       ${state.apps.map((a, idx) => {
         const tf = a.testflight || [];
         return `<div class="panel" id="app-${esc(a.id)}">
-          <div class="section-head"><h2 style="margin:0">${esc(a.name)} <span class="muted" style="font-weight:400">${esc(a.appStoreName || "")}</span></h2>
+          <div class="section-head"><h2 style="margin:0" class="title-row">${icon(a, 36)}${esc(a.name)} <span class="muted" style="font-weight:400">${esc(a.appStoreName || "")}</span></h2>
             <div style="display:flex;gap:6px"><button class="btn small" data-act="edit-app" data-i="${idx}">Edit details</button>
             <button class="btn small danger" data-act="del-app" data-i="${idx}">Remove</button></div></div>
           <div class="app-detail">
@@ -258,7 +272,8 @@
             <div>
               <div class="section-head"><strong>App Store</strong><button class="btn small" data-act="edit-as" data-i="${idx}">Edit</button></div>
               <table class="kv"><tbody>
-                <tr><th>Version</th><td>${ver(a.appStore?.version, a.appStore?.build)}</td></tr>
+                <tr><th>Latest version</th><td>${ver(a.appStore?.version, a.appStore?.build)}</td></tr>
+                <tr><th>Live on the App Store</th><td>${esc(a.appStore?.live || "—")}</td></tr>
                 <tr><th>Status</th><td>${statusPill(a.appStore?.status)}</td></tr>
                 <tr><th>Date</th><td>${fmtDate(a.appStore?.date) || "—"}</td></tr>
                 <tr><th>Notes</th><td>${esc(a.appStore?.notes || "—")}</td></tr>
@@ -354,12 +369,13 @@
     { key: "repo", label: "GitHub repo (owner/name)", placeholder: "mujassir/my-app" }, { key: "bundleId", label: "Bundle ID" },
     { key: "appStoreId", label: "App Store ID" }, { key: "website", label: "Website", type: "url" },
     { key: "platforms", label: "Platforms" }, { key: "minOS", label: "Minimum OS" },
-    { key: "category", label: "Category" }, { key: "devVersion", label: "Dev version", placeholder: "1.3.0 (3)" },
+    { key: "category", label: "Category" }, { key: "icon", label: "Icon path or URL", placeholder: "icons/myapp.png" }, { key: "devVersion", label: "Dev version", placeholder: "1.3.0 (3)" },
     { key: "description", label: "About", type: "textarea", full: true },
   ];
   const AS_FIELDS = [
-    { key: "version", label: "Version", placeholder: "1.2.0" }, { key: "build", label: "Build", placeholder: "21" },
+    { key: "version", label: "Latest version", placeholder: "1.2.0" }, { key: "build", label: "Build", placeholder: "21" },
     { key: "status", label: "Status", type: "select", options: AS_STATUSES }, { key: "date", label: "Date", type: "date" },
+    { key: "live", label: "Live on the App Store", placeholder: "1.0 (4), or blank if not released", full: true },
     { key: "notes", label: "Notes", type: "textarea", full: true },
   ];
   const TF_FIELDS = [
@@ -460,6 +476,7 @@
     // Editing is on locally; on the public site add ?edit to the URL to enable it.
     const editable = ["localhost", "127.0.0.1", ""].includes(location.hostname) || new URLSearchParams(location.search).has("edit");
     document.body.classList.toggle("readonly", !editable);
+    state.editable = editable;
     initTheme(); initTooltip();
     document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => switchView(b.dataset.view)));
     document.addEventListener("click", onAction);
