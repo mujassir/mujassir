@@ -1,6 +1,6 @@
 {
   "_note": "Written from App Store Connect. See catalogue-sync/APP_STORE_UPDATE.md in mujassir/mobile-apps.",
-  "checkedAt": "2026-12-04T19:29:15Z",
+  "checkedAt": "2026-12-05T12:33:48Z",
   "apps": {
     "cassette": {
       "live": {
@@ -21,28 +21,28 @@
         "date": "2026-12-04"
       },
       "notes": "1.4.0 adds the iPhone tab bar and equalizer",
-      "checkedAt": "2026-12-04T19:29:15Z"
+      "checkedAt": "2026-12-05T12:33:48Z"
     },
     "offload": {
       "live": {
-        "version": "1.0.2",
-        "build": "1",
+        "version": "1.1.0",
+        "build": "2",
         "date": ""
       },
       "review": {
-        "version": "1.1.0",
-        "build": "2",
+        "version": "1.2.0",
+        "build": "3",
         "status": "Waiting for Review",
-        "date": "2026-12-04"
+        "date": "2026-12-05"
       },
       "testflight": {
-        "version": "1.1.0",
-        "build": "2",
+        "version": "1.2.0",
+        "build": "3",
         "status": "Ready to Submit",
-        "date": "2026-12-04"
+        "date": "2026-12-05"
       },
-      "notes": "1.1.0 adds pCloud",
-      "checkedAt": "2026-12-04T19:29:15Z"
+      "notes": "1.2.0 adds Shrink",
+      "checkedAt": "2026-12-05T12:33:48Z"
     },
     "staylow": {
       "live": null,
@@ -59,7 +59,7 @@
         "date": "2026-12-03"
       },
       "notes": "First version in review; TestFlight is at 1.2.0 (1)",
-      "checkedAt": "2026-12-04T19:29:15Z"
+      "checkedAt": "2026-12-05T12:33:48Z"
     },
     "runcheck": {
       "live": {
@@ -75,7 +75,7 @@
         "date": "2026-12-01"
       },
       "notes": "",
-      "checkedAt": "2026-12-04T19:29:15Z"
+      "checkedAt": "2026-12-05T12:33:48Z"
     },
     "cutnweld": {
       "live": null,
@@ -92,7 +92,7 @@
         "date": "2026-12-01"
       },
       "notes": "1.0.0 rejected; message from App Review to answer",
-      "checkedAt": "2026-12-04T19:29:15Z"
+      "checkedAt": "2026-12-05T12:33:48Z"
     },
     "receiptvault": {
       "live": null,
@@ -104,7 +104,7 @@
       },
       "testflight": null,
       "notes": "Not submitted; no builds in TestFlight",
-      "checkedAt": "2026-12-04T19:29:15Z"
+      "checkedAt": "2026-12-05T12:33:48Z"
     }
   }
 }
