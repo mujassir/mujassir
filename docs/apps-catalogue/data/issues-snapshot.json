@@ -1,112 +1,127 @@
 {
- "generated_at": "2026-12-05T09:56:12Z",
+ "generated_at": "2026-12-05T12:34:07Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
     {
+     "number": 25,
+     "title": "Submit Offload 1.2.0 (3) for App Review (Shrink)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-storage-manager/issues/25",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": "1.2.0",
+     "created_at": "2026-12-05T12:27:42Z",
+     "closed_at": null,
+     "updated_at": "2026-12-05T12:32:55Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
      "number": 23,
      "title": "Duplicate finder: recognise shrunk copies and their originals",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-storage-manager/issues/23",
      "labels": [
       "enhancement"
      ],
      "milestone": "1.2.0",
      "created_at": "2026-12-05T08:27:05Z",
-     "closed_at": null,
-     "updated_at": "2026-12-05T08:30:01Z",
+     "closed_at": "2026-12-05T12:32:46Z",
+     "updated_at": "2026-12-05T12:32:46Z",
      "assignees": [],
-     "comments": 0
+     "comments": 1
     },
     {
      "number": 22,
      "title": "Shortcuts action: \"Shrink large videos\"",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-storage-manager/issues/22",
      "labels": [
       "enhancement"
      ],
      "milestone": "1.2.0",
      "created_at": "2026-12-05T08:27:04Z",
-     "closed_at": null,
-     "updated_at": "2026-12-05T08:30:00Z",
+     "closed_at": "2026-12-05T12:32:44Z",
+     "updated_at": "2026-12-05T12:32:44Z",
      "assignees": [],
-     "comments": 0
+     "comments": 1
     },
     {
      "number": 21,
      "title": "Automatic shrinking overnight (Pro)",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-storage-manager/issues/21",
      "labels": [
       "enhancement"
      ],
      "milestone": "1.2.0",
      "created_at": "2026-12-05T08:27:04Z",
-     "closed_at": null,
-     "updated_at": "2026-12-05T08:29:59Z",
+     "closed_at": "2026-12-05T12:32:41Z",
+     "updated_at": "2026-12-05T12:32:41Z",
      "assignees": [],
-     "comments": 0
+     "comments": 1
     },
     {
      "number": 20,
      "title": "Learn from real shrink results to improve estimates",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-storage-manager/issues/20",
      "labels": [
       "enhancement"
      ],
      "milestone": "1.2.0",
      "created_at": "2026-12-05T08:27:03Z",
-     "closed_at": null,
-     "updated_at": "2026-12-05T08:29:57Z",
+     "closed_at": "2026-12-05T12:32:39Z",
+     "updated_at": "2026-12-05T12:32:39Z",
      "assignees": [],
-     "comments": 0
+     "comments": 1
     },
     {
      "number": 19,
      "title": "Preview a shrink before committing",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-storage-manager/issues/19",
      "labels": [
       "enhancement"
      ],
      "milestone": "1.2.0",
      "created_at": "2026-12-05T08:27:02Z",
-     "closed_at": null,
-     "updated_at": "2026-12-05T08:29:56Z",
+     "closed_at": "2026-12-05T12:32:36Z",
+     "updated_at": "2026-12-05T12:32:36Z",
      "assignees": [],
-     "comments": 0
+     "comments": 1
     },
     {
      "number": 18,
      "title": "Storage tab card: \"Shrink 12 large videos, save about 9 GB\"",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-storage-manager/issues/18",
      "labels": [
       "enhancement"
      ],
      "milestone": "1.2.0",
      "created_at": "2026-12-05T08:27:01Z",
-     "closed_at": null,
-     "updated_at": "2026-12-05T08:29:55Z",
+     "closed_at": "2026-12-05T12:32:33Z",
+     "updated_at": "2026-12-05T12:32:33Z",
      "assignees": [],
-     "comments": 0
+     "comments": 1
     },
     {
      "number": 17,
      "title": "Shrink and keep the original in the cloud",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-storage-manager/issues/17",
      "labels": [
       "enhancement"
      ],
      "milestone": "1.2.0",
      "created_at": "2026-12-05T08:27:00Z",
-     "closed_at": null,
-     "updated_at": "2026-12-05T08:29:54Z",
+     "closed_at": "2026-12-05T12:32:08Z",
+     "updated_at": "2026-12-05T12:32:08Z",
      "assignees": [],
-     "comments": 0
+     "comments": 1
     },
     {
      "number": 16,
@@ -206,7 +221,7 @@
     {
      "number": 10,
      "title": "Shrink instead of move: re-encode large videos on the iPhone",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-storage-manager/issues/10",
      "labels": [
       "enhancement",
@@ -215,10 +230,10 @@
      ],
      "milestone": "1.2.0",
      "created_at": "2026-12-04T14:46:24Z",
-     "closed_at": null,
-     "updated_at": "2026-12-05T08:29:53Z",
+     "closed_at": "2026-12-05T12:32:05Z",
+     "updated_at": "2026-12-05T12:32:05Z",
      "assignees": [],
-     "comments": 0
+     "comments": 1
     },
     {
      "number": 9,
@@ -348,8 +363,8 @@
      "title": "1.2.0",
      "state": "open",
      "due_on": null,
-     "open_issues": 8,
-     "closed_issues": 1,
+     "open_issues": 1,
+     "closed_issues": 9,
      "html_url": "https://github.com/mujassir/ios-storage-manager/milestone/1",
      "description": "Shrink: re-encode large videos on the iPhone (#10) and its follow-ups.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     }
