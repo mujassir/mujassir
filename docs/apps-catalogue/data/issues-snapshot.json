@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T12:35:30Z",
+ "generated_at": "2026-12-06T09:51:14Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
@@ -372,6 +372,19 @@
   },
   "mujassir/game-stay-low": {
    "issues": [
+    {
+     "number": 39,
+     "title": "Multiplayer game play setup",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/39",
+     "labels": [],
+     "milestone": null,
+     "created_at": "2026-12-06T00:31:50Z",
+     "closed_at": null,
+     "updated_at": "2026-12-06T00:31:50Z",
+     "assignees": [],
+     "comments": 0
+    },
     {
      "number": 38,
      "title": "CI: build and test on every push to develop",
@@ -936,6 +949,141 @@
   "mujassir/ios-music-player": {
    "issues": [
     {
+     "number": 28,
+     "title": "Play Ogg Vorbis and Opus files",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/28",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-06T02:20:13Z",
+     "closed_at": null,
+     "updated_at": "2026-12-06T02:20:13Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 27,
+     "title": "Keep iCloud and cloud folders playable offline",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/27",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-06T02:20:13Z",
+     "closed_at": null,
+     "updated_at": "2026-12-06T02:20:13Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 26,
+     "title": "Wi-Fi transfer: add songs from a computer's browser",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/26",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-06T02:20:12Z",
+     "closed_at": null,
+     "updated_at": "2026-12-06T02:20:12Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 25,
+     "title": "Import albums from ZIP files (and Bandcamp downloads)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/25",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-06T02:20:11Z",
+     "closed_at": null,
+     "updated_at": "2026-12-06T02:20:11Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 24,
+     "title": "More free sources: ccMixter and Musopen",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/24",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-06T02:20:10Z",
+     "closed_at": null,
+     "updated_at": "2026-12-06T02:20:10Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 23,
+     "title": "Podcasts: subscribe by RSS feed and download episodes",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/23",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-06T02:20:10Z",
+     "closed_at": null,
+     "updated_at": "2026-12-06T02:20:10Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 22,
+     "title": "Free public-domain audiobooks from LibriVox",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/22",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-06T02:20:09Z",
+     "closed_at": null,
+     "updated_at": "2026-12-06T02:20:09Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 21,
+     "title": "Download Creative Commons music from Jamendo",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/21",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-06T02:17:23Z",
+     "closed_at": null,
+     "updated_at": "2026-12-06T02:17:23Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 20,
+     "title": "Download free music from the Internet Archive",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/20",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-06T02:17:23Z",
+     "closed_at": null,
+     "updated_at": "2026-12-06T02:17:27Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
      "number": 19,
      "title": "Release Cassette 1.4.0 (3) to TestFlight",
      "state": "closed",
@@ -1118,6 +1266,111 @@
   },
   "mujassir/ios-fitness-app": {
    "issues": [
+    {
+     "number": 26,
+     "title": "Apple Watch app with complication",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/26",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-06T09:27:24Z",
+     "closed_at": null,
+     "updated_at": "2026-12-06T09:27:24Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 25,
+     "title": "Lock Screen widgets",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/25",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-06T09:27:23Z",
+     "closed_at": null,
+     "updated_at": "2026-12-06T09:27:23Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 24,
+     "title": "Optional evening reminder when close to the step goal",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/24",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-06T09:27:21Z",
+     "closed_at": null,
+     "updated_at": "2026-12-06T09:27:21Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 23,
+     "title": "Onboarding: add a goals step after the mode picker",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/23",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-06T09:27:19Z",
+     "closed_at": null,
+     "updated_at": "2026-12-06T09:27:19Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 22,
+     "title": "Streaks: days in a row meeting the step goal",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/22",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-06T09:27:18Z",
+     "closed_at": null,
+     "updated_at": "2026-12-06T09:27:18Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 21,
+     "title": "Weekly view: show which days met the daily goal (5 of 7)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/21",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-06T09:27:16Z",
+     "closed_at": null,
+     "updated_at": "2026-12-06T09:27:16Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 20,
+     "title": "Use step length and weight from Apple Health",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/20",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-06T09:27:14Z",
+     "closed_at": null,
+     "updated_at": "2026-12-06T09:27:14Z",
+     "assignees": [],
+     "comments": 0
+    },
     {
      "number": 19,
      "title": "Improvement: Change goals default values",
