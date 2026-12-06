@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T13:17:36Z",
+ "generated_at": "2026-12-06T14:25:06Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
@@ -1293,13 +1293,13 @@
     {
      "number": 27,
      "title": "Submit RunCheck 1.4.0 (1) for App Review",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-fitness-app/issues/27",
      "labels": [],
      "milestone": null,
      "created_at": "2026-12-06T12:19:26Z",
-     "closed_at": null,
-     "updated_at": "2026-12-06T12:37:31Z",
+     "closed_at": "2026-12-06T14:22:22Z",
+     "updated_at": "2026-12-06T14:22:22Z",
      "assignees": [],
      "comments": 2
     },
@@ -1484,15 +1484,15 @@
     {
      "number": 14,
      "title": "Localize the app and App Store listing (Arabic first)",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-fitness-app/issues/14",
      "labels": [
       "enhancement"
      ],
      "milestone": null,
      "created_at": "2026-12-04T14:58:27Z",
-     "closed_at": null,
-     "updated_at": "2026-12-04T14:58:27Z",
+     "closed_at": "2026-12-06T14:22:30Z",
+     "updated_at": "2026-12-06T14:22:30Z",
      "assignees": [],
      "comments": 0
     },
