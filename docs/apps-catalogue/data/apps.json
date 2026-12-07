@@ -70,9 +70,9 @@
       "appStoreName": "Stay Low 2D",
       "repo": "mujassir/game-stay-low",
       "bundleId": "com.mujassir.staylow",
-      "appStoreId": "",
-      "website": "",
-      "platforms": "iOS (iPhone)",
+      "appStoreId": "6841689693",
+      "website": "https://mujassir.com/staylow/",
+      "platforms": "iOS (iPhone, iPad)",
       "minOS": "iOS 17.0",
       "category": "Games",
       "description": "Rising bars, falling ball: hit the top or the saw at the bottom and it's game over. SpriteKit, SwiftUI, Game Center.",
@@ -80,10 +80,10 @@
       "appStore": {
         "version": "1.0.0",
         "build": "3",
-        "status": "In Review",
-        "date": "2026-12-02",
-        "live": "",
-        "notes": "First version in review; TestFlight is at 1.2.0 (1). App Store Connect, checked 2026-12-05"
+        "status": "Ready for Distribution",
+        "date": "2026-12-08",
+        "live": "1.0.0 (3)",
+        "notes": "Live on the App Store as Stay Low 2D. App Store listing https://apps.apple.com/us/app/stay-low-2d/id6841689693"
       },
       "testflight": [
         {

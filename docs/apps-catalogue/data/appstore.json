@@ -45,21 +45,20 @@
       "checkedAt": "2026-12-05T12:33:48Z"
     },
     "staylow": {
-      "live": null,
-      "review": {
+      "live": {
         "version": "1.0.0",
         "build": "3",
-        "status": "In Review",
-        "date": "2026-12-02"
+        "date": "2026-12-08"
       },
+      "review": null,
       "testflight": {
         "version": "1.2.0",
         "build": "1",
         "status": "Ready to Submit",
         "date": "2026-12-03"
       },
-      "notes": "First version in review; TestFlight is at 1.2.0 (1)",
-      "checkedAt": "2026-12-05T12:33:48Z"
+      "notes": "Live on the App Store as Stay Low 2D (id 6841689693)",
+      "checkedAt": "2026-12-08T00:00:00Z"
     },
     "runcheck": {
       "live": {
