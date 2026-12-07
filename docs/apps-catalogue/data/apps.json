@@ -1,6 +1,6 @@
 {
   "_note": "Seed data. App Store status as shown in App Store Connect on 4 Dec 2026 (app list: version and status icon; builds are not shown there). 'version' is the newest version in App Store Connect, 'live' the version on sale. Edits made in the web app are saved in the browser; use Export to save them back to this file.",
-  "updated": "2026-12-07T06:54:27.026Z",
+  "updated": "2026-12-07T07:54:47.482Z",
   "apps": [
     {
       "id": "offload",
@@ -133,7 +133,7 @@
       "minOS": "iOS 17.0 / macOS 15.0",
       "category": "Music",
       "description": "Offline music player for local audio files. Now Playing widget, CarPlay, Siri and App Intents.",
-      "devVersion": "1.3.1 (1)",
+      "devVersion": "1.4.2 (1)",
       "appStore": {
         "version": "1.4.0",
         "build": "3",
@@ -163,9 +163,9 @@
       "mainVersion": "1.2.0 (2)",
       "github": {
         "defaultBranch": "main",
-        "pushedAt": "2026-12-07T06:50:46Z",
+        "pushedAt": "2026-12-07T07:07:15Z",
         "stars": 0,
-        "openIssues": 18,
+        "openIssues": 19,
         "archived": false,
         "latestRelease": null,
         "versionBranch": "develop"

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T06:54:27Z",
+ "generated_at": "2026-12-07T07:54:47Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
@@ -972,6 +972,19 @@
   },
   "mujassir/ios-music-player": {
    "issues": [
+    {
+     "number": 30,
+     "title": "Submit Cassette 1.4.2 (1) for App Store review",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-music-player/issues/30",
+     "labels": [],
+     "milestone": null,
+     "created_at": "2026-12-07T07:09:31Z",
+     "closed_at": null,
+     "updated_at": "2026-12-07T07:09:31Z",
+     "assignees": [],
+     "comments": 0
+    },
     {
      "number": 29,
      "title": "Playback doesn't resume after a call, Siri or other audio interruption",
