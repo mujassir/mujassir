@@ -1,6 +1,6 @@
 {
   "_note": "Seed data. App Store status as shown in App Store Connect on 4 Dec 2026 (app list: version and status icon; builds are not shown there). 'version' is the newest version in App Store Connect, 'live' the version on sale. Edits made in the web app are saved in the browser; use Export to save them back to this file.",
-  "updated": "2026-12-07T20:47:21.344Z",
+  "updated": "2026-12-07T20:55:37.996Z",
   "apps": [
     {
       "id": "offload",
@@ -92,14 +92,21 @@
       "description": "Rising bars, falling ball: hit the top or the saw at the bottom and it's game over. SpriteKit, SwiftUI, Game Center.",
       "devVersion": "1.1.0 (4)",
       "appStore": {
-        "version": "1.0.0",
-        "build": "3",
-        "status": "In Review",
-        "date": "2026-12-02",
-        "live": "",
-        "notes": "First version in review; TestFlight is at 1.2.0 (1). App Store Connect, checked 2026-12-05"
+        "version": "1.3.0",
+        "build": "2",
+        "status": "Waiting for Review",
+        "date": "2026-12-07",
+        "live": "1.2.0 (1)",
+        "notes": "1.3.0 adds seven Game Center leaderboards, streak recovery, a 2× Speed unlock and power-up demos; challenges come later; 1.2.0 is live. App Store Connect, checked 2026-12-07"
       },
       "testflight": [
+        {
+          "version": "1.3.0",
+          "build": "2",
+          "date": "2026-12-07",
+          "status": "Ready to Submit",
+          "notes": ""
+        },
         {
           "version": "1.2.0",
           "build": "1",
