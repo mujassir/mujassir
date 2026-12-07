@@ -1,6 +1,6 @@
 {
   "_note": "Written from App Store Connect. See catalogue-sync/APP_STORE_UPDATE.md in mujassir/mobile-apps.",
-  "checkedAt": "2026-12-06T14:21:33Z",
+  "checkedAt": "2026-12-07T15:49:08Z",
   "apps": {
     "cassette": {
       "live": {
@@ -63,24 +63,24 @@
     },
     "runcheck": {
       "live": {
-        "version": "1.3.0",
-        "build": "3",
-        "date": ""
+        "version": "1.4.0",
+        "build": "1",
+        "date": "2026-12-06"
       },
       "review": {
-        "version": "1.4.0",
-        "build": "1",
+        "version": "1.4.1",
+        "build": "2",
         "status": "Waiting for Review",
-        "date": "2026-12-06"
+        "date": "2026-12-07"
       },
       "testflight": {
-        "version": "1.4.0",
-        "build": "1",
+        "version": "1.4.1",
+        "build": "2",
         "status": "Ready to Submit",
-        "date": "2026-12-06"
+        "date": "2026-12-07"
       },
-      "notes": "1.4.0 adds Arabic (with an Arabic App Store listing) and easier default goals",
-      "checkedAt": "2026-12-06T14:21:33Z"
+      "notes": "1.4.1 adds a Sleep tab (off by default) and a sleep goal; 1.4.0 (Arabic) is live",
+      "checkedAt": "2026-12-07T15:49:08Z"
     },
     "cutnweld": {
       "live": null,
