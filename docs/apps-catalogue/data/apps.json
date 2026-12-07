@@ -1,6 +1,6 @@
 {
   "_note": "Seed data. App Store status as shown in App Store Connect on 4 Dec 2026 (app list: version and status icon; builds are not shown there). 'version' is the newest version in App Store Connect, 'live' the version on sale. Edits made in the web app are saved in the browser; use Export to save them back to this file.",
-  "updated": "2026-12-07T19:54:58.538Z",
+  "updated": "2026-12-07T20:47:21.344Z",
   "apps": [
     {
       "id": "offload",
@@ -70,7 +70,7 @@
       "icon": "icons/offload.png",
       "github": {
         "defaultBranch": "main",
-        "pushedAt": "2026-12-07T15:52:54Z",
+        "pushedAt": "2026-12-07T20:01:07Z",
         "stars": 0,
         "openIssues": 10,
         "archived": false,
@@ -120,9 +120,9 @@
       "mainVersion": "1.1.0 (4)",
       "github": {
         "defaultBranch": "main",
-        "pushedAt": "2026-12-07T08:25:19Z",
+        "pushedAt": "2026-12-07T20:30:09Z",
         "stars": 0,
-        "openIssues": 35,
+        "openIssues": 32,
         "archived": false,
         "latestRelease": null,
         "versionBranch": "develop"
