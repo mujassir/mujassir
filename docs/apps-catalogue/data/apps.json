@@ -1,6 +1,6 @@
 {
   "_note": "Seed data. App Store status as shown in App Store Connect on 4 Dec 2026 (app list: version and status icon; builds are not shown there). 'version' is the newest version in App Store Connect, 'live' the version on sale. Edits made in the web app are saved in the browser; use Export to save them back to this file.",
-  "updated": "2026-12-06T09:51:14.178Z",
+  "updated": "2026-12-07T21:47:42.253Z",
   "apps": [
     {
       "id": "offload",
@@ -14,16 +14,30 @@
       "minOS": "iOS 26.0",
       "category": "Utilities",
       "description": "Frees iPhone storage by moving videos to cloud storage. File Provider and Home Screen widget extensions.",
-      "devVersion": "1.2.0 (3)",
+      "devVersion": "1.4.0 (1)",
       "appStore": {
-        "version": "1.2.0",
-        "build": "3",
+        "version": "1.4.0",
+        "build": "1",
         "status": "Waiting for Review",
-        "date": "2026-12-05",
-        "live": "1.1.0 (2)",
-        "notes": "1.2.0 adds Shrink. App Store Connect, checked 2026-12-05"
+        "date": "2026-12-07",
+        "live": "1.3.0 (2)",
+        "notes": "1.3.0 is live; 1.4.0 adds Arabic, with an Arabic App Store listing. App Store Connect, checked 2026-12-07"
       },
       "testflight": [
+        {
+          "version": "1.4.0",
+          "build": "1",
+          "date": "2026-12-07",
+          "status": "Ready to Submit",
+          "notes": ""
+        },
+        {
+          "version": "1.3.0",
+          "build": "2",
+          "date": "2026-12-06",
+          "status": "Ready to Submit",
+          "notes": ""
+        },
         {
           "version": "1.2.0",
           "build": "3",
@@ -56,7 +70,7 @@
       "icon": "icons/offload.png",
       "github": {
         "defaultBranch": "main",
-        "pushedAt": "2026-12-05T12:35:07Z",
+        "pushedAt": "2026-12-07T20:01:07Z",
         "stars": 0,
         "openIssues": 10,
         "archived": false,
@@ -78,14 +92,21 @@
       "description": "Rising bars, falling ball: hit the top or the saw at the bottom and it's game over. SpriteKit, SwiftUI, Game Center.",
       "devVersion": "1.1.0 (4)",
       "appStore": {
-        "version": "1.0.0",
-        "build": "3",
-        "status": "Ready for Distribution",
-        "date": "2026-12-08",
-        "live": "1.0.0 (3)",
-        "notes": "Live on the App Store as Stay Low 2D. App Store listing https://apps.apple.com/us/app/stay-low-2d/id6841689693"
+        "version": "1.3.0",
+        "build": "2",
+        "status": "Waiting for Review",
+        "date": "2026-12-07",
+        "live": "1.2.0 (1)",
+        "notes": "1.3.0 adds seven Game Center leaderboards, streak recovery, a 2\u00d7 Speed unlock and power-up demos; challenges come later; 1.2.0 is live. App Store Connect, checked 2026-12-07. Listing https://apps.apple.com/us/app/stay-low-2d/id6841689693"
       },
       "testflight": [
+        {
+          "version": "1.3.0",
+          "build": "2",
+          "date": "2026-12-07",
+          "status": "Ready to Submit",
+          "notes": ""
+        },
         {
           "version": "1.2.0",
           "build": "1",
@@ -106,9 +127,9 @@
       "mainVersion": "1.1.0 (4)",
       "github": {
         "defaultBranch": "main",
-        "pushedAt": "2026-12-03T21:15:54Z",
+        "pushedAt": "2026-12-07T20:58:38Z",
         "stars": 0,
-        "openIssues": 33,
+        "openIssues": 32,
         "archived": false,
         "latestRelease": null,
         "versionBranch": "develop"
@@ -126,7 +147,7 @@
       "minOS": "iOS 17.0 / macOS 15.0",
       "category": "Music",
       "description": "Offline music player for local audio files. Now Playing widget, CarPlay, Siri and App Intents.",
-      "devVersion": "1.3.1 (1)",
+      "devVersion": "1.4.2 (1)",
       "appStore": {
         "version": "1.4.0",
         "build": "3",
@@ -156,9 +177,9 @@
       "mainVersion": "1.2.0 (2)",
       "github": {
         "defaultBranch": "main",
-        "pushedAt": "2026-12-04T16:53:11Z",
+        "pushedAt": "2026-12-07T07:07:15Z",
         "stars": 0,
-        "openIssues": 17,
+        "openIssues": 19,
         "archived": false,
         "latestRelease": null,
         "versionBranch": "develop"
@@ -176,16 +197,30 @@
       "minOS": "iOS 18.0",
       "category": "Health & Fitness / Sports",
       "description": "Personal fitness app to track walks and runs, progress and goals. Includes a WidgetKit extension.",
-      "devVersion": "1.3.0 (3)",
+      "devVersion": "1.4.1 (2)",
       "appStore": {
-        "version": "1.3.0",
-        "build": "3",
-        "status": "Ready for Distribution",
-        "date": "",
-        "live": "1.3.0 (3)",
-        "notes": "App Store Connect, checked 2026-12-05"
+        "version": "1.4.1",
+        "build": "2",
+        "status": "Waiting for Review",
+        "date": "2026-12-07",
+        "live": "1.4.0 (1)",
+        "notes": "1.4.1 adds a Sleep tab (off by default) and a sleep goal; 1.4.0 (Arabic) is live. App Store Connect, checked 2026-12-07"
       },
       "testflight": [
+        {
+          "version": "1.4.1",
+          "build": "2",
+          "date": "2026-12-07",
+          "status": "Ready to Submit",
+          "notes": ""
+        },
+        {
+          "version": "1.4.0",
+          "build": "1",
+          "date": "2026-12-06",
+          "status": "Ready to Submit",
+          "notes": ""
+        },
         {
           "version": "1.3.0",
           "build": "3",
@@ -210,12 +245,12 @@
         }
       ],
       "icon": "icons/runcheck.png",
-      "mainVersion": "1.3.0 (3)",
+      "mainVersion": "1.4.0 (1)",
       "github": {
         "defaultBranch": "main",
-        "pushedAt": "2026-12-01T17:07:00Z",
+        "pushedAt": "2026-12-07T15:57:44Z",
         "stars": 0,
-        "openIssues": 12,
+        "openIssues": 13,
         "archived": false,
         "latestRelease": null,
         "versionBranch": "develop"
