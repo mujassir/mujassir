@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T07:54:47Z",
+ "generated_at": "2026-12-07T12:43:22Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
@@ -1316,6 +1316,21 @@
   },
   "mujassir/ios-fitness-app": {
    "issues": [
+    {
+     "number": 28,
+     "title": "Sleep tab: daily, weekly and monthly sleep from Apple Health",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/28",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-07T11:31:15Z",
+     "closed_at": null,
+     "updated_at": "2026-12-07T11:31:15Z",
+     "assignees": [],
+     "comments": 0
+    },
     {
      "number": 27,
      "title": "Submit RunCheck 1.4.0 (1) for App Review",
