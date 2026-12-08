@@ -1,6 +1,6 @@
 {
   "_note": "Seed data. App Store status as shown in App Store Connect on 4 Dec 2026 (app list: version and status icon; builds are not shown there). 'version' is the newest version in App Store Connect, 'live' the version on sale. Edits made in the web app are saved in the browser; use Export to save them back to this file.",
-  "updated": "2026-12-08T21:24:20.573Z",
+  "updated": "2026-12-08T21:57:25.748Z",
   "apps": [
     {
       "id": "offload",
@@ -14,16 +14,23 @@
       "minOS": "iOS 26.0",
       "category": "Utilities",
       "description": "Frees iPhone storage by moving videos to cloud storage. File Provider and Home Screen widget extensions.",
-      "devVersion": "1.4.0 (1)",
+      "devVersion": "1.4.1 (1)",
       "appStore": {
-        "version": "1.4.0",
+        "version": "1.4.1",
         "build": "1",
         "status": "Waiting for Review",
-        "date": "2026-12-07",
-        "live": "1.3.0 (2)",
-        "notes": "1.3.0 is live; 1.4.0 adds Arabic, with an Arabic App Store listing. App Store Connect, checked 2026-12-07"
+        "date": "2026-12-09",
+        "live": "1.4.0 (1)",
+        "notes": "1.4.1 improves iPad (readable width, tab bar top or bottom, iPad wording); 1.4.0 (Arabic) is live. App Store Connect, checked 2026-12-08"
       },
       "testflight": [
+        {
+          "version": "1.4.1",
+          "build": "1",
+          "date": "2026-12-09",
+          "status": "Ready to Submit",
+          "notes": ""
+        },
         {
           "version": "1.4.0",
           "build": "1",
@@ -70,9 +77,9 @@
       "icon": "icons/offload.png",
       "github": {
         "defaultBranch": "main",
-        "pushedAt": "2026-12-08T15:26:51Z",
+        "pushedAt": "2026-12-08T21:26:29Z",
         "stars": 0,
-        "openIssues": 9,
+        "openIssues": 10,
         "archived": false,
         "latestRelease": null,
         "versionBranch": "develop"
@@ -98,7 +105,7 @@
         "status": "Waiting for Review",
         "date": "2026-12-09",
         "live": "1.3.0 (2)",
-        "notes": "1.3.1 adds iPad support (portrait, scaled-up layout); 1.3.0 (leaderboards, streak recovery, 2× unlock) is live. App Store Connect, checked 2026-12-08"
+        "notes": "1.3.1 adds iPad support (portrait, scaled-up layout); 1.3.0 (leaderboards, streak recovery, 2× unlock) is live; 16 achievements and 7 challenges with images are ready in App Store Connect for a later version. App Store Connect, checked 2026-12-08"
       },
       "testflight": [
         {
@@ -205,16 +212,23 @@
       "minOS": "iOS 18.0",
       "category": "Health & Fitness / Sports",
       "description": "Personal fitness app to track walks and runs, progress and goals. Includes a WidgetKit extension.",
-      "devVersion": "1.5.0 (1)",
+      "devVersion": "1.5.0 (2)",
       "appStore": {
-        "version": "1.4.1",
-        "build": "2",
-        "status": "Waiting for Review",
-        "date": "2026-12-07",
-        "live": "1.4.0 (1)",
-        "notes": "1.4.1 adds a Sleep tab (off by default) and a sleep goal; 1.4.0 (Arabic) is live. App Store Connect, checked 2026-12-07"
+        "version": "1.5.0",
+        "build": "",
+        "status": "Prepare for Submission",
+        "date": "",
+        "live": "1.4.1 (2)",
+        "notes": "1.5.0 (Siri and Shortcuts, step streaks, step length and weight) not submitted yet; build 2 processing (build 1 failed, error 90626); 1.4.1 (Sleep tab) is live. App Store Connect, checked 2026-12-08"
       },
       "testflight": [
+        {
+          "version": "1.5.0",
+          "build": "2",
+          "date": "2026-12-09",
+          "status": "Processing",
+          "notes": ""
+        },
         {
           "version": "1.4.1",
           "build": "2",
@@ -256,9 +270,9 @@
       "mainVersion": "1.4.1 (2)",
       "github": {
         "defaultBranch": "main",
-        "pushedAt": "2026-12-08T21:21:46Z",
+        "pushedAt": "2026-12-08T21:49:45Z",
         "stars": 0,
-        "openIssues": 10,
+        "openIssues": 11,
         "archived": false,
         "latestRelease": null,
         "versionBranch": "develop"
