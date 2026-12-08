@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-08T14:25:35Z",
+ "generated_at": "2026-12-08T15:27:18Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
     {
      "number": 27,
      "title": "Release Offload 1.4.0 (Arabic): TestFlight, screenshots, App Review",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-storage-manager/issues/27",
      "labels": [
       "enhancement"
      ],
      "milestone": "1.4.0",
      "created_at": "2026-12-07T15:55:57Z",
-     "closed_at": null,
-     "updated_at": "2026-12-07T20:01:26Z",
+     "closed_at": "2026-12-08T15:10:59Z",
+     "updated_at": "2026-12-08T15:10:59Z",
      "assignees": [],
      "comments": 1
     },
@@ -411,8 +411,8 @@
      "title": "1.4.0",
      "state": "open",
      "due_on": null,
-     "open_issues": 1,
-     "closed_issues": 0,
+     "open_issues": 0,
+     "closed_issues": 1,
      "html_url": "https://github.com/mujassir/ios-storage-manager/milestone/3",
      "description": null
     }
@@ -1433,28 +1433,28 @@
     {
      "number": 29,
      "title": "Release RunCheck 1.4.1 (2) with the Sleep tab",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-fitness-app/issues/29",
      "labels": [],
      "milestone": null,
      "created_at": "2026-12-07T15:08:58Z",
-     "closed_at": null,
-     "updated_at": "2026-12-07T15:08:58Z",
+     "closed_at": "2026-12-08T15:08:39Z",
+     "updated_at": "2026-12-08T15:12:06Z",
      "assignees": [],
      "comments": 0
     },
     {
      "number": 28,
      "title": "Sleep tab: daily, weekly and monthly sleep from Apple Health",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-fitness-app/issues/28",
      "labels": [
       "enhancement"
      ],
      "milestone": null,
      "created_at": "2026-12-07T11:31:15Z",
-     "closed_at": null,
-     "updated_at": "2026-12-07T11:31:15Z",
+     "closed_at": "2026-12-08T15:09:17Z",
+     "updated_at": "2026-12-08T15:09:17Z",
      "assignees": [],
      "comments": 0
     },
@@ -1579,13 +1579,13 @@
     {
      "number": 19,
      "title": "Improvement: Change goals default values",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-fitness-app/issues/19",
      "labels": [],
      "milestone": "1.4.0",
      "created_at": "2026-12-05T12:34:33Z",
-     "closed_at": null,
-     "updated_at": "2026-12-05T12:34:44Z",
+     "closed_at": "2026-12-08T15:12:22Z",
+     "updated_at": "2026-12-08T15:12:22Z",
      "assignees": [],
      "comments": 0
     },
@@ -1711,8 +1711,8 @@
      "title": "1.4.0",
      "state": "open",
      "due_on": null,
-     "open_issues": 1,
-     "closed_issues": 0,
+     "open_issues": 0,
+     "closed_issues": 1,
      "html_url": "https://github.com/mujassir/ios-fitness-app/milestone/1",
      "description": ""
     }
