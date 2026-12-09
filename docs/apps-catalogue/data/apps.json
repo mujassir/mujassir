@@ -1,6 +1,6 @@
 {
   "_note": "Seed data. App Store status as shown in App Store Connect on 4 Dec 2026 (app list: version and status icon; builds are not shown there). 'version' is the newest version in App Store Connect, 'live' the version on sale. Edits made in the web app are saved in the browser; use Export to save them back to this file.",
-  "updated": "2026-12-09T17:52:03.076Z",
+  "updated": "2026-12-09T18:52:23.755Z",
   "apps": [
     {
       "id": "offload",
@@ -14,7 +14,7 @@
       "minOS": "iOS 26.0",
       "category": "Utilities",
       "description": "Frees iPhone storage by moving videos to cloud storage. File Provider and Home Screen widget extensions.",
-      "devVersion": "1.4.1 (1)",
+      "devVersion": "1.4.2 (1)",
       "appStore": {
         "version": "1.4.1",
         "build": "1",
@@ -77,9 +77,9 @@
       "icon": "icons/offload.png",
       "github": {
         "defaultBranch": "main",
-        "pushedAt": "2026-12-09T16:28:03Z",
+        "pushedAt": "2026-12-09T17:54:12Z",
         "stars": 0,
-        "openIssues": 7,
+        "openIssues": 6,
         "archived": false,
         "latestRelease": null,
         "versionBranch": "develop"
@@ -142,9 +142,9 @@
       "mainVersion": "1.1.0 (4)",
       "github": {
         "defaultBranch": "main",
-        "pushedAt": "2026-12-09T16:09:42Z",
+        "pushedAt": "2026-12-09T18:51:32Z",
         "stars": 0,
-        "openIssues": 24,
+        "openIssues": 23,
         "archived": false,
         "latestRelease": null,
         "versionBranch": "develop"

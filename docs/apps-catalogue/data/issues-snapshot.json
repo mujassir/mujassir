@@ -1,8 +1,21 @@
 {
- "generated_at": "2026-12-09T16:27:21Z",
+ "generated_at": "2026-12-09T18:52:23Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
+    {
+     "number": 30,
+     "title": "Release Offload 1.4.2 (duplicate finder): TestFlight, App Review",
+     "state": "closed",
+     "html_url": "https://github.com/mujassir/ios-storage-manager/issues/30",
+     "labels": [],
+     "milestone": "1.4.2",
+     "created_at": "2026-12-09T17:54:30Z",
+     "closed_at": "2026-12-09T18:13:51Z",
+     "updated_at": "2026-12-09T18:13:51Z",
+     "assignees": [],
+     "comments": 0
+    },
     {
      "number": 29,
      "title": "Release Offload 1.4.1 (iPad): TestFlight, App Review",
@@ -202,7 +215,7 @@
     {
      "number": 14,
      "title": "Find duplicate and near-duplicate videos",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-storage-manager/issues/14",
      "labels": [
       "enhancement",
@@ -210,8 +223,8 @@
      ],
      "milestone": null,
      "created_at": "2026-12-04T14:46:33Z",
-     "closed_at": null,
-     "updated_at": "2026-12-04T14:46:33Z",
+     "closed_at": "2026-12-09T18:13:49Z",
+     "updated_at": "2026-12-09T18:13:49Z",
      "assignees": [],
      "comments": 0
     },
@@ -439,6 +452,15 @@
      "closed_issues": 1,
      "html_url": "https://github.com/mujassir/ios-storage-manager/milestone/4",
      "description": null
+    },
+    {
+     "title": "1.4.2",
+     "state": "open",
+     "due_on": null,
+     "open_issues": 0,
+     "closed_issues": 1,
+     "html_url": "https://github.com/mujassir/ios-storage-manager/milestone/5",
+     "description": null
     }
    ]
   },
@@ -447,15 +469,15 @@
     {
      "number": 48,
      "title": "App Review: Stay Low 1.3.2 readiness, What's New and release tasks",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/game-stay-low/issues/48",
      "labels": [
       "release"
      ],
      "milestone": null,
      "created_at": "2026-12-09T16:16:12Z",
-     "closed_at": null,
-     "updated_at": "2026-12-09T16:16:12Z",
+     "closed_at": "2026-12-09T17:52:49Z",
+     "updated_at": "2026-12-09T17:52:49Z",
      "assignees": [],
      "comments": 0
     },
