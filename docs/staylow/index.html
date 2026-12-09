@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Stay Low: One-Thumb Arcade Game</title>
-  <meta name="description" content="Stay Low is a one-thumb arcade game for iPhone and iPad. Bars rise forever: drop down, chain combos, grab rings and never touch the red line. No account, no ads, no purchases. Free on the App Store.">
+  <meta name="description" content="Stay Low is a one-thumb arcade game for iPhone and iPad. Bars rise forever: drop down, chain combos, grab rings and never touch the red line or the saw. One or two thumbs, no ads, no purchases. Free on the App Store.">
   <meta name="theme-color" content="#ece8ff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#14112b" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://mujassir.com/staylow/">
@@ -13,18 +13,18 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mujassir.com/staylow/">
   <meta property="og:title" content="Stay Low: One-Thumb Arcade Game">
-  <meta property="og:description" content="Bars rise forever. Drop down, chain combos and never touch the red line. Free on the App Store.">
+  <meta property="og:description" content="Bars rise forever. Drop down, chain combos and never touch the red line or the saw. Free on the App Store.">
   <meta property="og:image" content="https://mujassir.com/staylow/screenshots/01-gameplay.png?v=130">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Stay Low: One-Thumb Arcade Game">
-  <meta name="twitter:description" content="Bars rise forever. Drop down, chain combos and never touch the red line. Free on the App Store.">
+  <meta name="twitter:description" content="Bars rise forever. Drop down, chain combos and never touch the red line or the saw. Free on the App Store.">
   <meta name="twitter:image" content="https://mujassir.com/staylow/screenshots/01-gameplay.png?v=130">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="site.css?v=20261209">
+  <link rel="stylesheet" href="site.css?v=20261209b">
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -57,7 +57,7 @@
           <span class="wordmark__stay">stay</span>
           <span class="wordmark__low">low</span>
         </h1>
-        <p class="hero__lede">Bars rise forever and carry you up with them. Drop down, chain combos, grab rings and <strong>never touch the red line</strong>.</p>
+        <p class="hero__lede">Bars rise forever and carry you up with them. Drop down, chain combos, grab rings and <strong>never touch the red line</strong> at the top or the saw at the bottom.</p>
         <div class="hero__actions">
           <a class="btn btn--go" href="https://apps.apple.com/us/app/stay-low-2d/id6841689693" target="_blank" rel="noopener noreferrer">
             <svg class="apple" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
@@ -65,7 +65,7 @@
           </a>
           <a class="btn btn--soft" href="#how">how a round works</a>
         </div>
-        <p class="hero__fine">Free. No ads, no purchases, no account. iPhone &amp; iPad, iOS 17+.</p>
+        <p class="hero__fine">Free. No ads, no in-app purchases, no account. iPhone &amp; iPad, iOS 17+.</p>
       </div>
 
       <figure class="playfield" aria-labelledby="playfield-cap">
@@ -77,7 +77,7 @@
         <canvas id="pf-canvas" width="360" height="560" role="img" aria-label="A ball drops down through rising bars, collecting rings, while a red line waits at the top."></canvas>
         <div class="playfield__combo" id="pf-combo" aria-hidden="true"></div>
         <div class="playfield__over" id="pf-over" hidden>
-          <p>touched the top</p>
+          <p id="pf-over-text">touched the top</p>
           <button type="button" class="pill pill--light" id="pf-again">go again</button>
         </div>
         <figcaption id="playfield-cap" class="playfield__cap">
@@ -93,7 +93,7 @@
         <li><span class="strip__num">1</span> thumb</li>
         <li><span class="strip__num">0</span> ads</li>
         <li><span class="strip__num">0</span> purchases</li>
-        <li><span class="strip__num">6×</span> max combo</li>
+        <li><span class="strip__num">8</span> leaderboards</li>
         <li><span class="strip__num">∞</span> rising bars</li>
       </ul>
     </section>
@@ -117,7 +117,7 @@
             <path class="art-arrow" d="M112 60 h22 m-7 -6 l7 6 l-7 6"/>
           </svg>
           <h3>hold to move</h3>
-          <p>Hold the left or right half of the screen to roll the ball that way. Let go to stop. That’s the whole control scheme.</p>
+          <p>Hold the left or right half of the screen to roll the ball that way, and let go to stop. Prefer one hand? Switch to One thumb in Settings and just slide.</p>
         </li>
         <li class="step reveal" style="--tone: var(--sky)">
           <span class="step__n">02</span>
@@ -141,10 +141,10 @@
             <rect class="art-bar" x="56" y="92" width="80" height="9" rx="4.5"/>
             <path class="art-trail" d="M66 8 C 72 30, 76 60, 80 82"/>
             <circle class="art-ball" cx="80" cy="82" r="10"/>
-            <text class="art-combo" x="104" y="72">4×</text>
+            <text class="art-combo" x="100" y="72">3×</text>
           </svg>
           <h3>fall far, score big</h3>
-          <p>Drop past several bars in one fall to build a combo from 2× up to 6×. It only counts if you land safely, so every long fall is a gamble.</p>
+          <p>Skip bars in one drop for 200, 300, 400, then 500 for every bar after that, added up. Double if the drop started in the lower half. It only counts if you land safely.</p>
         </li>
         <li class="step reveal" style="--tone: var(--red)">
           <span class="step__n">04</span>
@@ -152,10 +152,11 @@
             <rect class="art-red" x="0" y="6" width="160" height="6" rx="3"/>
             <rect class="art-bar" x="40" y="30" width="80" height="9" rx="4.5"/>
             <circle class="art-ball art-ball--hot" cx="80" cy="20" r="10"/>
-            <path class="art-up" d="M20 100 v-26 m-6 7 l6 -7 l6 7 M140 100 v-26 m-6 7 l6 -7 l6 7"/>
+            <path class="art-up" d="M20 86 v-26 m-6 7 l6 -7 l6 7 M140 86 v-26 m-6 7 l6 -7 l6 7"/>
+            <path class="art-saw" d="M0 110 L0 100 L8 94 L16 100 L24 94 L32 100 L40 94 L48 100 L56 94 L64 100 L72 94 L80 100 L88 94 L96 100 L104 94 L112 100 L120 94 L128 100 L136 94 L144 100 L152 94 L160 100 L160 110 Z"/>
           </svg>
-          <h3>never touch the top</h3>
-          <p>Every 20 bars is a new level and the bars rise faster. The ball changes color as it gets close. Touch the red line and the round is over.</p>
+          <h3>not the top, not the saw</h3>
+          <p>Every 20 bars is a new level and the bars rise faster. Touch the red line at the top or the spinning saw at the bottom and the round is over.</p>
         </li>
       </ol>
     </section>
@@ -166,7 +167,7 @@
         <header class="section__head section__head--left reveal">
           <p class="kicker">power-ups</p>
           <h2 id="pu-title">tools for<br><span class="hl">tight spots.</span></h2>
-          <p>Rings fill your Burst meter. When it pulses, tap it. Later levels add more help.</p>
+          <p>Rings fill your Burst meter. When it pulses, tap it. Later levels add more help. Tap any power-up in How to Play to watch a demo.</p>
           <div class="phone phone--tilt">
             <img src="screenshots/03-power-ups.png?v=130" alt="Stay Low power-ups page: Burst, 2x, Magnet and Slowdown" width="603" height="1311" loading="lazy">
           </div>
@@ -178,14 +179,14 @@
             </span>
             <div>
               <h3>Burst</h3>
-              <p>Clears every bar on screen. Then catch the ball on a bottom line.</p>
+              <p>Clears every bar on screen, and the ball moves onto the next bar at the bottom.</p>
             </div>
           </li>
           <li class="power reveal" style="--tone: var(--violet)">
             <span class="power__badge power__badge--text" aria-hidden="true">2×</span>
             <div>
-              <h3>2×</h3>
-              <p>Doubles the rise speed and the points in the lower part of the screen.</p>
+              <h3>2× <small>shop unlock</small></h3>
+              <p>Doubles the speed and your points while you’re in the lower part of the screen. Double tap or hold for Auto.</p>
             </div>
           </li>
           <li class="power reveal" style="--tone: var(--red)">
@@ -222,8 +223,8 @@
         <article class="card card--rings reveal">
           <p class="card__tag"><i class="ring-dot"></i> rings</p>
           <h3>+25 a ring</h3>
-          <p>Gold rings sit on the bars. New players start with 500 rings and 10 gems.</p>
-          <p class="card__note">Daily gift with a 7-day streak, from 250 to 1,250 rings.</p>
+          <p>Gold rings sit on the bars. Get every ring on a bar of 3 or 4 for a +100 Sweep. New players start with 500 rings and 10 gems.</p>
+          <p class="card__note">Daily gift with a 7-day streak, from 250 to 1,250 rings. Missed a day or two? Keep the streak for 5 gems per missed day.</p>
         </article>
         <article class="card card--resume reveal">
           <p class="card__tag"><i class="gem-dot"></i> resume</p>
@@ -244,6 +245,58 @@
             <div><b>10</b><span>gems, first time each day</span></div>
           </div>
           <p class="card__note">After that, 1,000 rings make 5 gems.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Shop -->
+    <section class="section" id="shop" aria-labelledby="shop-title">
+      <header class="section__head reveal">
+        <p class="kicker">shop &amp; inventory</p>
+        <h2 id="shop-title">spend gems.<br><span class="hl">not money.</span></h2>
+        <p>Everything in the Shop costs gems, and gems are only earned by playing. Your Inventory shows what you own, turns items on or off and counts down the time left.</p>
+      </header>
+
+      <div class="shop">
+        <article class="card reveal">
+          <p class="card__tag"><i class="fire-dot"></i> auto burst</p>
+          <h3>a save when it counts</h3>
+          <p>When the ball would die and Burst is full, Burst fires by itself.</p>
+          <ul class="resume">
+            <li><span>1 / 3 / 5 saves</span><b>4 / 10 / 15 gems</b></li>
+            <li><span>1 hour, 1 per run</span><b>12 gems</b></li>
+            <li><span>1 hour, unlimited</span><b>30 gems</b></li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <p class="card__tag"><i class="gem-dot"></i> head start</p>
+          <h3>skip the slow part</h3>
+          <p>Start the next run at level 5 or 10, at that level’s speed. Score and time start at zero. One use per run.</p>
+          <ul class="resume">
+            <li><span>level 5</span><b>5 gems</b></li>
+            <li><span>level 10</span><b>12 gems</b></li>
+          </ul>
+          <p class="card__note">Unlocks once your best level is at least twice the start level.</p>
+        </article>
+        <article class="card reveal">
+          <p class="card__tag"><i class="gem-dot"></i> 2× speed</p>
+          <h3>yours to keep</h3>
+          <p>Adds the 2× button next to Burst. A one-time unlock for 5 gems once you’ve reached level 10. Already past level 10 when you updated? It’s free.</p>
+        </article>
+        <article class="card reveal">
+          <p class="card__tag"><i class="ring-dot"></i> doublers</p>
+          <h3>count it twice</h3>
+          <ul class="resume">
+            <li><span>Ring Doubler, 1 hour</span><b>5 gems</b></li>
+            <li><span>Ring Doubler, 1 day</span><b>20 gems</b></li>
+            <li><span>Gem Doubler, 30 min</span><b>15 gems</b></li>
+          </ul>
+          <p class="card__note">The clock runs whether you play or not.</p>
+        </article>
+        <article class="card card--wide reveal">
+          <p class="card__tag"><i class="ring-dot"></i> looks</p>
+          <h3>dress up a run</h3>
+          <p>Burst effects (Fireworks, Gem Shatter, Lightning), landing effects (Dust, Ripple, Stars) and bar styles (Neon, Wood, Ice, Candy), for a day or a week. Classic is always free.</p>
         </article>
       </div>
     </section>
@@ -334,23 +387,26 @@
         <article class="card card--big reveal">
           <p class="kicker">leaderboard</p>
           <h2 id="lb-title">beat your best.</h2>
-          <p>Your top 10 runs are kept on your device with score, date and level. Sign in to Game Center to compare survival times with friends and unlock achievements.</p>
+          <p>Your top 10 runs are kept with score, date and level. Sign in to Game Center for eight leaderboards, challenges with friends and achievements.</p>
           <ul class="ticks">
             <li>Local top 10, no account needed</li>
-            <li>Game Center leaderboard for the longest survival time</li>
+            <li>Longest Survival, Highest Score, Rings in One Game and Games Played</li>
+            <li>60-Second Sprint, Chain Leap, One Life and Biggest Drop</li>
             <li>Achievements for surviving 30, 60 and 120 seconds</li>
           </ul>
         </article>
         <article class="card card--big reveal">
           <p class="kicker">and a little more</p>
           <h2>the small stuff.</h2>
-          <p>Pause any time, and the game pauses itself when you leave the app.</p>
+          <p>Play with two thumbs or one. Pause any time, and the game pauses itself when you leave the app. Signed in to iCloud? Your progress follows you to a new iPhone.</p>
           <ul class="chips">
+            <li>one-thumb mode</li>
+            <li>thumb strip</li>
             <li>light &amp; dark</li>
-            <li>music &amp; sounds</li>
+            <li>music &amp; volume sliders</li>
             <li>haptics</li>
-            <li>tutorial</li>
-            <li>achievements</li>
+            <li>power-up demos</li>
+            <li>iCloud sync</li>
             <li>auto-pause</li>
           </ul>
         </article>
@@ -363,7 +419,7 @@
         <div class="privacy__copy">
           <p class="kicker">privacy</p>
           <h2 id="privacy-title">just a game.</h2>
-          <p>No account, no ads, no tracking and no in-app purchases. Your scores, rings, gems and missions stay on your device.</p>
+          <p>No account, no ads, no tracking and no in-app purchases. Your scores, rings, gems and missions are saved on your device and, if you’re signed in, in your own iCloud. Nothing goes to us.</p>
           <a class="link-arrow" href="/staylow/privacy/">read the privacy policy</a>
         </div>
         <div class="privacy__label">
@@ -388,7 +444,7 @@
       <div class="faq reveal">
         <details open>
           <summary>Is it really free?</summary>
-          <p>Yes. No ads and no in-app purchases. Rings and gems are only earned by playing.</p>
+          <p>Yes. No ads and no in-app purchases. The Shop takes gems, and rings and gems are only earned by playing.</p>
         </details>
         <details>
           <summary>Which devices does it run on?</summary>
@@ -396,15 +452,19 @@
         </details>
         <details>
           <summary>Do I need an account?</summary>
-          <p>No. Your scores, rings, gems and missions are kept on your device. Game Center is optional, if you want to compare survival times with friends.</p>
+          <p>No. Your progress is kept on your device and in your own iCloud if you’re signed in, so it survives a reinstall. Game Center is optional, for leaderboards and challenges with friends.</p>
         </details>
         <details>
           <summary>How do combos work?</summary>
-          <p>Fall past several bars in one drop to build a combo from 2× up to 6×. The combo points only count if you land safely.</p>
+          <p>Skip bars in one drop: 200 for the first, then 300, 400, and 500 for each bar after that, added up. Double if the drop started in the lower half. The points only bank if you land safely.</p>
         </details>
         <details>
-          <summary>What happens when I touch the red line?</summary>
+          <summary>What happens when I touch the red line or the saw?</summary>
           <p>The round ends. You can spend rings or gems to resume where you were, or start a new round.</p>
+        </details>
+        <details>
+          <summary>Can I play with one hand?</summary>
+          <p>Yes. In Settings, switch Controls to One thumb, put your thumb down anywhere and slide. Pick Thumb strip to keep your thumb below the bars, and move the buttons to the right.</p>
         </details>
         <details>
           <summary>Can I see the code?</summary>
@@ -451,6 +511,6 @@
     </div>
   </footer>
 
-  <script src="play.js?v=20261209" defer></script>
+  <script src="play.js?v=20261209b" defer></script>
 </body>
 </html>

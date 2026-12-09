@@ -399,6 +399,7 @@ p { margin: 0; }
 .art-pop { font: 700 15px var(--font-display); fill: var(--lime-deep); }
 .art-combo { font: 700 26px var(--font-display); fill: var(--gold); }
 .art-red { fill: var(--red); }
+.art-saw { fill: var(--muted); opacity: 0.8; }
 
 /* Split (power-ups) */
 .split {
@@ -502,6 +503,20 @@ p { margin: 0; }
 .forge div:last-child b { color: var(--violet); }
 .forge span { font-size: 0.82rem; color: var(--muted); }
 .forge svg { width: 26px; flex: none; fill: none; stroke: var(--orange); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Shop */
+.shop {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+.shop .card h3 { font-size: 1.45rem; }
+.shop .resume { margin-top: 1rem; }
+.shop .resume li { font-size: 0.9rem; }
+.card--wide { grid-column: 1 / -1; }
+@media (max-width: 600px) { .shop { grid-template-columns: 1fr; } }
 
 /* Tabs (missions) */
 .tabs {

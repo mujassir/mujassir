@@ -96,11 +96,13 @@
   const elOver = document.getElementById("pf-over");
   const elAgain = document.getElementById("pf-again");
   const elMode = document.getElementById("pf-mode");
+  const elOverText = document.getElementById("pf-over-text");
 
   const W = 360;
   const H = 560;
   const TOP = 64; // red line sits under the HUD
   const GREEN = 120; // green zone height at the bottom
+  const SAW = 14; // saw teeth along the bottom edge
   const R = 11;
   const BAR_H = 10;
   const GAP = 74;
@@ -257,6 +259,7 @@
         b.vy = 0;
         b.fallId += 1;
         b.passed = 0;
+        b.fallFromY = b.y;
         s.ai.skip = Math.random() < 0.45 ? 1 + Math.floor(Math.random() * 3) : 0;
       }
     } else {
@@ -277,10 +280,6 @@
           }
         }
       }
-      if (!b.on && b.y > H - R - 4) {
-        b.y = H - R - 4;
-        b.vy = 0;
-      }
     }
 
     // pickups
@@ -299,10 +298,13 @@
       }
     }
 
-    // the red line
-    if (b.y - R <= TOP + 4) {
+    // the red line at the top, the saw at the bottom
+    const hitTop = b.y - R <= TOP + 4;
+    const hitSaw = b.y + R >= H - SAW + 2;
+    if (hitTop || hitSaw) {
       s.over = true;
       s.overTimer = 1.4;
+      if (elOverText) elOverText.textContent = hitTop ? "touched the top" : "hit the saw";
       if (mode === "player") elOver.hidden = false;
     }
   };
@@ -313,16 +315,20 @@
     b.on = bar;
     b.vy = 0;
     b.y = bar.y - R;
-    const combo = b.passed >= 1 ? Math.min(6, b.passed + 1) : 1;
+    // Landing +100, or +200 in the green zone. Each bar skipped in the drop adds
+    // 200, 300, 400, then 500, doubled if the drop started in the lower half.
     const base = bar.y > H - GREEN ? 200 : 100;
-    s.score += base * combo;
+    let skip = 0;
+    for (let i = 0; i < b.passed; i++) skip += [200, 300, 400][i] || 500;
+    if (b.fallFromY > TOP + (H - TOP) / 2) skip *= 2;
+    s.score += base + skip;
     s.landed += 1;
     const level = 1 + Math.floor(s.landed / 20);
     if (level !== s.level) {
       s.level = level;
       s.speed = Math.min(30 + (level - 1) * 6, 70);
     }
-    if (combo >= 2) popCombo(combo);
+    if (b.passed >= 2) popCombo(b.passed);
     s.ai.wait = rand(0.15, 0.7);
     s.ai.dir = 0;
     hud();
@@ -356,6 +362,21 @@
     ctx.fillStyle = colors.red;
     roundRect(0, TOP, W, 5, 2.5);
     ctx.fill();
+
+    // saw
+    ctx.fillStyle = colors.bar;
+    ctx.globalAlpha = 0.7;
+    ctx.beginPath();
+    ctx.moveTo(0, H);
+    for (let x = 0; x <= W; x += 12) {
+      ctx.lineTo(x, H - 5);
+      ctx.lineTo(x + 6, H - SAW);
+    }
+    ctx.lineTo(W, H - 5);
+    ctx.lineTo(W, H);
+    ctx.closePath();
+    ctx.fill();
+    ctx.globalAlpha = 1;
 
     // bars
     for (const bar of s.bars) {
