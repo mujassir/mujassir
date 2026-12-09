@@ -1,6 +1,6 @@
 {
   "_note": "Seed data. App Store status as shown in App Store Connect on 4 Dec 2026 (app list: version and status icon; builds are not shown there). 'version' is the newest version in App Store Connect, 'live' the version on sale. Edits made in the web app are saved in the browser; use Export to save them back to this file.",
-  "updated": "2026-12-09T13:12:28.787Z",
+  "updated": "2026-12-09T15:26:17.706Z",
   "apps": [
     {
       "id": "offload",
@@ -79,7 +79,7 @@
         "defaultBranch": "main",
         "pushedAt": "2026-12-08T21:26:29Z",
         "stars": 0,
-        "openIssues": 8,
+        "openIssues": 7,
         "archived": false,
         "latestRelease": null,
         "versionBranch": "develop"
@@ -212,7 +212,7 @@
       "minOS": "iOS 18.0",
       "category": "Health & Fitness / Sports",
       "description": "Personal fitness app to track walks and runs, progress and goals. Includes a WidgetKit extension.",
-      "devVersion": "1.5.0 (2)",
+      "devVersion": "1.5.1 (2)",
       "appStore": {
         "version": "1.5.0",
         "build": "2",
@@ -270,9 +270,9 @@
       "mainVersion": "1.4.1 (2)",
       "github": {
         "defaultBranch": "main",
-        "pushedAt": "2026-12-08T22:05:24Z",
+        "pushedAt": "2026-12-09T15:25:57Z",
         "stars": 0,
-        "openIssues": 12,
+        "openIssues": 13,
         "archived": false,
         "latestRelease": null,
         "versionBranch": "develop"

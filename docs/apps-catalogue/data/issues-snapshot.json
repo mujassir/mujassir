@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-09T13:12:28Z",
+ "generated_at": "2026-12-09T15:26:17Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
     {
      "number": 29,
      "title": "Release Offload 1.4.1 (iPad): TestFlight, App Review",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-storage-manager/issues/29",
      "labels": [
       "enhancement"
      ],
      "milestone": "1.4.1",
      "created_at": "2026-12-08T21:26:21Z",
-     "closed_at": null,
-     "updated_at": "2026-12-08T21:50:01Z",
+     "closed_at": "2026-12-09T15:24:51Z",
+     "updated_at": "2026-12-09T15:24:51Z",
      "assignees": [],
      "comments": 1
     },
@@ -435,8 +435,8 @@
      "title": "1.4.1",
      "state": "open",
      "due_on": null,
-     "open_issues": 1,
-     "closed_issues": 0,
+     "open_issues": 0,
+     "closed_issues": 1,
      "html_url": "https://github.com/mujassir/ios-storage-manager/milestone/4",
      "description": null
     }
@@ -1469,6 +1469,19 @@
   },
   "mujassir/ios-fitness-app": {
    "issues": [
+    {
+     "number": 33,
+     "title": "Release RunCheck 1.5.1 (2): richer sleep data, sleep in widgets",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/33",
+     "labels": [],
+     "milestone": null,
+     "created_at": "2026-12-09T15:17:23Z",
+     "closed_at": null,
+     "updated_at": "2026-12-09T15:26:05Z",
+     "assignees": [],
+     "comments": 0
+    },
     {
      "number": 32,
      "title": "Sleep: more accurate nights (naps, sources, wake-ups) and richer sleep data",
