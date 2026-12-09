@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Stay Low: One-Thumb Arcade Game</title>
   <meta name="description" content="Stay Low is a one-thumb arcade game for iPhone and iPad. Bars rise forever: drop down, chain combos, grab rings and never touch the red line. No account, no ads, no purchases. Free on the App Store.">
-  <meta name="theme-color" content="#d6342f">
+  <meta name="theme-color" content="#ece8ff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14112b" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://mujassir.com/staylow/">
   <link rel="icon" href="icon.png?v=110" type="image/png">
 
@@ -22,282 +23,433 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261202">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css?v=20261209">
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header" id="site-header">
-    <div class="site-header__inner">
-      <a class="brand brand-mark" href="/staylow/">
+  <header class="topbar" id="topbar">
+    <nav class="topbar__inner" aria-label="Primary">
+      <a class="brand" href="#top" aria-label="Stay Low, back to the top">
         <img src="icon.png?v=110" width="1024" height="1024" alt="">
-        Stay Low
+        <span>stay low</span>
       </a>
-      <nav aria-label="Primary">
-        <ul class="nav-links">
-          <li class="nav-hide-sm"><a href="#features">Features</a></li>
-          <li class="nav-hide-sm"><a href="#power-ups">Power-ups</a></li>
-          <li class="nav-hide-sm"><a href="#missions">Missions</a></li>
-          <li><a href="/staylow/privacy/">Privacy</a></li>
-          <li><a href="/staylow/support/">Support</a></li>
-          <li>
-            <a class="btn btn--primary btn--sm" href="https://apps.apple.com/us/app/stay-low-2d/id6841689693" target="_blank" rel="noopener noreferrer">
-              <svg class="apple-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-              App Store
-            </a>
-          </li>
-        </ul>
-      </nav>
-    </div>
+      <ul class="topbar__links">
+        <li><a href="#how">how to play</a></li>
+        <li><a href="#screens">screens</a></li>
+        <li><a href="#questions">questions</a></li>
+      </ul>
+      <a class="pill pill--dark" href="https://apps.apple.com/us/app/stay-low-2d/id6841689693" target="_blank" rel="noopener noreferrer">
+        <svg class="apple" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+        <span>get it free</span>
+      </a>
+    </nav>
   </header>
 
   <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="hero__copy">
-        <p class="hero__eyebrow">One-thumb arcade game</p>
-        <h1 class="hero__title" id="hero-title">Stay Low</h1>
-        <p class="hero__lede">Bars rise forever and carry you up with them. Drop down, chain combos, grab rings and never touch the red line at the top.</p>
+        <p class="kicker">one-thumb arcade game</p>
+        <h1 class="wordmark" id="hero-title">
+          <span class="wordmark__stay">stay</span>
+          <span class="wordmark__low">low</span>
+        </h1>
+        <p class="hero__lede">Bars rise forever and carry you up with them. Drop down, chain combos, grab rings and <strong>never touch the red line</strong>.</p>
         <div class="hero__actions">
-          <a class="btn btn--primary" href="https://apps.apple.com/us/app/stay-low-2d/id6841689693" target="_blank" rel="noopener noreferrer">
-            <svg class="apple-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          <a class="btn btn--go" href="https://apps.apple.com/us/app/stay-low-2d/id6841689693" target="_blank" rel="noopener noreferrer">
+            <svg class="apple" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
             Download on the App Store
           </a>
-          <a class="btn btn--ghost" href="#features">How to play</a>
+          <a class="btn btn--soft" href="#how">how a round works</a>
         </div>
-        <div class="hero__meta" aria-label="Highlights">
-          <span class="chip">One-thumb controls</span>
-          <span class="chip">Game Center</span>
-          <span class="chip">No ads · No purchases</span>
-          <span class="chip">iPhone and iPad · iOS 17+</span>
-        </div>
+        <p class="hero__fine">Free. No ads, no purchases, no account. iPhone &amp; iPad, iOS 17+.</p>
       </div>
 
-      <div class="hero__stage" aria-hidden="true">
-        <div class="phone phone--side">
-          <img src="screenshots/02-home.png" alt="" width="1206" height="2622" loading="eager">
+      <figure class="playfield" aria-labelledby="playfield-cap">
+        <div class="playfield__hud" aria-hidden="true">
+          <span class="hud__rings"><i class="ring-dot"></i><b id="pf-rings">0</b></span>
+          <span class="hud__level">LEVEL <b id="pf-level">1</b></span>
+          <span class="hud__score" id="pf-score">0</span>
         </div>
-        <div class="phone phone--main">
-          <img src="screenshots/01-gameplay.png" alt="" width="1206" height="2622" loading="eager">
+        <canvas id="pf-canvas" width="360" height="560" role="img" aria-label="A ball drops down through rising bars, collecting rings, while a red line waits at the top."></canvas>
+        <div class="playfield__combo" id="pf-combo" aria-hidden="true"></div>
+        <div class="playfield__over" id="pf-over" hidden>
+          <p>touched the top</p>
+          <button type="button" class="pill pill--light" id="pf-again">go again</button>
         </div>
-        <div class="phone phone--side">
-          <img src="screenshots/06-game-over.png" alt="" width="1206" height="2622" loading="eager">
-        </div>
-      </div>
+        <figcaption id="playfield-cap" class="playfield__cap">
+          <span class="playfield__mode" id="pf-mode">watching the demo</span>
+          <span>hold the left or right side to take over<span class="keys-hint"> · arrow keys work too</span></span>
+        </figcaption>
+      </figure>
     </section>
 
-    <section class="section" id="features" aria-labelledby="features-title">
-      <div class="section__head reveal">
-        <h2 id="features-title">Easy to learn. Hard to stay low.</h2>
+    <!-- Strip -->
+    <section class="strip" aria-label="Highlights">
+      <ul>
+        <li><span class="strip__num">1</span> thumb</li>
+        <li><span class="strip__num">0</span> ads</li>
+        <li><span class="strip__num">0</span> purchases</li>
+        <li><span class="strip__num">6×</span> max combo</li>
+        <li><span class="strip__num">∞</span> rising bars</li>
+      </ul>
+    </section>
+
+    <!-- How -->
+    <section class="section" id="how" aria-labelledby="how-title">
+      <header class="section__head reveal">
+        <p class="kicker">how a round works</p>
+        <h2 id="how-title">easy to learn.<br><span class="hl">hard to stay low.</span></h2>
         <p>Every round starts slow and keeps speeding up. A short tutorial on first launch shows you the rules, and you can replay it any time from How to Play.</p>
-      </div>
+      </header>
 
-      <article class="showcase reveal" id="move">
-        <div class="showcase__copy">
-          <p class="showcase__label" style="--tab: var(--accent)">Move</p>
-          <h3>Hold to move</h3>
-          <p>Hold the left or right half of the screen to roll the ball that way. Let go to stop. That’s the whole control scheme, so it plays with one thumb.</p>
-          <ul>
-            <li>Walk off the edge of a bar to fall to a lower one.</li>
-            <li>Each landing scores +100, or +200 in the green zone near the bottom.</li>
-            <li>Touch the red line at the top and the round is over.</li>
-          </ul>
-        </div>
-        <div class="showcase__media">
-          <div class="phone">
-            <img src="screenshots/03-hold-to-move.png" alt="Stay Low tutorial page showing the left and right halves of the screen used to move" width="1206" height="2622" loading="lazy">
-          </div>
-        </div>
-      </article>
+      <ol class="steps">
+        <li class="step reveal" style="--tone: var(--lime)">
+          <span class="step__n">01</span>
+          <svg class="step__art" viewBox="0 0 160 110" aria-hidden="true">
+            <rect class="art-zone" x="4" y="8" width="72" height="94" rx="14"/>
+            <rect class="art-zone art-zone--on" x="84" y="8" width="72" height="94" rx="14"/>
+            <rect class="art-bar" x="34" y="70" width="92" height="9" rx="4.5"/>
+            <circle class="art-ball" cx="98" cy="60" r="10"/>
+            <path class="art-arrow" d="M112 60 h22 m-7 -6 l7 6 l-7 6"/>
+          </svg>
+          <h3>hold to move</h3>
+          <p>Hold the left or right half of the screen to roll the ball that way. Let go to stop. That’s the whole control scheme.</p>
+        </li>
+        <li class="step reveal" style="--tone: var(--sky)">
+          <span class="step__n">02</span>
+          <svg class="step__art" viewBox="0 0 160 110" aria-hidden="true">
+            <rect class="art-bar" x="10" y="26" width="70" height="9" rx="4.5"/>
+            <rect class="art-bar art-bar--soft" x="70" y="56" width="60" height="9" rx="4.5"/>
+            <rect class="art-bar art-bar--green" x="40" y="90" width="90" height="9" rx="4.5"/>
+            <path class="art-trail" d="M86 14 C 96 30, 98 50, 98 78"/>
+            <circle class="art-ball" cx="98" cy="80" r="10"/>
+            <text class="art-pop" x="112" y="78">+200</text>
+          </svg>
+          <h3>walk off, drop down</h3>
+          <p>Roll off the end of a bar to fall to a lower one. Each landing is +100, or +200 in the green zone near the bottom.</p>
+        </li>
+        <li class="step reveal" style="--tone: var(--gold)">
+          <span class="step__n">03</span>
+          <svg class="step__art" viewBox="0 0 160 110" aria-hidden="true">
+            <rect class="art-bar" x="8" y="14" width="56" height="8" rx="4"/>
+            <rect class="art-bar art-bar--soft" x="94" y="36" width="56" height="8" rx="4"/>
+            <rect class="art-bar art-bar--soft" x="8" y="58" width="50" height="8" rx="4"/>
+            <rect class="art-bar" x="56" y="92" width="80" height="9" rx="4.5"/>
+            <path class="art-trail" d="M66 8 C 72 30, 76 60, 80 82"/>
+            <circle class="art-ball" cx="80" cy="82" r="10"/>
+            <text class="art-combo" x="104" y="72">4×</text>
+          </svg>
+          <h3>fall far, score big</h3>
+          <p>Drop past several bars in one fall to build a combo from 2× up to 6×. It only counts if you land safely, so every long fall is a gamble.</p>
+        </li>
+        <li class="step reveal" style="--tone: var(--red)">
+          <span class="step__n">04</span>
+          <svg class="step__art" viewBox="0 0 160 110" aria-hidden="true">
+            <rect class="art-red" x="0" y="6" width="160" height="6" rx="3"/>
+            <rect class="art-bar" x="40" y="30" width="80" height="9" rx="4.5"/>
+            <circle class="art-ball art-ball--hot" cx="80" cy="20" r="10"/>
+            <path class="art-up" d="M20 100 v-26 m-6 7 l6 -7 l6 7 M140 100 v-26 m-6 7 l6 -7 l6 7"/>
+          </svg>
+          <h3>never touch the top</h3>
+          <p>Every 20 bars is a new level and the bars rise faster. The ball changes color as it gets close. Touch the red line and the round is over.</p>
+        </li>
+      </ol>
+    </section>
 
-      <article class="showcase showcase--flip reveal" id="combos">
-        <div class="showcase__copy">
-          <p class="showcase__label" style="--tab: #2f9e57">Combos</p>
-          <h3>Fall far, score big</h3>
-          <p>Drop past several bars in one fall to build a combo from 2× up to 6×. Combo points only count if you land safely, so every long fall is a gamble.</p>
-          <ul>
-            <li>Gold rings on bars are +25 each.</li>
-            <li>Every 20 bars is a new level, and the bars rise faster.</li>
-            <li>The ball changes color as it gets closer to the top.</li>
-          </ul>
-        </div>
-        <div class="showcase__media">
-          <div class="phone">
-            <img src="screenshots/04-combos.png" alt="Stay Low tutorial page showing rings worth 25 each and a combo climbing from 2x to 4x" width="1206" height="2622" loading="lazy">
-          </div>
-        </div>
-      </article>
-
-      <article class="showcase reveal" id="power-ups">
-        <div class="showcase__copy">
-          <p class="showcase__label" style="--tab: #e0a800">Power-ups</p>
-          <h3>Tools for tight spots</h3>
-          <p>Rings fill your Burst meter. When it pulses, tap it to clear every bar on screen. Later levels add more help.</p>
-          <ul>
-            <li>Burst clears all bars, then catch the ball on a bottom line.</li>
-            <li>2× doubles the rise speed and the points in the lower part of the screen.</li>
-            <li>Magnet (from level 3) collects rings from bars you skip.</li>
-            <li>Slowdown (from level 10) slows the game for 10 seconds.</li>
-          </ul>
-        </div>
-        <div class="showcase__media">
-          <div class="phone">
+    <!-- Power-ups -->
+    <section class="section section--tint" id="power-ups" aria-labelledby="pu-title">
+      <div class="split">
+        <header class="section__head section__head--left reveal">
+          <p class="kicker">power-ups</p>
+          <h2 id="pu-title">tools for<br><span class="hl">tight spots.</span></h2>
+          <p>Rings fill your Burst meter. When it pulses, tap it. Later levels add more help.</p>
+          <div class="phone phone--tilt">
             <img src="screenshots/05-power-ups.png" alt="Stay Low power-ups: Burst, 2x, Magnet and Slowdown" width="1206" height="2622" loading="lazy">
           </div>
-        </div>
-      </article>
-
-      <article class="showcase showcase--flip reveal" id="rings">
-        <div class="showcase__copy">
-          <p class="showcase__label" style="--tab: #111112">Rings</p>
-          <h3>Rings, gems, one more go</h3>
-          <p>Every ring you collect goes into your ring bank, and purple gems turn up on the bars. When a round ends, spend rings or gems to resume where you were.</p>
-          <ul>
-            <li>Your first 5 resumes cost 250 rings each, the next 2 cost 5 gems, then 10 gems. The 250 and 10 double with each resume in the same round.</li>
-            <li>New players start with 500 rings and 10 gems.</li>
-            <li>A daily gift with a 7-day streak, from 250 to 1,250 rings.</li>
-            <li>Rings and gems are earned in the game. There’s nothing to buy.</li>
-          </ul>
-        </div>
-        <div class="showcase__media">
-          <div class="phone">
-            <img src="screenshots/06-game-over.png" alt="Stay Low game over screen with the score, level, rings and a Resume button for 250 rings" width="1206" height="2622" loading="lazy">
-          </div>
-        </div>
-      </article>
-
-      <article class="showcase reveal" id="missions">
-        <div class="showcase__copy">
-          <p class="showcase__label" style="--tab: #7c2fd0">Missions</p>
-          <h3>Always a goal</h3>
-          <p>Daily, weekly and overall missions pay rings or gems. Beat your own max level for a daily reward.</p>
-          <ul>
-            <li><strong>Daily</strong> (new at midnight): play for 1 minute for 500 rings; collect 1,000 rings in a day or 500 in a single game for 1 gem each; beat your max level for 2 gems.</li>
-            <li><strong>Weekly</strong> (new every Monday): play 4 days in a row for 5 gems, 30 minutes for 3 gems or 25 rounds for 1,500 rings; collect 3,000 rings for 3 gems; beat your max level twice for 5 gems.</li>
-            <li><strong>Overall</strong> (claim each one once):
-              <ul>
-                <li>Levels: reach level 5 to level 50, for 1 to 50 gems.</li>
-                <li>Time: days since you installed, days played and hours played, for 5 to 80 gems.</li>
-                <li>Rounds: play 100 to 5,000 rounds or score up to 1 million in a round, for 5 to 50 gems.</li>
-                <li>Collect: 25,000 rings or 50 magnets for 15 gems each, or 50 gems for 10,000 rings.</li>
-              </ul>
-            </li>
-            <li>A red badge shows when a reward is ready. Progress is kept on your device.</li>
-          </ul>
-        </div>
-        <div class="showcase__media">
-          <div class="phone">
-            <img src="screenshots/07-missions.png" alt="Stay Low daily missions with progress bars and rewards" width="1206" height="2622" loading="lazy">
-          </div>
-        </div>
-      </article>
-
-      <article class="showcase showcase--flip reveal" id="forge">
-        <div class="showcase__copy">
-          <p class="showcase__label" style="--tab: #d9630b">Forge</p>
-          <h3>Turn rings into gems</h3>
-          <p>Burn rings in the Forge to make gems at a fixed rate.</p>
-          <ul>
-            <li>1,000 rings make 10 gems the first time each day.</li>
-            <li>After that, 1,000 rings make 5 gems.</li>
-          </ul>
-        </div>
-        <div class="showcase__media">
-          <div class="phone">
-            <img src="screenshots/08-forge.png" alt="The Stay Low Forge turning rings into purple gems" width="1206" height="2622" loading="lazy">
-          </div>
-        </div>
-      </article>
-
-      <article class="showcase reveal" id="leaderboard">
-        <div class="showcase__copy">
-          <p class="showcase__label" style="--tab: var(--accent)">Leaderboard</p>
-          <h3>Beat your best</h3>
-          <p>Your top 10 runs are kept on your device with score, date and level. Sign in to Game Center to compare survival times with friends and unlock achievements.</p>
-          <ul>
-            <li>Local top 10, no account needed.</li>
-            <li>Game Center leaderboard for the longest survival time.</li>
-            <li>Achievements for surviving 30, 60 and 120 seconds.</li>
-          </ul>
-        </div>
-        <div class="showcase__media">
-          <div class="phone">
-            <img src="screenshots/09-leaderboard.png" alt="Stay Low leaderboard listing the top 10 scores with date and level" width="1206" height="2622" loading="lazy">
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <section class="section" id="more" aria-labelledby="more-title">
-      <div class="section__head reveal">
-        <h2 id="more-title">And a little more</h2>
-        <p>Light and dark appearance, or follow your device’s setting. Optional music and sounds in the menu and during play, and haptics. Pause any time, and the game pauses itself when you leave the app.</p>
-        <ul class="formats" aria-label="More features">
-          <li>Light &amp; dark</li>
-          <li>Music &amp; sounds</li>
-          <li>Haptics</li>
-          <li>Tutorial</li>
-          <li>Achievements</li>
+        </header>
+        <ul class="powers">
+          <li class="power reveal" style="--tone: var(--orange)">
+            <span class="power__badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2l2.2 6.3L21 9l-5.2 4.2L17.5 20 12 16.4 6.5 20l1.7-6.8L3 9l6.8-.7z"/></svg>
+            </span>
+            <div>
+              <h3>Burst</h3>
+              <p>Clears every bar on screen. Then catch the ball on a bottom line.</p>
+            </div>
+          </li>
+          <li class="power reveal" style="--tone: var(--violet)">
+            <span class="power__badge power__badge--text" aria-hidden="true">2×</span>
+            <div>
+              <h3>2×</h3>
+              <p>Doubles the rise speed and the points in the lower part of the screen.</p>
+            </div>
+          </li>
+          <li class="power reveal" style="--tone: var(--red)">
+            <span class="power__badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M6 3v8a6 6 0 0 0 12 0V3h-4v8a2 2 0 0 1-4 0V3z"/></svg>
+            </span>
+            <div>
+              <h3>Magnet <small>from level 3</small></h3>
+              <p>Collects rings from the bars you skip.</p>
+            </div>
+          </li>
+          <li class="power reveal" style="--tone: var(--sky)">
+            <span class="power__badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zm1 4v4.6l3.2 1.9-1 1.7L11 13.7V8z"/></svg>
+            </span>
+            <div>
+              <h3>Slowdown <small>from level 10</small></h3>
+              <p>Slows the whole game for 10 seconds.</p>
+            </div>
+          </li>
         </ul>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="privacy-title">
-      <div class="privacy-cta reveal">
-        <div>
-          <h2 id="privacy-title">Just a game</h2>
-          <p>No account, no ads, no tracking and no in-app purchases. Your scores, rings, gems and missions stay on your device. App Store privacy label: <strong>Data Not Collected</strong>.</p>
-        </div>
-        <a class="btn btn--ghost" href="/staylow/privacy/">Read privacy policy</a>
+    <!-- Rings & gems ledger -->
+    <section class="section" id="rings" aria-labelledby="rings-title">
+      <header class="section__head reveal">
+        <p class="kicker">rings &amp; gems</p>
+        <h2 id="rings-title">earned in the game.<br><span class="hl">nothing to buy.</span></h2>
+        <p>Every ring goes into your ring bank, and purple gems turn up on the bars. Spend them to keep a good run going.</p>
+      </header>
+
+      <div class="ledger">
+        <article class="card card--rings reveal">
+          <p class="card__tag"><i class="ring-dot"></i> rings</p>
+          <h3>+25 a ring</h3>
+          <p>Gold rings sit on the bars. New players start with 500 rings and 10 gems.</p>
+          <p class="card__note">Daily gift with a 7-day streak, from 250 to 1,250 rings.</p>
+        </article>
+        <article class="card card--resume reveal">
+          <p class="card__tag"><i class="gem-dot"></i> resume</p>
+          <h3>one more go</h3>
+          <ul class="resume">
+            <li><span>resumes 1–5</span><b>250 rings</b></li>
+            <li><span>resumes 6–7</span><b>5 gems</b></li>
+            <li><span>after that</span><b>10 gems</b></li>
+          </ul>
+          <p class="card__note">The 250 and 10 double with each resume in the same round.</p>
+        </article>
+        <article class="card card--forge reveal">
+          <p class="card__tag"><i class="fire-dot"></i> forge</p>
+          <h3>rings into gems</h3>
+          <div class="forge">
+            <div><b>1,000</b><span>rings</span></div>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h14m-5-5 5 5-5 5"/></svg>
+            <div><b>10</b><span>gems, first time each day</span></div>
+          </div>
+          <p class="card__note">After that, 1,000 rings make 5 gems.</p>
+        </article>
       </div>
     </section>
 
-    <section class="section final-cta reveal" aria-labelledby="download-title">
-      <h2 id="download-title">Get Stay Low</h2>
-      <p>Free on the App Store for iPhone and iPad, iOS 17+. Open source on GitHub.</p>
-      <div class="hero__actions" style="justify-content: center; opacity: 1; animation: none;">
-        <a class="btn btn--primary" href="https://apps.apple.com/us/app/stay-low-2d/id6841689693" target="_blank" rel="noopener noreferrer">
-          <svg class="apple-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+    <!-- Missions -->
+    <section class="section section--tint" id="missions" aria-labelledby="missions-title">
+      <header class="section__head reveal">
+        <p class="kicker">missions</p>
+        <h2 id="missions-title">always<br><span class="hl">a goal.</span></h2>
+        <p>Daily, weekly and overall missions pay rings or gems. A red badge shows when a reward is ready, and progress is kept on your device.</p>
+      </header>
+
+      <div class="tabs reveal" data-tabs>
+        <div class="tabs__list" role="tablist" aria-label="Mission types">
+          <button type="button" role="tab" id="tab-daily" aria-controls="panel-daily" aria-selected="true">daily</button>
+          <button type="button" role="tab" id="tab-weekly" aria-controls="panel-weekly" aria-selected="false" tabindex="-1">weekly</button>
+          <button type="button" role="tab" id="tab-overall" aria-controls="panel-overall" aria-selected="false" tabindex="-1">overall</button>
+        </div>
+
+        <div class="tabs__panel" role="tabpanel" id="panel-daily" aria-labelledby="tab-daily">
+          <p class="tabs__when">new at midnight</p>
+          <ul class="missions">
+            <li><span>Play for 1 minute</span><b class="reward reward--ring">500</b></li>
+            <li><span>Collect 1,000 rings in a day</span><b class="reward reward--gem">1</b></li>
+            <li><span>Collect 500 rings in a single game</span><b class="reward reward--gem">1</b></li>
+            <li><span>Beat your max level</span><b class="reward reward--gem">2</b></li>
+          </ul>
+        </div>
+        <div class="tabs__panel" role="tabpanel" id="panel-weekly" aria-labelledby="tab-weekly" hidden>
+          <p class="tabs__when">new every Monday</p>
+          <ul class="missions">
+            <li><span>Play 4 days in a row</span><b class="reward reward--gem">5</b></li>
+            <li><span>Play for 30 minutes</span><b class="reward reward--gem">3</b></li>
+            <li><span>Play 25 rounds</span><b class="reward reward--ring">1,500</b></li>
+            <li><span>Collect 3,000 rings</span><b class="reward reward--gem">3</b></li>
+            <li><span>Beat your max level twice</span><b class="reward reward--gem">5</b></li>
+          </ul>
+        </div>
+        <div class="tabs__panel" role="tabpanel" id="panel-overall" aria-labelledby="tab-overall" hidden>
+          <p class="tabs__when">claim each one once</p>
+          <ul class="missions">
+            <li><span>Levels: reach level 5 up to level 50</span><b class="reward reward--gem">1–50</b></li>
+            <li><span>Time: days since install, days played, hours played</span><b class="reward reward--gem">5–80</b></li>
+            <li><span>Rounds: play 100 to 5,000 rounds, or score up to 1 million in a round</span><b class="reward reward--gem">5–50</b></li>
+            <li><span>Collect 25,000 rings or 50 magnets</span><b class="reward reward--gem">15 each</b></li>
+            <li><span>Collect 50 gems</span><b class="reward reward--ring">10,000</b></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screens -->
+    <section class="section" id="screens" aria-labelledby="screens-title">
+      <header class="section__head reveal">
+        <p class="kicker">the game</p>
+        <h2 id="screens-title">screen by screen.</h2>
+        <p>From the home screen to the leaderboard.</p>
+      </header>
+
+      <div class="reel reveal">
+        <div class="reel__track" id="reel" tabindex="0" aria-label="Screenshots, scroll sideways">
+          <figure class="shot"><div class="phone"><img src="screenshots/02-home.png" alt="Stay Low home screen with the Play button, missions and forge" width="1206" height="2622" loading="lazy"></div><figcaption>home</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/01-gameplay.png" alt="Stay Low gameplay at level 9 with rings on the bars" width="1206" height="2622" loading="lazy"></div><figcaption>in a round</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/03-hold-to-move.png" alt="Tutorial page showing the left and right halves of the screen used to move" width="1206" height="2622" loading="lazy"></div><figcaption>hold to move</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/04-combos.png" alt="Tutorial page showing rings worth 25 each and a combo climbing from 2x to 4x" width="1206" height="2622" loading="lazy"></div><figcaption>combos</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/05-power-ups.png" alt="Power-ups: Burst, 2x, Magnet and Slowdown" width="1206" height="2622" loading="lazy"></div><figcaption>power-ups</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/06-game-over.png" alt="Game over screen with the score, level, rings and a Resume button for 250 rings" width="1206" height="2622" loading="lazy"></div><figcaption>game over &amp; resume</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/07-missions.png" alt="Daily missions with progress bars and rewards" width="1206" height="2622" loading="lazy"></div><figcaption>missions</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/08-forge.png" alt="The Forge turning rings into purple gems" width="1206" height="2622" loading="lazy"></div><figcaption>forge</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/09-leaderboard.png" alt="Leaderboard listing the top 10 scores with date and level" width="1206" height="2622" loading="lazy"></div><figcaption>leaderboard</figcaption></figure>
+        </div>
+        <div class="reel__controls">
+          <button type="button" class="round-btn" id="reel-prev" aria-label="Previous screenshot">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <span class="reel__count" id="reel-count" aria-live="polite">01 / 09</span>
+          <button type="button" class="round-btn" id="reel-next" aria-label="Next screenshot">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leaderboard + extras -->
+    <section class="section section--tint" id="leaderboard" aria-labelledby="lb-title">
+      <div class="duo">
+        <article class="card card--big reveal">
+          <p class="kicker">leaderboard</p>
+          <h2 id="lb-title">beat your best.</h2>
+          <p>Your top 10 runs are kept on your device with score, date and level. Sign in to Game Center to compare survival times with friends and unlock achievements.</p>
+          <ul class="ticks">
+            <li>Local top 10, no account needed</li>
+            <li>Game Center leaderboard for the longest survival time</li>
+            <li>Achievements for surviving 30, 60 and 120 seconds</li>
+          </ul>
+        </article>
+        <article class="card card--big reveal">
+          <p class="kicker">and a little more</p>
+          <h2>the small stuff.</h2>
+          <p>Pause any time, and the game pauses itself when you leave the app.</p>
+          <ul class="chips">
+            <li>light &amp; dark</li>
+            <li>music &amp; sounds</li>
+            <li>haptics</li>
+            <li>tutorial</li>
+            <li>achievements</li>
+            <li>auto-pause</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Privacy -->
+    <section class="section" id="privacy" aria-labelledby="privacy-title">
+      <div class="privacy reveal">
+        <div class="privacy__copy">
+          <p class="kicker">privacy</p>
+          <h2 id="privacy-title">just a game.</h2>
+          <p>No account, no ads, no tracking and no in-app purchases. Your scores, rings, gems and missions stay on your device.</p>
+          <a class="link-arrow" href="/staylow/privacy/">read the privacy policy</a>
+        </div>
+        <div class="privacy__label">
+          <p>App Store privacy label</p>
+          <strong>Data Not Collected</strong>
+          <ul>
+            <li>no account</li>
+            <li>no ads</li>
+            <li>no tracking</li>
+            <li>no purchases</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--tint" id="questions" aria-labelledby="faq-title">
+      <header class="section__head reveal">
+        <p class="kicker">questions</p>
+        <h2 id="faq-title">what people ask first.</h2>
+      </header>
+      <div class="faq reveal">
+        <details open>
+          <summary>Is it really free?</summary>
+          <p>Yes. No ads and no in-app purchases. Rings and gems are only earned by playing.</p>
+        </details>
+        <details>
+          <summary>Which devices does it run on?</summary>
+          <p>iPhone and iPad with iOS 17 or later.</p>
+        </details>
+        <details>
+          <summary>Do I need an account?</summary>
+          <p>No. Your scores, rings, gems and missions are kept on your device. Game Center is optional, if you want to compare survival times with friends.</p>
+        </details>
+        <details>
+          <summary>How do combos work?</summary>
+          <p>Fall past several bars in one drop to build a combo from 2× up to 6×. The combo points only count if you land safely.</p>
+        </details>
+        <details>
+          <summary>What happens when I touch the red line?</summary>
+          <p>The round ends. You can spend rings or gems to resume where you were, or start a new round.</p>
+        </details>
+        <details>
+          <summary>Can I see the code?</summary>
+          <p>Yes, Stay Low is open source on <a href="https://github.com/mujassir/game-stay-low" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+        </details>
+        <details>
+          <summary>Something’s not working. Who do I ask?</summary>
+          <p>Head to the <a href="/staylow/support/">support page</a>.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="finale" aria-labelledby="final-title">
+      <div class="finale__bars" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <p class="kicker">ready?</p>
+      <h2 class="wordmark wordmark--sm" id="final-title">
+        <span class="wordmark__stay">stay</span>
+        <span class="wordmark__low">low</span>
+      </h2>
+      <p>Stay down. Don’t hit the top.</p>
+      <div class="hero__actions hero__actions--center">
+        <a class="btn btn--go" href="https://apps.apple.com/us/app/stay-low-2d/id6841689693" target="_blank" rel="noopener noreferrer">
+          <svg class="apple" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
           Download on the App Store
         </a>
-        <a class="btn btn--ghost" href="https://github.com/mujassir/game-stay-low" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn btn--soft" href="https://github.com/mujassir/game-stay-low" target="_blank" rel="noopener noreferrer">view on GitHub</a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="site-footer__inner">
+  <footer class="footer">
+    <div class="footer__inner">
       <p>© 2026 Mujassir Nasir · Stay Low</p>
-      <p>
-        <a href="/staylow/privacy/">Privacy</a>
-        ·
-        <a href="/staylow/support/">Support</a>
-        ·
-        <a href="https://github.com/mujassir/game-stay-low" target="_blank" rel="noopener noreferrer">GitHub</a>
-        ·
-        <a href="https://apps.apple.com/us/app/stay-low-2d/id6841689693" target="_blank" rel="noopener noreferrer">App Store</a>
-      </p>
+      <ul>
+        <li><a href="/staylow/privacy/">privacy</a></li>
+        <li><a href="/staylow/support/">support</a></li>
+        <li><a href="https://github.com/mujassir/game-stay-low" target="_blank" rel="noopener noreferrer">github</a></li>
+        <li><a href="https://apps.apple.com/us/app/stay-low-2d/id6841689693" target="_blank" rel="noopener noreferrer">app store</a></li>
+        <li><a href="/#portfolio">more apps</a></li>
+      </ul>
     </div>
   </footer>
 
-  <script>
-    const header = document.getElementById("site-header");
-    const onScroll = () => header.classList.toggle("is-scrolled", window.scrollY > 8);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            io.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
-    );
-    document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
-  </script>
+  <script src="play.js?v=20261209" defer></script>
 </body>
 </html>
