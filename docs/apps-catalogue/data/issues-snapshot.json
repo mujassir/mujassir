@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T22:53:40Z",
+ "generated_at": "2026-12-10T08:56:23Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
@@ -247,7 +247,7 @@
     {
      "number": 12,
      "title": "Offload Pro: optional paid tier",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-storage-manager/issues/12",
      "labels": [
       "enhancement",
@@ -255,8 +255,8 @@
      ],
      "milestone": null,
      "created_at": "2026-12-04T14:46:28Z",
-     "closed_at": null,
-     "updated_at": "2026-12-04T14:46:28Z",
+     "closed_at": "2026-12-10T08:44:13Z",
+     "updated_at": "2026-12-10T08:44:13Z",
      "assignees": [],
      "comments": 0
     },
@@ -466,6 +466,21 @@
   },
   "mujassir/game-stay-low": {
    "issues": [
+    {
+     "number": 49,
+     "title": "App Review: Stay Low 1.3.3 readiness, What's New and release tasks",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/49",
+     "labels": [
+      "release"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-10T01:19:27Z",
+     "closed_at": null,
+     "updated_at": "2026-12-10T01:22:48Z",
+     "assignees": [],
+     "comments": 0
+    },
     {
      "number": 48,
      "title": "App Review: Stay Low 1.3.2 readiness, What's New and release tasks",
@@ -1438,7 +1453,7 @@
      "milestone": null,
      "created_at": "2026-12-04T14:58:41Z",
      "closed_at": null,
-     "updated_at": "2026-12-04T14:58:41Z",
+     "updated_at": "2026-12-10T01:14:32Z",
      "assignees": [],
      "comments": 0
     },
@@ -1508,6 +1523,171 @@
   "mujassir/ios-fitness-app": {
    "issues": [
     {
+     "number": 44,
+     "title": "Control Center and Action button controls (iOS 18)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/44",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-10T08:40:36Z",
+     "closed_at": null,
+     "updated_at": "2026-12-10T08:40:36Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 43,
+     "title": "Export sessions and daily totals to CSV",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/43",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-10T08:40:34Z",
+     "closed_at": null,
+     "updated_at": "2026-12-10T08:40:34Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 42,
+     "title": "Flights climbed stat",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/42",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-10T08:40:33Z",
+     "closed_at": null,
+     "updated_at": "2026-12-10T08:40:33Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 41,
+     "title": "Weekly streaks: weeks in a row meeting the weekly goal",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/41",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-10T08:40:31Z",
+     "closed_at": null,
+     "updated_at": "2026-12-10T08:40:31Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 40,
+     "title": "When you move: hour × weekday pattern",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/40",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-10T08:40:29Z",
+     "closed_at": null,
+     "updated_at": "2026-12-10T08:40:29Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 39,
+     "title": "Sleep and activity insights",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/39",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-10T08:40:27Z",
+     "closed_at": null,
+     "updated_at": "2026-12-10T08:40:27Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 38,
+     "title": "Shoe mileage tracker",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/38",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-10T08:40:25Z",
+     "closed_at": null,
+     "updated_at": "2026-12-10T08:40:25Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 37,
+     "title": "Cadence (steps per minute) in session detail and Each km",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/37",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-10T08:40:23Z",
+     "closed_at": null,
+     "updated_at": "2026-12-10T08:40:23Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 36,
+     "title": "Pace trend over recent weeks for Running and Jogging",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/36",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-10T08:40:21Z",
+     "closed_at": null,
+     "updated_at": "2026-12-10T08:40:21Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 35,
+     "title": "Personal bests: fastest km, 5 km, 10 km, longest run, best day and week",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/35",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-10T08:40:19Z",
+     "closed_at": null,
+     "updated_at": "2026-12-10T08:40:19Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 34,
+     "title": "Year in Review: yearly recap screen and share card",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/34",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-10T08:40:18Z",
+     "closed_at": null,
+     "updated_at": "2026-12-10T08:40:18Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
      "number": 33,
      "title": "Release RunCheck 1.5.1 (2): richer sleep data, sleep in widgets",
      "state": "closed",
@@ -1523,28 +1703,28 @@
     {
      "number": 32,
      "title": "Sleep: more accurate nights (naps, sources, wake-ups) and richer sleep data",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-fitness-app/issues/32",
      "labels": [
       "enhancement"
      ],
      "milestone": null,
      "created_at": "2026-12-09T12:54:57Z",
-     "closed_at": null,
-     "updated_at": "2026-12-09T12:57:37Z",
+     "closed_at": "2026-12-10T01:20:21Z",
+     "updated_at": "2026-12-10T01:20:21Z",
      "assignees": [],
      "comments": 0
     },
     {
      "number": 31,
      "title": "Release RunCheck 1.5.0 (2): Siri, step streaks, step length and weight",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-fitness-app/issues/31",
      "labels": [],
      "milestone": null,
      "created_at": "2026-12-08T21:30:24Z",
-     "closed_at": null,
-     "updated_at": "2026-12-08T22:04:38Z",
+     "closed_at": "2026-12-10T01:20:12Z",
+     "updated_at": "2026-12-10T01:20:12Z",
      "assignees": [],
      "comments": 0
     },
@@ -1652,15 +1832,15 @@
     {
      "number": 22,
      "title": "Streaks: days in a row meeting the step goal",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-fitness-app/issues/22",
      "labels": [
       "enhancement"
      ],
      "milestone": null,
      "created_at": "2026-12-06T09:27:18Z",
-     "closed_at": null,
-     "updated_at": "2026-12-06T09:27:18Z",
+     "closed_at": "2026-12-10T01:21:31Z",
+     "updated_at": "2026-12-10T01:21:31Z",
      "assignees": [],
      "comments": 0
     },
@@ -1682,15 +1862,15 @@
     {
      "number": 20,
      "title": "Use step length and weight from Apple Health",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-fitness-app/issues/20",
      "labels": [
       "enhancement"
      ],
      "milestone": null,
      "created_at": "2026-12-06T09:27:14Z",
-     "closed_at": null,
-     "updated_at": "2026-12-06T09:27:14Z",
+     "closed_at": "2026-12-10T01:21:06Z",
+     "updated_at": "2026-12-10T01:21:06Z",
      "assignees": [],
      "comments": 0
     },
@@ -1755,15 +1935,15 @@
     {
      "number": 15,
      "title": "Siri and Shortcuts: ask for steps, distance and goal progress (App Intents)",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/ios-fitness-app/issues/15",
      "labels": [
       "enhancement"
      ],
      "milestone": null,
      "created_at": "2026-12-04T14:58:29Z",
-     "closed_at": null,
-     "updated_at": "2026-12-04T14:58:29Z",
+     "closed_at": "2026-12-10T01:21:17Z",
+     "updated_at": "2026-12-10T01:21:17Z",
      "assignees": [],
      "comments": 0
     },

@@ -1,6 +1,6 @@
 {
   "_note": "Seed data. App Store status as shown in App Store Connect on 4 Dec 2026 (app list: version and status icon; builds are not shown there). 'version' is the newest version in App Store Connect, 'live' the version on sale. Edits made in the web app are saved in the browser; use Export to save them back to this file.",
-  "updated": "2026-12-09T22:53:40.210Z",
+  "updated": "2026-12-10T08:56:23.349Z",
   "apps": [
     {
       "id": "offload",
@@ -79,7 +79,7 @@
         "defaultBranch": "main",
         "pushedAt": "2026-12-09T17:54:12Z",
         "stars": 0,
-        "openIssues": 6,
+        "openIssues": 5,
         "archived": false,
         "latestRelease": null,
         "versionBranch": "develop"
@@ -98,7 +98,7 @@
       "minOS": "iOS 17.0",
       "category": "Games",
       "description": "Rising bars, falling ball: hit the top or the saw at the bottom and it's game over. SpriteKit, SwiftUI, Game Center.",
-      "devVersion": "1.3.2 (1)",
+      "devVersion": "1.3.3 (2)",
       "appStore": {
         "version": "1.3.1",
         "build": "1",
@@ -142,9 +142,9 @@
       "mainVersion": "1.1.0 (4)",
       "github": {
         "defaultBranch": "main",
-        "pushedAt": "2026-12-09T18:51:32Z",
+        "pushedAt": "2026-12-10T01:22:36Z",
         "stars": 0,
-        "openIssues": 22,
+        "openIssues": 23,
         "archived": false,
         "latestRelease": null,
         "versionBranch": "develop"
@@ -162,7 +162,7 @@
       "minOS": "iOS 17.0 / macOS 15.0",
       "category": "Music",
       "description": "Offline music player for local audio files. Now Playing widget, CarPlay, Siri and App Intents.",
-      "devVersion": "1.4.2 (1)",
+      "devVersion": "1.4.3 (1)",
       "appStore": {
         "version": "1.4.0",
         "build": "3",
@@ -192,7 +192,7 @@
       "mainVersion": "1.2.0 (2)",
       "github": {
         "defaultBranch": "main",
-        "pushedAt": "2026-12-07T07:07:15Z",
+        "pushedAt": "2026-12-10T08:41:58Z",
         "stars": 0,
         "openIssues": 15,
         "archived": false,
@@ -272,7 +272,7 @@
         "defaultBranch": "main",
         "pushedAt": "2026-12-09T15:25:57Z",
         "stars": 0,
-        "openIssues": 12,
+        "openIssues": 18,
         "archived": false,
         "latestRelease": null,
         "versionBranch": "develop"
