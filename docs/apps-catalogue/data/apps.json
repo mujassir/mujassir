@@ -1,6 +1,6 @@
 {
   "_note": "Seed data. App Store status as shown in App Store Connect on 4 Dec 2026 (app list: version and status icon; builds are not shown there). 'version' is the newest version in App Store Connect, 'live' the version on sale. Edits made in the web app are saved in the browser; use Export to save them back to this file.",
-  "updated": "2026-12-10T10:37:47.167Z",
+  "updated": "2026-12-10T13:16:12.703Z",
   "apps": [
     {
       "id": "offload",
@@ -192,11 +192,16 @@
       "mainVersion": "1.2.0 (2)",
       "github": {
         "defaultBranch": "main",
-        "pushedAt": "2026-12-10T08:58:08Z",
+        "pushedAt": "2026-12-10T11:49:47Z",
         "stars": 0,
         "openIssues": 15,
         "archived": false,
-        "latestRelease": null,
+        "latestRelease": {
+          "tag": "htdemucs-v1",
+          "name": "HTDemucs vocal model (Core ML) v1",
+          "date": "2026-12-10T11:49:48Z",
+          "url": "https://github.com/mujassir/ios-music-player/releases/tag/htdemucs-v1"
+        },
         "versionBranch": "develop"
       }
     },
