@@ -1,8 +1,21 @@
 {
- "generated_at": "2026-12-13T08:46:12Z",
+ "generated_at": "2026-12-14T13:21:43Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
+    {
+     "number": 32,
+     "title": "Release Offload 1.4.4 (More from Mujassir): TestFlight, App Review",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-storage-manager/issues/32",
+     "labels": [],
+     "milestone": "1.4.4",
+     "created_at": "2026-12-14T12:48:12Z",
+     "closed_at": null,
+     "updated_at": "2026-12-14T12:54:42Z",
+     "assignees": [],
+     "comments": 1
+    },
     {
      "number": 31,
      "title": "Release Offload 1.4.3 (iCloud archive): TestFlight, App Review",
@@ -482,6 +495,15 @@
      "open_issues": 0,
      "closed_issues": 1,
      "html_url": "https://github.com/mujassir/ios-storage-manager/milestone/6",
+     "description": null
+    },
+    {
+     "title": "1.4.4",
+     "state": "open",
+     "due_on": null,
+     "open_issues": 1,
+     "closed_issues": 0,
+     "html_url": "https://github.com/mujassir/ios-storage-manager/milestone/7",
      "description": null
     }
    ]

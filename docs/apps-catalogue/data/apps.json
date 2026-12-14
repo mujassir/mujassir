@@ -1,6 +1,6 @@
 {
   "_note": "Seed data. App Store status as shown in App Store Connect on 4 Dec 2026 (app list: version and status icon; builds are not shown there). 'version' is the newest version in App Store Connect, 'live' the version on sale. Edits made in the web app are saved in the browser; use Export to save them back to this file.",
-  "updated": "2026-12-13T08:46:12.125Z",
+  "updated": "2026-12-14T13:21:43.810Z",
   "apps": [
     {
       "id": "offload",
@@ -14,7 +14,7 @@
       "minOS": "iOS 26.0",
       "category": "Utilities",
       "description": "Frees iPhone storage by moving videos to cloud storage. File Provider and Home Screen widget extensions.",
-      "devVersion": "1.4.3 (1)",
+      "devVersion": "1.4.4 (1)",
       "appStore": {
         "version": "1.4.1",
         "build": "1",
@@ -77,9 +77,9 @@
       "icon": "icons/offload.png",
       "github": {
         "defaultBranch": "main",
-        "pushedAt": "2026-12-10T09:11:15Z",
+        "pushedAt": "2026-12-14T12:47:55Z",
         "stars": 0,
-        "openIssues": 4,
+        "openIssues": 5,
         "archived": false,
         "latestRelease": null,
         "versionBranch": "develop"
@@ -162,7 +162,7 @@
       "minOS": "iOS 17.0 / macOS 15.0",
       "category": "Music",
       "description": "Offline music player for local audio files. Now Playing widget, CarPlay, Siri and App Intents.",
-      "devVersion": "1.4.3 (2)",
+      "devVersion": "1.4.4 (1)",
       "appStore": {
         "version": "1.4.0",
         "build": "3",
@@ -192,7 +192,7 @@
       "mainVersion": "1.2.0 (2)",
       "github": {
         "defaultBranch": "main",
-        "pushedAt": "2026-12-10T11:49:47Z",
+        "pushedAt": "2026-12-14T12:55:31Z",
         "stars": 0,
         "openIssues": 15,
         "archived": false,
