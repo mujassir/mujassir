@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join my Stay Low game</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="You're invited to race in Stay Low. Tap to join the game.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Race me in Stay Low!">
+  <meta property="og:description" content="Tap to join my multiplayer game.">
+  <meta property="og:image" content="https://mujassir.com/staylow/screenshots/01-gameplay.png?v=130">
+  <meta name="theme-color" content="#ece8ff">
+  <link rel="icon" href="../icon.png?v=110" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme: light dark; --bg: #ece8ff; --card: #fff; --ink: #1b1740; --muted: #5d5884; --lime: #79e01f; --lime-edge: #4c9a0c; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #14112b; --card: #221d45; --ink: #f2efff; --muted: #b3acd9; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px;
+      background: var(--bg); color: var(--ink); font-family: Nunito, system-ui, sans-serif; text-align: center; }
+    main { width: 100%; max-width: 380px; background: var(--card); border-radius: 28px; padding: 32px 24px; box-shadow: 0 10px 40px rgba(27, 23, 64, .12); }
+    img { width: 88px; height: 88px; border-radius: 22px; }
+    h1 { font-family: Fredoka, system-ui, sans-serif; font-size: 28px; margin: 16px 0 6px; text-transform: uppercase; }
+    p { color: var(--muted); font-size: 16px; margin: 0 0 20px; line-height: 1.4; }
+    .code { font-family: Fredoka, system-ui, sans-serif; font-size: 30px; letter-spacing: 4px; margin: 0 0 22px; }
+    .btn { display: block; padding: 16px; border-radius: 16px; font-family: Fredoka, system-ui, sans-serif; font-size: 18px;
+      text-decoration: none; text-transform: uppercase; margin-top: 12px; }
+    .primary { background: var(--lime); color: #12210a; box-shadow: 0 5px 0 var(--lime-edge); }
+    .secondary { background: transparent; color: var(--ink); border: 2px solid var(--muted); }
+    small { display: block; color: var(--muted); margin-top: 20px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="../icon.png?v=110" alt="Stay Low">
+    <h1 id="title">Race me in Stay Low!</h1>
+    <p id="lead">You're invited to a multiplayer game.</p>
+    <div class="code" id="code" hidden></div>
+    <a class="btn primary" id="open" href="staylow://join">Open Stay Low</a>
+    <a class="btn secondary" href="https://apps.apple.com/app/id6841689693">Get Stay Low</a>
+    <small>No game yet? Get it free, then come back to this link and tap Open Stay Low. Or in the game, open Multiplayer, tap Enter Code and type the code above.</small>
+  </main>
+  <script>
+    (function () {
+      var params = new URLSearchParams(location.search);
+      var code = (params.get("code") || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+      if (!/^[A-HJKMNP-Z]{3}[2-9]{3}$/.test(code)) return;
+      var shown = code.slice(0, 3) + "-" + code.slice(3);
+      var from = (params.get("from") || "").trim().slice(0, 24);
+      if (from) {
+        document.getElementById("title").textContent = from + " invited you to race";
+        document.title = from + " invited you to race in Stay Low";
+      }
+      var el = document.getElementById("code");
+      el.textContent = shown;
+      el.hidden = false;
+      var open = "staylow://join?code=" + encodeURIComponent(shown);
+      if (from) open += "&from=" + encodeURIComponent(from);
+      document.getElementById("open").href = open;
+    })();
+  </script>
+</body>
+</html>
