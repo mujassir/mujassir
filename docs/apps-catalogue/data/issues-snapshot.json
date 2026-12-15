@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:09:55Z",
+ "generated_at": "2026-12-15T23:10:16Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
@@ -512,16 +512,16 @@
    "issues": [
     {
      "number": 52,
-     "title": "App Review: Stay Low 1.4.4 readiness, What's New and release tasks",
-     "state": "open",
+     "title": "App Review: Stay Low 1.4.5 (online multiplayer) and 1.4.4 readiness, What's New and release tasks",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/game-stay-low/issues/52",
      "labels": [
       "release"
      ],
      "milestone": null,
      "created_at": "2026-12-15T20:44:07Z",
-     "closed_at": null,
-     "updated_at": "2026-12-15T21:10:54Z",
+     "closed_at": "2026-12-15T22:40:38Z",
+     "updated_at": "2026-12-15T22:40:38Z",
      "assignees": [],
      "comments": 0
     },
@@ -541,13 +541,13 @@
     {
      "number": 50,
      "title": "Multiplayer: Versus mode",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/game-stay-low/issues/50",
      "labels": [],
      "milestone": null,
      "created_at": "2026-12-10T13:37:39Z",
-     "closed_at": null,
-     "updated_at": "2026-12-10T13:37:39Z",
+     "closed_at": "2026-12-15T22:40:52Z",
+     "updated_at": "2026-12-15T22:40:52Z",
      "assignees": [],
      "comments": 0
     },
@@ -690,13 +690,13 @@
     {
      "number": 39,
      "title": "Multiplayer setup: Wi‑Fi / hotspot, connect & join",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/game-stay-low/issues/39",
      "labels": [],
      "milestone": null,
      "created_at": "2026-12-06T00:31:50Z",
-     "closed_at": null,
-     "updated_at": "2026-12-10T13:37:57Z",
+     "closed_at": "2026-12-15T22:40:58Z",
+     "updated_at": "2026-12-15T22:40:58Z",
      "assignees": [],
      "comments": 0
     },
@@ -1607,6 +1607,19 @@
   },
   "mujassir/ios-fitness-app": {
    "issues": [
+    {
+     "number": 46,
+     "title": "Release RunCheck 1.6.0 (1): race goal, race times, weekly running, Control Center",
+     "state": "closed",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/46",
+     "labels": [],
+     "milestone": null,
+     "created_at": "2026-12-15T22:16:05Z",
+     "closed_at": "2026-12-15T22:40:29Z",
+     "updated_at": "2026-12-15T22:40:29Z",
+     "assignees": [],
+     "comments": 0
+    },
     {
      "number": 45,
      "title": "Release RunCheck 1.5.5 (2): personal bests, Year in Review, sleep and activity",
