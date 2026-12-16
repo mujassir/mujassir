@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:49:24Z",
+ "generated_at": "2026-12-16T18:19:00Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
@@ -511,6 +511,21 @@
   "mujassir/game-stay-low": {
    "issues": [
     {
+     "number": 53,
+     "title": "App Review: Stay Low 1.4.6 (Tag Team for two) readiness, What's New and release tasks",
+     "state": "closed",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/53",
+     "labels": [
+      "release"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-16T15:54:16Z",
+     "closed_at": "2026-12-16T16:00:42Z",
+     "updated_at": "2026-12-16T16:00:42Z",
+     "assignees": [],
+     "comments": 1
+    },
+    {
      "number": 52,
      "title": "App Review: Stay Low 1.4.5 (online multiplayer) and 1.4.4 readiness, What's New and release tasks",
      "state": "closed",
@@ -528,15 +543,15 @@
     {
      "number": 51,
      "title": "Multiplayer: Tag Team mode (linked lives)",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/game-stay-low/issues/51",
      "labels": [],
      "milestone": null,
      "created_at": "2026-12-10T13:37:40Z",
-     "closed_at": null,
-     "updated_at": "2026-12-10T13:37:40Z",
+     "closed_at": "2026-12-16T16:00:39Z",
+     "updated_at": "2026-12-16T16:00:39Z",
      "assignees": [],
-     "comments": 0
+     "comments": 1
     },
     {
      "number": 50,
