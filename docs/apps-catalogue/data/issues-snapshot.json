@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T23:10:16Z",
+ "generated_at": "2026-12-16T15:49:24Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
@@ -1607,6 +1607,19 @@
   },
   "mujassir/ios-fitness-app": {
    "issues": [
+    {
+     "number": 47,
+     "title": "Customizable tabs: add, remove and reorder each tab's cards as in-app widgets",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/47",
+     "labels": [],
+     "milestone": null,
+     "created_at": "2026-12-16T15:36:01Z",
+     "closed_at": null,
+     "updated_at": "2026-12-16T15:36:01Z",
+     "assignees": [],
+     "comments": 0
+    },
     {
      "number": 46,
      "title": "Release RunCheck 1.6.0 (1): race goal, race times, weekly running, Control Center",
