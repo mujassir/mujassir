@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T21:53:35Z",
+ "generated_at": "2026-12-17T09:09:26Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
@@ -510,6 +510,21 @@
   },
   "mujassir/game-stay-low": {
    "issues": [
+    {
+     "number": 56,
+     "title": "Hearts: cooldown for map level retries",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/56",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-17T09:05:56Z",
+     "closed_at": null,
+     "updated_at": "2026-12-17T09:05:56Z",
+     "assignees": [],
+     "comments": 0
+    },
     {
      "number": 55,
      "title": "App Review: Stay Low 1.5.0 (level map) readiness, What's New and release tasks",
