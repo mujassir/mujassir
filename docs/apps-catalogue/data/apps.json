@@ -1,6 +1,6 @@
 {
   "_note": "Seed data. App Store status as shown in App Store Connect on 4 Dec 2026 (app list: version and status icon; builds are not shown there). 'version' is the newest version in App Store Connect, 'live' the version on sale. Edits made in the web app are saved in the browser; use Export to save them back to this file.",
-  "updated": "2026-12-17T10:09:47.684Z",
+  "updated": "2026-12-17T14:57:55.209Z",
   "apps": [
     {
       "id": "offload",
@@ -194,7 +194,7 @@
         "defaultBranch": "main",
         "pushedAt": "2026-12-14T12:55:31Z",
         "stars": 0,
-        "openIssues": 15,
+        "openIssues": 17,
         "archived": false,
         "latestRelease": {
           "tag": "htdemucs-v1",
