@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:50:56Z",
+ "generated_at": "2026-12-19T09:20:09Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
@@ -510,6 +510,37 @@
   },
   "mujassir/game-stay-low": {
    "issues": [
+    {
+     "number": 60,
+     "title": "Update website and HTML game view for Arcade, multiplayer and the level map",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/60",
+     "labels": [
+      "documentation",
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-19T08:53:52Z",
+     "closed_at": null,
+     "updated_at": "2026-12-19T08:53:52Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 59,
+     "title": "Prepare a video ad for the game",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/59",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-19T08:49:28Z",
+     "closed_at": null,
+     "updated_at": "2026-12-19T08:49:28Z",
+     "assignees": [],
+     "comments": 0
+    },
     {
      "number": 58,
      "title": "App Review: Stay Low 1.5.2 (hearts, Boss Rush) readiness, What's New and release tasks",
