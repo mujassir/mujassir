@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Stay Low: One-Thumb Arcade Game</title>
-  <meta name="description" content="Stay Low is a one-thumb arcade game for iPhone and iPad. Bars rise forever: drop down, chain combos, grab rings and never touch the red line or the saw. One or two thumbs, no ads, no purchases. Free on the App Store.">
+  <title>Stay Low: 100 Levels, Arcade and Multiplayer</title>
+  <meta name="description" content="Stay Low is a one-thumb arcade game for iPhone and iPad. Drop down through rising bars across a map of 100 levels and Boss Rush, play endless Arcade, or battle up to 4 friends nearby or online. No ads, no purchases. Free on the App Store.">
   <meta name="theme-color" content="#ece8ff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#14112b" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://mujassir.com/staylow/">
@@ -12,19 +12,19 @@
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mujassir.com/staylow/">
-  <meta property="og:title" content="Stay Low: One-Thumb Arcade Game">
-  <meta property="og:description" content="Bars rise forever. Drop down, chain combos and never touch the red line or the saw. Free on the App Store.">
-  <meta property="og:image" content="https://mujassir.com/staylow/screenshots/01-gameplay.png?v=130">
+  <meta property="og:title" content="Stay Low: 100 Levels, Arcade and Multiplayer">
+  <meta property="og:description" content="Drop down through rising bars. 100 levels with stars and bosses, endless Arcade, and battles with friends. Free on the App Store.">
+  <meta property="og:image" content="https://mujassir.com/staylow/screenshots/map.png?v=150">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Stay Low: One-Thumb Arcade Game">
-  <meta name="twitter:description" content="Bars rise forever. Drop down, chain combos and never touch the red line or the saw. Free on the App Store.">
-  <meta name="twitter:image" content="https://mujassir.com/staylow/screenshots/01-gameplay.png?v=130">
+  <meta name="twitter:title" content="Stay Low: 100 Levels, Arcade and Multiplayer">
+  <meta name="twitter:description" content="Drop down through rising bars. 100 levels with stars and bosses, endless Arcade, and battles with friends. Free on the App Store.">
+  <meta name="twitter:image" content="https://mujassir.com/staylow/screenshots/map.png?v=150">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="site.css?v=20261209b">
+  <link rel="stylesheet" href="site.css?v=20261219">
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -37,6 +37,7 @@
         <span>stay low</span>
       </a>
       <ul class="topbar__links">
+        <li><a href="#modes">modes</a></li>
         <li><a href="#how">how to play</a></li>
         <li><a href="#screens">screens</a></li>
         <li><a href="#questions">questions</a></li>
@@ -52,29 +53,29 @@
     <!-- Hero -->
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="hero__copy">
-        <p class="kicker">one-thumb arcade game</p>
+        <p class="kicker">100 levels · arcade · multiplayer</p>
         <h1 class="wordmark" id="hero-title">
           <span class="wordmark__stay">stay</span>
           <span class="wordmark__low">low</span>
         </h1>
-        <p class="hero__lede">Bars rise forever and carry you up with them. Drop down, chain combos, grab rings and <strong>never touch the red line</strong> at the top or the saw at the bottom.</p>
+        <p class="hero__lede">Bars rise and carry you up with them. Drop down, chain combos, grab rings and <strong>never touch the red line</strong> at the top or the saw at the bottom. Climb a map of 100 levels, go endless in Arcade, or battle up to 4 friends.</p>
         <div class="hero__actions">
           <a class="btn btn--go" href="https://apps.apple.com/us/app/stay-low-2d/id6841689693" target="_blank" rel="noopener noreferrer">
             <svg class="apple" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
             Download on the App Store
           </a>
-          <a class="btn btn--soft" href="#how">how a round works</a>
+          <a class="btn btn--soft" href="#modes">see the modes</a>
         </div>
         <p class="hero__fine">Free. No ads, no in-app purchases, no account. iPhone &amp; iPad, iOS 17+.</p>
       </div>
 
       <figure class="playfield" aria-labelledby="playfield-cap">
-        <div class="playfield__hud" aria-hidden="true">
-          <span class="hud__rings"><i class="ring-dot"></i><b id="pf-rings">0</b></span>
-          <span class="hud__level">LEVEL <b id="pf-level">1</b></span>
-          <span class="hud__score" id="pf-score">0</span>
+        <div class="pf-modes" role="group" aria-label="Demo mode">
+          <button type="button" data-pf-mode="level" aria-pressed="false">map level</button>
+          <button type="button" data-pf-mode="arcade" aria-pressed="true">arcade</button>
+          <button type="button" data-pf-mode="versus" aria-pressed="false">versus</button>
         </div>
-        <canvas id="pf-canvas" width="360" height="560" role="img" aria-label="A ball drops down through rising bars, collecting rings, while a red line waits at the top."></canvas>
+        <canvas id="pf-canvas" width="390" height="720" role="img" aria-label="A ball drops down through rising bars, collecting gold rings, between the red line at the top and the saw blades at the bottom."></canvas>
         <div class="playfield__combo" id="pf-combo" aria-hidden="true"></div>
         <div class="playfield__over" id="pf-over" hidden>
           <p id="pf-over-text">touched the top</p>
@@ -90,20 +91,167 @@
     <!-- Strip -->
     <section class="strip" aria-label="Highlights">
       <ul>
+        <li><span class="strip__num">116</span> levels</li>
+        <li><span class="strip__num">4</span> players</li>
         <li><span class="strip__num">1</span> thumb</li>
         <li><span class="strip__num">0</span> ads</li>
         <li><span class="strip__num">0</span> purchases</li>
-        <li><span class="strip__num">8</span> leaderboards</li>
-        <li><span class="strip__num">∞</span> rising bars</li>
       </ul>
     </section>
 
+
+    <!-- Modes -->
+    <section class="section" id="modes" aria-labelledby="modes-title">
+      <header class="section__head reveal">
+        <p class="kicker">modes</p>
+        <h2 id="modes-title">one ball.<br><span class="hl">three ways to play.</span></h2>
+        <p>Play on Home starts whatever you played last. Every mode uses the same simple rules: drop down, grab rings, stay off the top.</p>
+      </header>
+
+      <div class="modes">
+        <article class="mode reveal" style="--tone: var(--sky)">
+          <div class="phone"><img src="screenshots/map.png?v=150" alt="The Stay Low map: a winding path of level circles with stars, the current level 34 and a boss level ahead" width="603" height="1311" loading="lazy"></div>
+          <p class="card__tag"><span class="mode__dot" aria-hidden="true"></span> the map</p>
+          <h3>100 levels, then Boss Rush</h3>
+          <p>Reach the finish bar to pass a level. Earn up to 3 stars, beat a boss every fifth level and open new zones.</p>
+          <a class="link-arrow" href="#map">how the map works</a>
+        </article>
+        <article class="mode reveal" style="--tone: var(--orange)">
+          <div class="phone"><img src="screenshots/01-gameplay.png?v=150" alt="An Arcade round: the ball on a bar with rings on the bars below and the saw at the bottom" width="603" height="1311" loading="lazy"></div>
+          <p class="card__tag"><span class="mode__dot" aria-hidden="true"></span> arcade</p>
+          <h3>the endless game</h3>
+          <p>No finish line. The bars keep rising faster, and you stay down as long as you can for a high score.</p>
+          <a class="link-arrow" href="#how">how a round works</a>
+        </article>
+        <article class="mode reveal" style="--tone: var(--violet)">
+          <div class="phone"><img src="screenshots/pick-a-game.png?v=150" alt="Pick a Game: Survive, Sprint and Team battles to play with friends" width="603" height="1311" loading="lazy"></div>
+          <p class="card__tag"><span class="mode__dot" aria-hidden="true"></span> multiplayer</p>
+          <h3>battle up to 4 friends</h3>
+          <p>Survive, Sprint or team up in Tag Team. With phones in the same room, or friends anywhere over the internet.</p>
+          <a class="link-arrow" href="#multiplayer">how battles work</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Map -->
+    <section class="section section--tint" id="map" aria-labelledby="map-title">
+      <div class="split">
+        <header class="section__head section__head--left reveal">
+          <p class="kicker">the map</p>
+          <h2 id="map-title">level by level.<br><span class="hl">star by star.</span></h2>
+          <p>100 levels across nine zones, from Sky to Current, then 16 Boss Rush levels. Each level shows its finish bar and what each star takes before you start.</p>
+          <div class="phone phone--tilt">
+            <img src="screenshots/level-card.png?v=150" alt="Level 34 card: 50 bars to the finish, the goals for 1, 2 and 3 stars, and a Start button that costs a heart" width="603" height="1311" loading="lazy">
+          </div>
+        </header>
+        <ul class="powers">
+          <li class="power reveal" style="--tone: var(--sky)">
+            <span class="power__badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20z"/></svg>
+            </span>
+            <div>
+              <h3>nine zones <small>new bars in each</small></h3>
+              <p>Every zone from Zone 2 brings a new kind of bar: side, icy, bouncy, moving, crumbling, sticky, blinking and conveyor. Levels get longer as you climb.</p>
+            </div>
+          </li>
+          <li class="power reveal" style="--tone: var(--gold)">
+            <span class="power__badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2l2.2 6.3L21 9l-5.2 4.2L17.5 20 12 16.4 6.5 20l1.7-6.8L3 9l6.8-.7z"/></svg>
+            </span>
+            <div>
+              <h3>up to 3 stars</h3>
+              <p>1 star for passing, 2 for half the rings. For 3, collect 60–75% of the rings with no resume and no Burst, and sometimes meet an extra goal. Stars open the next zone.</p>
+            </div>
+          </li>
+          <li class="power reveal" style="--tone: var(--red)">
+            <span class="power__badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></svg>
+            </span>
+            <div>
+              <h3>bosses <small>from level 25</small></h3>
+              <p>Every fifth level is a boss with a rising saw. Win with 2 stars or more to double your rings and gems.</p>
+            </div>
+          </li>
+          <li class="power reveal" style="--tone: #e0457b">
+            <span class="power__badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-8-5.3-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.7-8 11-8 11z"/></svg>
+            </span>
+            <div>
+              <h3>hearts <small>from zone 2</small></h3>
+              <p>A new level costs a heart, and you get it back when you pass. You hold 5, and one comes back every 20 minutes, or fill them all for 15 gems.</p>
+            </div>
+          </li>
+          <li class="power reveal" style="--tone: var(--violet)">
+            <span class="power__badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M7 3h10v2h4v3a4 4 0 0 1-4 4h-.5a5 5 0 0 1-3.5 2.9V18h3v3H8v-3h3v-3.1A5 5 0 0 1 7.5 12H7a4 4 0 0 1-4-4V5h4zm0 4H5v1a2 2 0 0 0 2 2zm10 0v3a2 2 0 0 0 2-2V7z"/></svg>
+            </span>
+            <div>
+              <h3>Boss Rush <small>levels 101–116</small></h3>
+              <p>Every boss again, faster and longer. Pass them all to become Champion, or earn every star on the map to become Legend.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Multiplayer -->
+    <section class="section" id="multiplayer" aria-labelledby="mp-title">
+      <div class="split split--flip">
+        <ul class="powers">
+          <li class="power reveal" style="--tone: var(--red)">
+            <span class="power__badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 3h2v18H5zm3 1h11l-2.5 4L19 12H8z"/></svg>
+            </span>
+            <div>
+              <h3>Survive</h3>
+              <p>Last one in wins. Classic, Sudden Death where the bars speed up every 10 seconds, or Low Ground where 3 seconds in the top third puts you out.</p>
+            </div>
+          </li>
+          <li class="power reveal" style="--tone: var(--sky)">
+            <span class="power__badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zm1 4v4.6l3.2 1.9-1 1.7L11 13.7V8z"/></svg>
+            </span>
+            <div>
+              <h3>Sprint</h3>
+              <p>Best score in 60 or 120 seconds, or first to 100 rings, 100 bars or 10,000 points.</p>
+            </div>
+          </li>
+          <li class="power reveal" style="--tone: var(--lime-deep)">
+            <span class="power__badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM1 20c0-3.3 3.6-6 8-6s8 2.7 8 6v1H1zm17-5.8c2.9.4 5 2.4 5 4.8v2h-4v-1c0-2.3-.4-4.2-1-5.8z"/></svg>
+            </span>
+            <div>
+              <h3>Tag Team <small>2 players or 2 v 2</small></h3>
+              <p>When you’re down, your partner collects rings to bring you back: 10, then 50, 100 and 200. Points count ×1.2 while you’re both in.</p>
+            </div>
+          </li>
+          <li class="power reveal" style="--tone: var(--orange)">
+            <span class="power__badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 17a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM2 9.5l2 2a11.3 11.3 0 0 1 16 0l2-2a14 14 0 0 0-20 0zm4 4 2 2a5.7 5.7 0 0 1 8 0l2-2a8.5 8.5 0 0 0-12 0z"/></svg>
+            </span>
+            <div>
+              <h3>nearby or anywhere</h3>
+              <p>Phones in the same room find each other. For friends anywhere, sign in to Game Center and share a link, a code or an invite.</p>
+            </div>
+          </li>
+        </ul>
+        <header class="section__head section__head--left reveal">
+          <p class="kicker">multiplayer</p>
+          <h2 id="mp-title">same bars.<br><span class="hl">who stays lowest?</span></h2>
+          <p>Up to 4 players, each on their own iPhone or iPad, on the same course. Clear at least 15 bars and win to earn gems.</p>
+          <div class="phone phone--tilt-r">
+            <img src="screenshots/battle-lobby.png?v=150" alt="Battle Game lobby: the captain picks Survive Classic and adds a player nearby" width="603" height="1311" loading="lazy">
+          </div>
+        </header>
+      </div>
+    </section>
+
     <!-- How -->
-    <section class="section" id="how" aria-labelledby="how-title">
+    <section class="section section--tint" id="how" aria-labelledby="how-title">
       <header class="section__head reveal">
         <p class="kicker">how a round works</p>
         <h2 id="how-title">easy to learn.<br><span class="hl">hard to stay low.</span></h2>
-        <p>Every round starts slow and keeps speeding up. A short tutorial on first launch shows you the rules, and you can replay it any time from How to Play.</p>
+        <p>On the map or in Arcade, every round starts slow and keeps speeding up. A short tutorial on first launch shows you the rules, and you can replay it any time from How to Play, or warm up in Practice.</p>
       </header>
 
       <ol class="steps">
@@ -156,13 +304,13 @@
             <path class="art-saw" d="M0 110 L0 100 L8 94 L16 100 L24 94 L32 100 L40 94 L48 100 L56 94 L64 100 L72 94 L80 100 L88 94 L96 100 L104 94 L112 100 L120 94 L128 100 L136 94 L144 100 L152 94 L160 100 L160 110 Z"/>
           </svg>
           <h3>not the top, not the saw</h3>
-          <p>Every 20 bars is a new level and the bars rise faster. Touch the red line at the top or the spinning saw at the bottom and the round is over.</p>
+          <p>The bars rise faster as you go: in Arcade, every 20 bars is a new level. Touch the red line at the top or the spinning saw at the bottom and the round is over.</p>
         </li>
       </ol>
     </section>
 
     <!-- Power-ups -->
-    <section class="section section--tint" id="power-ups" aria-labelledby="pu-title">
+    <section class="section" id="power-ups" aria-labelledby="pu-title">
       <div class="split">
         <header class="section__head section__head--left reveal">
           <p class="kicker">power-ups</p>
@@ -212,7 +360,7 @@
     </section>
 
     <!-- Rings & gems ledger -->
-    <section class="section" id="rings" aria-labelledby="rings-title">
+    <section class="section section--tint" id="rings" aria-labelledby="rings-title">
       <header class="section__head reveal">
         <p class="kicker">rings &amp; gems</p>
         <h2 id="rings-title">earned in the game.<br><span class="hl">nothing to buy.</span></h2>
@@ -353,16 +501,24 @@
       <header class="section__head reveal">
         <p class="kicker">the game</p>
         <h2 id="screens-title">screen by screen.</h2>
-        <p>From the home screen to the shop.</p>
+        <p>From the map to a battle with friends.</p>
       </header>
 
       <div class="reel reveal">
         <div class="reel__track" id="reel" tabindex="0" aria-label="Screenshots, scroll sideways">
-          <figure class="shot"><div class="phone"><img src="screenshots/01-gameplay.png?v=130" alt="Stay Low gameplay: the ball on a bar with rings below" width="603" height="1311" loading="lazy"></div><figcaption>in a round</figcaption></figure>
-          <figure class="shot"><div class="phone"><img src="screenshots/02-home.png?v=130" alt="Stay Low home screen with Play, Missions, Inventory, Shop, Leaderboard, How to Play and Settings" width="603" height="1311" loading="lazy"></div><figcaption>home</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/01-gameplay.png?v=150" alt="An Arcade round: the ball on a bar with rings below" width="603" height="1311" loading="lazy"></div><figcaption>in a round</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/map.png?v=150" alt="The map with passed levels, stars, the current level and a boss ahead" width="603" height="1311" loading="lazy"></div><figcaption>the map</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/map-zones.png?v=150" alt="Zone 3, Frost, opens with icy bars and needs 9 of 30 stars" width="603" height="1311" loading="lazy"></div><figcaption>new zones</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/level-card.png?v=150" alt="Level card with the finish bar count and the goals for each star" width="603" height="1311" loading="lazy"></div><figcaption>level goals</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/level-play.png?v=150" alt="A map level: progress to the finish bar and stars at the top" width="603" height="1311" loading="lazy"></div><figcaption>a map level</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/arcade.png?v=150" alt="Arcade screen with Single Player and Multiplayer" width="603" height="1311" loading="lazy"></div><figcaption>arcade</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/multiplayer.png?v=150" alt="Multiplayer screen with players nearby and friends anywhere through Game Center" width="603" height="1311" loading="lazy"></div><figcaption>multiplayer</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/pick-a-game.png?v=150" alt="Pick a Game: Survive, Sprint and Team battles" width="603" height="1311" loading="lazy"></div><figcaption>pick a battle</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/battle-lobby.png?v=150" alt="Battle lobby with the chosen game and players to add" width="603" height="1311" loading="lazy"></div><figcaption>battle lobby</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/02-home.png?v=150" alt="Home screen with Play, Map, Arcade, Practice, Missions, Inventory, Shop, Leaderboard, How to Play and Settings" width="603" height="1311" loading="lazy"></div><figcaption>home</figcaption></figure>
           <figure class="shot"><div class="phone"><img src="screenshots/03-power-ups.png?v=130" alt="Power-ups page: Burst, 2x, Magnet and Slowdown" width="603" height="1311" loading="lazy"></div><figcaption>power-ups</figcaption></figure>
-          <figure class="shot"><div class="phone"><img src="screenshots/04-missions.png?v=130" alt="Daily missions with progress bars and rewards" width="603" height="1311" loading="lazy"></div><figcaption>missions</figcaption></figure>
-          <figure class="shot"><div class="phone"><img src="screenshots/05-shop.png?v=130" alt="Shop with Auto Burst saves, Head start and Ring Doubler for gems" width="603" height="1311" loading="lazy"></div><figcaption>shop</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/04-missions.png?v=150" alt="Daily missions with progress bars and rewards" width="603" height="1311" loading="lazy"></div><figcaption>missions</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/05-shop.png?v=150" alt="Shop with items for gems" width="603" height="1311" loading="lazy"></div><figcaption>shop</figcaption></figure>
           <figure class="shot"><div class="phone"><img src="screenshots/06-inventory.png?v=130" alt="Inventory with Forge, Auto Burst, Gem Doubler and looks" width="603" height="1311" loading="lazy"></div><figcaption>inventory</figcaption></figure>
           <figure class="shot"><div class="phone"><img src="screenshots/07-forge.png?v=130" alt="The Forge turning 1,000 rings into 10 gems" width="603" height="1311" loading="lazy"></div><figcaption>forge</figcaption></figure>
           <figure class="shot"><div class="phone"><img src="screenshots/08-settings.png?v=130" alt="Settings with appearance, music volume, haptics and two-thumb controls" width="603" height="1311" loading="lazy"></div><figcaption>settings</figcaption></figure>
@@ -373,7 +529,7 @@
           <button type="button" class="round-btn" id="reel-prev" aria-label="Previous screenshot">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
           </button>
-          <span class="reel__count" id="reel-count" aria-live="polite">01 / 10</span>
+          <span class="reel__count" id="reel-count" aria-live="polite">01 / 18</span>
           <button type="button" class="round-btn" id="reel-next" aria-label="Next screenshot">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
           </button>
@@ -393,6 +549,7 @@
             <li>Longest Survival, Highest Score, Rings in One Game and Games Played</li>
             <li>60-Second Sprint, Chain Leap, One Life and Biggest Drop</li>
             <li>Achievements for surviving 30, 60 and 120 seconds</li>
+            <li>Pass every map level to be Champion, with all 3 stars to be Legend</li>
           </ul>
         </article>
         <article class="card card--big reveal">
@@ -406,6 +563,8 @@
             <li>music &amp; volume sliders</li>
             <li>haptics</li>
             <li>power-up demos</li>
+            <li>practice</li>
+            <li>iPad layout</li>
             <li>iCloud sync</li>
             <li>auto-pause</li>
           </ul>
@@ -419,7 +578,7 @@
         <div class="privacy__copy">
           <p class="kicker">privacy</p>
           <h2 id="privacy-title">just a game.</h2>
-          <p>No account, no ads, no tracking and no in-app purchases. Your scores, rings, gems and missions are saved on your device and, if you’re signed in, in your own iCloud. Nothing goes to us.</p>
+          <p>No account, no ads, no tracking and no in-app purchases. Your scores, stars, rings, gems and missions are saved on your device and, if you’re signed in, in your own iCloud. Nothing goes to us.</p>
           <a class="link-arrow" href="/staylow/privacy/">read the privacy policy</a>
         </div>
         <div class="privacy__label">
@@ -452,7 +611,19 @@
         </details>
         <details>
           <summary>Do I need an account?</summary>
-          <p>No. Your progress is kept on your device and in your own iCloud if you’re signed in, so it survives a reinstall. Game Center is optional, for leaderboards and challenges with friends.</p>
+          <p>No. Your progress, map stars included, is kept on your device and in your own iCloud if you’re signed in, so it survives a reinstall. Game Center is optional, for leaderboards, achievements and playing friends over the internet.</p>
+        </details>
+        <details>
+          <summary>How do stars work on the map?</summary>
+          <p>Pass a level for 1 star and collect half its rings for 2. For 3, collect 60–75% of the rings (more on later levels) without a resume or Burst, plus any extra goal the level card shows. Stars from one zone open the next.</p>
+        </details>
+        <details>
+          <summary>What are hearts, and how do they refill?</summary>
+          <p>From Zone 2, a try at a level you haven’t passed costs a heart, and you get it back when you pass. You hold up to 5. One comes back every 20 minutes, even with the app closed, or you can fill them all at once for 15 gems. Replaying a passed level is free.</p>
+        </details>
+        <details>
+          <summary>How do I play with a friend?</summary>
+          <p>Open Arcade, then Multiplayer. Friends in the same room show up under Players nearby: tap + to add them. For friends anywhere, sign in to Game Center and share an invite link or code. Up to 4 players, each on their own iPhone or iPad.</p>
         </details>
         <details>
           <summary>How do combos work?</summary>
@@ -460,7 +631,7 @@
         </details>
         <details>
           <summary>What happens when I touch the red line or the saw?</summary>
-          <p>The round ends. You can spend rings or gems to resume where you were, or start a new round.</p>
+          <p>The round ends. You can spend rings or gems to resume where you were, or start again. On the map, a resume still lets you pass, but not for 3 stars.</p>
         </details>
         <details>
           <summary>Can I play with one hand?</summary>
@@ -487,7 +658,7 @@
         <span class="wordmark__stay">stay</span>
         <span class="wordmark__low">low</span>
       </h2>
-      <p>Stay down. Don’t hit the top.</p>
+      <p>Stay down. Don’t hit the top. 100 levels, endless Arcade and friends to beat.</p>
       <div class="hero__actions hero__actions--center">
         <a class="btn btn--go" href="https://apps.apple.com/us/app/stay-low-2d/id6841689693" target="_blank" rel="noopener noreferrer">
           <svg class="apple" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
@@ -511,6 +682,6 @@
     </div>
   </footer>
 
-  <script src="play.js?v=20261209b" defer></script>
+  <script src="play.js?v=20261219" defer></script>
 </body>
 </html>
