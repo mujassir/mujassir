@@ -116,24 +116,42 @@
   const MOVE = 190;
   const GRAV = 1100;
   const HUD_Y = 62; // centre of the HUD row
-  const DEMO_LEVELS = 8; // the demo loops through map levels 1–8
 
-  // The game's light and dark playfields (AppTheme.PlayfieldTheme).
-  const PALETTES = {
-    light: { bg: "#f5f5f0", ink: "#1a1a1c", danger: "199,46,46", text: "#1b1440", track: "#e3dff5", chip: "#ffffff", pause: "#ffffff", pauseEdge: "#d9d4ee", ringText: "#9a6a00" },
-    dark: { bg: "#000000", ink: "#f4f4f0", danger: "180,50,50", text: "#ffffff", track: "#2a2459", chip: "#1d1840", pause: "#221d47", pauseEdge: "#3d3577", ringText: "#ffd62e" },
+  // The game's playfield (AppTheme.PlayfieldTheme). The app is always light.
+  const colors = { bg: "#f5f5f0", ink: "#1a1a1c", danger: "199,46,46", text: "#1b1440", track: "#e3dff5", chip: "#ffffff", pause: "#ffffff", pauseEdge: "#d9d4ee", ringText: "#9a6a00" };
+  const EDGE = "#212130"; // the dark outline on coloured bars and the finish bar
+
+  // Map zones (LevelMap.zones and ZoneLook): the sky, scenery and ground drawn behind a map level,
+  // and the hurdle each zone brings in. The demo plays one level from each zone in turn.
+  const c3 = (r, g, b) => `rgb(${Math.round(r * 255)},${Math.round(g * 255)},${Math.round(b * 255)})`;
+  const ZONES = [
+    { name: "Sky", level: 4, hurdle: null, top: c3(0.45, 0.78, 1), bottom: c3(0.68, 0.9, 1), ground: c3(0.42, 0.8, 0.35),
+      decor: [["cloud", "#ffffff"], ["cloud", "#ffffff"], ["sun", c3(1, 0.85, 0.2)], ["bird", c3(0.4, 0.58, 0.85)]] },
+    { name: "Edges", level: 24, hurdle: "side", top: c3(0.55, 0.62, 0.86), bottom: c3(0.72, 0.76, 0.92), ground: c3(0.42, 0.45, 0.62),
+      decor: [["mountain", c3(0.4, 0.43, 0.6)], ["flag", c3(1, 0.4, 0.35)], ["cloud", "#ffffff"]] },
+    { name: "Frost", level: 35, hurdle: "icy", top: c3(0.62, 0.88, 1), bottom: c3(0.86, 0.96, 1), ground: c3(0.92, 0.97, 1),
+      decor: [["snowflake", c3(0.3, 0.62, 0.9)], ["mountain", c3(0.45, 0.64, 0.84)], ["snowflake", c3(0.2, 0.5, 0.85)]] },
+    { name: "Spring", level: 46, hurdle: "bouncy", top: c3(1, 0.72, 0.86), bottom: c3(0.82, 0.95, 0.62), ground: c3(0.45, 0.78, 0.3),
+      decor: [["flower", c3(1, 0.35, 0.6)], ["leaf", c3(0.3, 0.7, 0.25)], ["flower", c3(1, 0.8, 0.2)], ["ladybug", c3(0.9, 0.2, 0.2)]] },
+    { name: "Drift", level: 57, hurdle: "moving", top: c3(1, 0.8, 0.5), bottom: c3(1, 0.9, 0.68), ground: c3(0.92, 0.66, 0.35),
+      decor: [["wind", "#ffffff"], ["sun", c3(1, 0.6, 0.15)], ["tornado", c3(0.85, 0.6, 0.35)]] },
+    { name: "Crumble", level: 63, hurdle: "crumbling", top: c3(0.86, 0.68, 0.52), bottom: c3(0.94, 0.82, 0.68), ground: c3(0.6, 0.42, 0.28),
+      decor: [["columns", c3(0.6, 0.45, 0.32)], ["mountain", c3(0.66, 0.48, 0.34)], ["hammer", c3(0.5, 0.36, 0.26)]] },
+    { name: "Mud", level: 74, hurdle: "sticky", top: c3(0.62, 0.72, 0.4), bottom: c3(0.76, 0.82, 0.52), ground: c3(0.42, 0.36, 0.2),
+      decor: [["drop", c3(0.45, 0.38, 0.22)], ["tree", c3(0.3, 0.48, 0.2)], ["bubbles", c3(0.85, 0.9, 0.6)]] },
+    { name: "Flicker", level: 83, hurdle: "blinking", top: c3(0.28, 0.2, 0.52), bottom: c3(0.48, 0.34, 0.72), ground: c3(0.2, 0.14, 0.38),
+      decor: [["sparkle", c3(1, 0.95, 0.6)], ["moon", c3(1, 0.9, 0.5)], ["bolt", c3(0.75, 0.6, 1)]] },
+    { name: "Current", level: 92, hurdle: "conveyor", top: c3(0.18, 0.62, 0.72), bottom: c3(0.1, 0.42, 0.58), ground: c3(0.05, 0.3, 0.45),
+      decor: [["fish", c3(1, 0.65, 0.3)], ["waves", c3(0.6, 0.9, 1)], ["bubbles", c3(0.75, 0.95, 1)], ["fish", c3(1, 0.9, 0.4)]] },
+    { name: "Boss Rush", level: 101, hurdle: null, top: c3(0.32, 0.08, 0.12), bottom: c3(0.6, 0.16, 0.14), ground: c3(0.2, 0.05, 0.08),
+      decor: [["crown", c3(1, 0.82, 0.2)], ["flame", c3(1, 0.5, 0.15)], ["bolt", c3(1, 0.9, 0.4)], ["flame", c3(1, 0.35, 0.2)]] },
+  ];
+  // Hurdle bar colours (GameScene.hurdleColor), in the order the zones bring them in.
+  const HURDLE_ORDER = ["side", "icy", "bouncy", "moving", "crumbling", "sticky", "blinking", "conveyor"];
+  const HURDLE_FILL = {
+    side: c3(0.55, 0.62, 0.82), icy: c3(0.5, 0.82, 1), bouncy: c3(1, 0.42, 0.74), moving: c3(1, 0.6, 0.2),
+    crumbling: c3(0.7, 0.5, 0.32), sticky: c3(0.5, 0.56, 0.16), blinking: c3(0.72, 0.52, 1), conveyor: c3(0.2, 0.8, 0.7),
   };
-  let colors = PALETTES.light;
-  const readColors = () => {
-    const forced = document.documentElement.dataset.theme;
-    const dark = forced ? forced === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
-    colors = dark ? PALETTES.dark : PALETTES.light;
-  };
-  readColors();
-  window.matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", () => {
-    readColors();
-    draw();
-  });
 
   const sizeCanvas = () => {
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -148,15 +166,35 @@
   let state;
   let mode = "demo"; // "demo" | "player"
   let game = "arcade"; // "level" | "arcade" | "versus"
-  let mapLevel = 1;
+  let zoneIndex = 0; // map levels: which zone the demo is in
+  const zone = () => ZONES[zoneIndex];
+  const levelNumber = () => zone().level;
+  let clock = 0; // seconds, for moving and blinking bars
   let input = 0;
   let pointerDir = 0;
   let keyDir = 0;
 
+  // A map level mixes in its zone's hurdle, and now and then an older one.
+  const pickHurdle = () => {
+    if (game !== "level") return null;
+    const own = zone().hurdle;
+    const known = own ? HURDLE_ORDER.slice(0, HURDLE_ORDER.indexOf(own) + 1) : zoneIndex === 9 ? HURDLE_ORDER : [];
+    if (!known.length) return null;
+    const roll = Math.random();
+    if (own && roll < 0.38) return own;
+    if (roll < (own ? 0.5 : 0.45)) return known[Math.floor(Math.random() * known.length)];
+    return null;
+  };
+
+  let lastHurdle = null;
   const makeBar = (y) => {
+    let hurdle = pickHurdle();
+    if (hurdle === "bouncy" && lastHurdle === "bouncy") hurdle = null; // never two in a row
+    lastHurdle = hurdle;
     const w = rand(110, 190);
-    // leave room at each wall for the ball to drop past
-    const x = rand(2 * R + 8, W - 2 * R - 8 - w);
+    // leave room at each wall for the ball to drop past; side bars hug a wall instead
+    let x = rand(2 * R + 8, W - 2 * R - 8 - w);
+    if (hurdle === "side") x = Math.random() < 0.5 ? 0 : W - w;
     const rings = [];
     if (Math.random() < 0.75) {
       // a centred row of 1–4 rings floating above the bar
@@ -165,10 +203,16 @@
       for (let i = 0; i < n; i++) rings.push({ dx: start + i * RING_STEP, got: false });
     }
     const gem = !rings.length && Math.random() < 0.12 ? { dx: w / 2, got: false } : null;
-    return { x, y, w, rings, gem, fall: {} };
+    const bar = { x, y, w, rings, gem, fall: {}, hurdle, phase: Math.random() * Math.PI * 2, dir: Math.random() < 0.5 ? -1 : 1, dx: 0, solid: true };
+    if (hurdle === "moving") {
+      bar.amp = Math.max(0, Math.min(64, (W - w - 2 * (2 * R + 8)) / 2));
+      bar.baseX = Math.min(Math.max(x, 2 * R + 8 + bar.amp), W - w - 2 * R - 8 - bar.amp);
+      bar.x = bar.baseX + bar.amp * Math.sin(bar.phase);
+    }
+    return bar;
   };
   // The gold finish bar spans the screen, as in the game.
-  const makeFinish = (y) => ({ x: 0, y, w: W, rings: [], gem: null, fall: {}, finish: true });
+  const makeFinish = (y) => ({ x: 0, y, w: W, rings: [], gem: null, fall: {}, finish: true, dx: 0, solid: true });
 
   const makeBall = (bar, dx, rival) => ({
     x: Math.max(R, Math.min(W - R, bar.x + bar.w / 2 + dx)),
@@ -183,10 +227,10 @@
     ai: { wait: rival ? 0.9 : 0.6, dir: 0, skip: 0 },
   });
 
-  // Map levels get longer and faster, like the app's.
-  const goalFor = (n) => 10 + n * 2;
-  // ★★★ takes 60% of the rings on levels 1–5 and 65% after, as in the app's early levels.
-  const threeStarShare = (n) => (n <= 5 ? 0.6 : 0.65);
+  // Demo map levels are short; later zones are a little longer and faster.
+  const goalFor = (i) => 14 + i * 2;
+  // ★★★ takes 60% of the rings on levels 1–5 and more after, as in the app.
+  const threeStarShare = (n) => (n <= 5 ? 0.6 : n <= 10 ? 0.65 : 0.7);
 
   const reset = () => {
     const bars = [];
@@ -198,11 +242,11 @@
       bars,
       balls,
       made: bars.length,
-      goal: game === "level" ? goalFor(mapLevel) : 0,
+      goal: game === "level" ? goalFor(zoneIndex) : 0,
       ringsTotal: bars.slice(1).reduce((n, b) => n + b.rings.length, 0),
       ringsGot: 0,
       cleared: 0,
-      speed: game === "level" ? Math.min(30 + (mapLevel - 1) * 4, 60) : 30,
+      speed: game === "level" ? Math.min(32 + zoneIndex * 3, 60) : 30,
       landed: 0,
       score: 0,
       rings: 0,
@@ -227,7 +271,7 @@
   };
 
   const caption = () => {
-    const what = { level: "map level", arcade: "arcade", versus: "versus" }[game];
+    const what = { level: `map level · ${zone().name}`, arcade: "arcade", versus: "versus" }[game];
     elMode.textContent = mode === "player" ? `you’re playing · ${what}` : `watching the demo · ${what}`;
   };
 
@@ -242,7 +286,7 @@
     modeButtons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.pfMode === g)));
     if (game === g) return;
     game = g;
-    mapLevel = 1;
+    zoneIndex = 0;
     caption();
     reset();
   };
@@ -250,9 +294,15 @@
   const aiThink = (b, dt) => {
     const ai = b.ai;
     if (!b.on) {
+      // just stepped off: keep going until clear of that bar, so the ball doesn't hop back on
+      const left = b.left;
+      if (left && b.y < left.y + R + 2 && b.x > left.x - R - 4 && b.x < left.x + left.w + R + 4) {
+        return b.x > left.x + left.w / 2 ? 1 : -1;
+      }
       // steer toward the next bar below so long falls usually land
       // ai.skip > 0 aims a few bars lower, to show off combos
-      const list = state.bars.filter((bar) => bar !== b.left && bar.y > b.y + R - 1);
+      // the demo steers past bouncy bars, which throw the ball toward the top
+      const list = state.bars.filter((bar) => bar !== b.left && !bar.gone && bar.solid && bar.hurdle !== "bouncy" && bar.y > b.y + R - 1);
       const below = list[Math.min(list.length - 1, Math.max(0, ai.skip - b.passed))];
       if (!below) return 0;
       if (b.x < below.x + 10) return 1;
@@ -266,12 +316,21 @@
     }
     const bar = b.on;
     if (bar.finish) return 0;
+    // wait while the only bars below are still down by the saw
+    const safeBelow = state.bars.some((o) => o !== bar && !o.gone && o.hurdle !== "blinking" && o.y > bar.y + 4 && o.y < H - SAW_H - 30);
+    if (!safeBelow && b.y > H * 0.2) return 0;
     if (ai.dir === 0) {
       const toLeft = b.x - bar.x;
       const toRight = bar.x + bar.w - b.x;
       ai.dir = toLeft < toRight ? -1 : 1;
+      // leave by the end nearer the next bar below, so the drop lands
+      const next = state.bars.find((o) => o !== bar && !o.gone && o.hurdle !== "bouncy" && o.hurdle !== "blinking" && o.y > bar.y + 4);
+      if (next) ai.dir = next.x + next.w / 2 < b.x ? -1 : 1;
       if (b.x - 40 < 0) ai.dir = 1;
       if (b.x + 40 > W) ai.dir = -1;
+      // side bars hug a wall: leave by the open end
+      if (bar.x <= 1) ai.dir = 1;
+      else if (bar.x + bar.w >= W - 1) ai.dir = -1;
     }
     return ai.dir;
   };
@@ -289,18 +348,27 @@
 
   const moveBall = (b, i, dir, dt, rise) => {
     const s = state;
-    b.x = Math.max(R, Math.min(W - R, b.x + dir * MOVE * dt));
+    const on = b.on;
+    let speed = MOVE;
+    if (on && on.hurdle === "sticky") speed *= 0.5; // half speed on sticky bars
+    b.x += dir * speed * dt;
+    if (on) {
+      b.x += on.dx; // ride a moving bar
+      if (on.hurdle === "conveyor") b.x += on.dir * 55 * dt;
+    }
+    b.x = Math.max(R, Math.min(W - R, b.x));
 
     if (b.on) {
       b.y = b.on.y - R;
-      if (!s.bars.includes(b.on) || b.x < b.on.x - 2 || b.x > b.on.x + b.on.w + 2) {
+      if (!s.bars.includes(b.on) || b.on.gone || !b.on.solid || b.x < b.on.x - 2 || b.x > b.on.x + b.on.w + 2) {
         b.left = b.on; // don't steer back onto the bar just left
         b.on = null;
         b.vy = 0;
         b.fallId += 1;
         b.passed = 0;
         b.fallFromY = b.y;
-        b.ai.skip = Math.random() < 0.45 ? 1 + Math.floor(Math.random() * 3) : 0;
+        // aim a few bars lower now and then to show combos; less often on map levels
+        b.ai.skip = Math.random() < (game === "level" ? 0.15 : 0.45) ? 1 + Math.floor(Math.random() * 3) : 0;
       }
     } else {
       const prevBottom = b.y + R;
@@ -310,6 +378,7 @@
       for (const bar of s.bars) {
         const prevRel = prevBottom - (bar.y + rise);
         const rel = bottom - bar.y;
+        if (bar.gone || !bar.solid) continue;
         if (prevRel <= 0.5 && rel >= 0) {
           if (b.x >= bar.x - 2 && b.x <= bar.x + bar.w + 2) {
             land(b, bar);
@@ -357,7 +426,11 @@
     if (s.over) {
       s.overTimer -= dt;
       if (mode === "demo" && s.overTimer <= 0) {
-        if (s.passed) mapLevel = (mapLevel % DEMO_LEVELS) + 1;
+        // the demo moves on to the next zone either way, so every zone gets shown
+        if (game === "level") {
+          zoneIndex = (zoneIndex + 1) % ZONES.length;
+          caption();
+        }
         reset();
       }
       return;
@@ -369,7 +442,21 @@
     // bars rise; in Versus they speed up over time so someone goes out
     if (game === "versus") s.speed = Math.min(s.speed + dt * 1.2, 80);
     const rise = s.speed * dt;
-    s.bars.forEach((bar) => (bar.y -= rise));
+    clock += dt;
+    s.bars.forEach((bar) => {
+      bar.y -= rise;
+      bar.dx = 0;
+      if (bar.hurdle === "moving") {
+        const x = bar.baseX + bar.amp * Math.sin(bar.phase + clock * 1.4);
+        bar.dx = x - bar.x;
+        bar.x = x;
+      } else if (bar.hurdle === "blinking") {
+        bar.solid = Math.sin(bar.phase + clock * 2.2) > -0.35; // solid only while shown
+      } else if (bar.hurdle === "crumbling" && bar.crumble != null) {
+        bar.crumble -= dt;
+        if (bar.crumble <= 0) bar.gone = true; // breaks a moment after landing
+      }
+    });
     while (s.bars.length && s.bars[0].y < -20) {
       s.bars.shift();
       s.cleared += 1;
@@ -411,6 +498,18 @@
     b.y = bar.y - R;
     b.ai.wait = b.rival ? rand(0.35, 1.1) : rand(0.15, 0.7);
     b.ai.dir = 0;
+    if (bar.hurdle === "crumbling" && bar.crumble == null) {
+      bar.crumble = 0.55;
+      b.ai.wait = 0; // step off before it breaks
+    }
+    if (bar.hurdle === "bouncy") {
+      // landing throws the ball back up
+      b.on = null;
+      b.left = bar;
+      b.vy = -320;
+      b.fallId += 1;
+      b.fallFromY = b.y;
+    }
     if (b.rival) return;
     // Landing +100. Each bar skipped in the drop adds
     // 200, 300, 400, then 500, doubled if the drop started in the lower half.
@@ -432,8 +531,8 @@
     if (bar.finish) {
       // 1 star for passing, 2 for half the rings, 3 for more
       const share = s.ringsTotal ? s.ringsGot / s.ringsTotal : 1;
-      const stars = share >= threeStarShare(mapLevel) ? 3 : share >= 0.5 ? 2 : 1;
-      end(`level ${mapLevel} passed · ${"★".repeat(stars)}${"☆".repeat(3 - stars)}`, true);
+      const stars = share >= threeStarShare(levelNumber()) ? 3 : share >= 0.5 ? 2 : 1;
+      end(`level ${levelNumber()} passed · ${"★".repeat(stars)}${"☆".repeat(3 - stars)}`, true);
     }
   };
 
@@ -640,7 +739,7 @@
     if (game === "level") {
       const cx = W / 2 + 20;
       setFont(14);
-      ctx.fillText(`LEVEL ${mapLevel}`, cx, HUD_Y - 13);
+      ctx.fillText(`LEVEL ${levelNumber()}`, cx, HUD_Y - 13);
       const done = Math.min(s.cleared, s.goal);
       roundRect(cx - 44, HUD_Y + 1, 60, 7, 3.5);
       ctx.fillStyle = c.track;
@@ -656,7 +755,7 @@
       ctx.fillText(`${done}/${s.goal}`, cx + 22, HUD_Y + 5);
       // star chip: ring share so far and the stars it's worth
       const share = s.ringsTotal ? s.ringsGot / s.ringsTotal : 0;
-      const stars = share >= threeStarShare(mapLevel) ? 3 : share >= 0.5 ? 2 : 1;
+      const stars = share >= threeStarShare(levelNumber()) ? 3 : share >= 0.5 ? 2 : 1;
       roundRect(cx - 50, HUD_Y + 15, 100, 19, 9.5);
       ctx.fillStyle = c.chip;
       ctx.fill();
@@ -680,11 +779,220 @@
     }
   };
 
+  /* ---- a map zone's scene behind the play (PlayBackdrop) ---- */
+  const drawIcon = (kind, x, y, sz, color) => {
+    const u = sz / 24;
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.scale(u, u);
+    ctx.fillStyle = color;
+    ctx.strokeStyle = color;
+    ctx.lineWidth = 2.6;
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    const circle = (cx, cy, r) => { ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.fill(); };
+    const poly = (pts) => { ctx.beginPath(); pts.forEach(([px, py], i) => (i ? ctx.lineTo(px, py) : ctx.moveTo(px, py))); ctx.closePath(); ctx.fill(); };
+    const line = (pts) => { ctx.beginPath(); pts.forEach(([px, py], i) => (i ? ctx.lineTo(px, py) : ctx.moveTo(px, py))); ctx.stroke(); };
+    switch (kind) {
+      case "cloud": circle(-6, 2, 6); circle(1, -3, 8); circle(8, 3, 5.5); ctx.fillRect(-6, 2, 14, 6); break;
+      case "sun": circle(0, 0, 6.5); for (let i = 0; i < 8; i++) { const a = (i * Math.PI) / 4; line([[Math.cos(a) * 9, Math.sin(a) * 9], [Math.cos(a) * 12, Math.sin(a) * 12]]); } break;
+      case "bird": poly([[-11, -2], [-2, 2], [6, -6], [11, -5], [7, 1], [1, 7], [-5, 5]]); break;
+      case "mountain": poly([[-12, 9], [-4, -4], [1, 3], [5, -8], [13, 9]]); break;
+      case "flag": line([[-7, 11], [-7, -10]]); poly([[-7, -10], [9, -10], [5, -4], [9, 2], [-7, 2]]); break;
+      case "snowflake":
+        for (let i = 0; i < 3; i++) { const a = (i * Math.PI) / 3; const cx = Math.cos(a) * 11, cy = Math.sin(a) * 11; line([[-cx, -cy], [cx, cy]]); }
+        for (let i = 0; i < 6; i++) { const a = (i * Math.PI) / 3; const px = Math.cos(a) * 7, py = Math.sin(a) * 7; const b1 = a + 0.7, b2 = a - 0.7; line([[px + Math.cos(b1) * 3.5, py + Math.sin(b1) * 3.5], [px, py], [px + Math.cos(b2) * 3.5, py + Math.sin(b2) * 3.5]]); }
+        break;
+      case "flower": for (let i = 0; i < 5; i++) { const a = (i * 2 * Math.PI) / 5 - Math.PI / 2; circle(Math.cos(a) * 5.5, Math.sin(a) * 5.5 - 3, 4.5); } line([[0, 3], [0, 12]]); break;
+      case "leaf": ctx.beginPath(); ctx.moveTo(-10, 8); ctx.quadraticCurveTo(-10, -10, 10, -9); ctx.quadraticCurveTo(10, 8, -10, 8); ctx.fill(); break;
+      case "ladybug": circle(0, 2, 9); circle(0, -8, 4); break;
+      case "wind": line([[-11, -5], [5, -5]]); ctx.beginPath(); ctx.arc(5, -8, 3, Math.PI / 2, -Math.PI * 0.8, true); ctx.stroke(); line([[-11, 1], [9, 1]]); line([[-8, 7], [3, 7]]); break;
+      case "tornado": line([[-11, -9], [11, -9]]); line([[-8, -4], [9, -4]]); line([[-5, 1], [6, 1]]); line([[-3, 6], [4, 6]]); line([[-1, 10], [2, 10]]); break;
+      case "columns": poly([[-12, -5], [0, -12], [12, -5]]); for (const cx of [-8, -2, 4]) ctx.fillRect(cx, -3, 3.5, 11); ctx.fillRect(-12, 9, 24, 3); break;
+      case "hammer": ctx.fillRect(-2, -4, 4, 16); ctx.fillRect(-9, -10, 16, 7); break;
+      case "drop": ctx.beginPath(); ctx.moveTo(0, -12); ctx.bezierCurveTo(4, -5, 9, 0, 9, 4); ctx.arc(0, 4, 9, 0, Math.PI); ctx.bezierCurveTo(-9, 0, -4, -5, 0, -12); ctx.fill(); break;
+      case "tree": poly([[0, -12], [10, 4], [-10, 4]]); ctx.fillRect(-2, 4, 4, 8); break;
+      case "bubbles": ctx.lineWidth = 2.2; for (const [cx, cy, r] of [[-4, 3, 6], [6, -5, 4], [7, 6, 2.5]]) { ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.stroke(); } break;
+      case "sparkle": poly([[0, -12], [3, -3], [12, 0], [3, 3], [0, 12], [-3, 3], [-12, 0], [-3, -3]]); break;
+      case "moon": ctx.beginPath(); ctx.arc(0, 0, 10, 0, Math.PI * 2); ctx.arc(5, -3, 8, 0, Math.PI * 2, true); ctx.fill("evenodd"); break;
+      case "bolt": poly([[3, -12], [-8, 2], [-1, 2], [-3, 12], [8, -2], [1, -2]]); break;
+      case "crown": poly([[-11, 8], [-11, -6], [-5, 0], [0, -9], [5, 0], [11, -6], [11, 8]]); break;
+      case "flame": ctx.beginPath(); ctx.moveTo(0, -12); ctx.bezierCurveTo(8, -4, 9, 2, 8, 5); ctx.arc(0, 4, 8, 0, Math.PI); ctx.bezierCurveTo(-9, -1, -4, -5, 0, -12); ctx.fill(); break;
+      case "fish": ctx.beginPath(); ctx.ellipse(-2, 0, 9, 6, 0, 0, Math.PI * 2); ctx.fill(); poly([[6, 0], [12, -6], [12, 6]]); break;
+      case "waves": for (const wy of [-5, 2, 9]) { ctx.beginPath(); ctx.moveTo(-12, wy); ctx.bezierCurveTo(-8, wy - 4, -4, wy - 4, 0, wy); ctx.bezierCurveTo(4, wy + 4, 8, wy + 4, 12, wy); ctx.stroke(); } break;
+    }
+    ctx.restore();
+  };
+
+  const hillsPath = (top, height, bumps, phase) => {
+    ctx.beginPath();
+    ctx.moveTo(0, top + height);
+    const steps = 48;
+    for (let i = 0; i <= steps; i++) {
+      const t = i / steps;
+      const wave = (Math.sin(t * Math.PI * bumps + phase) + 1) / 2;
+      ctx.lineTo(W * t, top + height * (0.15 + 0.85 * (1 - wave) * 0.7));
+    }
+    ctx.lineTo(W, top + height);
+    ctx.closePath();
+  };
+
+  const drawZoneScene = (z, n) => {
+    ctx.globalAlpha = 0.5;
+    const sky = ctx.createLinearGradient(0, 0, 0, H);
+    sky.addColorStop(0, z.top);
+    sky.addColorStop(1, z.bottom);
+    ctx.fillStyle = sky;
+    ctx.fillRect(0, 0, W, H);
+    // scenery down both edges, away from the middle where most of the play is
+    ctx.globalAlpha = 0.3;
+    for (let i = 0; i < 8; i++) {
+      const [kind, color] = z.decor[(i + n) % z.decor.length];
+      const seed = i * 97 + n * 31;
+      const left = i % 2 === 0;
+      const jitter = (Math.sin(seed) + 1) / 2;
+      const x = W * (left ? 0.05 + 0.06 * jitter : 0.89 + 0.06 * jitter);
+      const y = H * (0.16 + (0.66 * (i + 0.5)) / 8);
+      drawIcon(kind, x, y, 22 + 14 * ((Math.cos(seed * 1.7) + 1) / 2), color);
+    }
+    // two rows of hills along the bottom
+    ctx.fillStyle = z.ground;
+    ctx.globalAlpha = 0.28;
+    hillsPath(H - 90, 90, 3, n);
+    ctx.fill();
+    ctx.globalAlpha = 0.4;
+    hillsPath(H - 62, 62, 2, n * 2.1);
+    ctx.fill();
+    ctx.globalAlpha = 1;
+  };
+
+  /* ---- the finish: a glossy gold bar with a FINISH plate, flags, and home below ---- */
+  const drawCheckFlag = (x, y, size, mirror) => {
+    const cell = size / 4.2;
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.scale(mirror ? -1 : 1, 1);
+    ctx.fillStyle = EDGE;
+    ctx.fillRect(-1, -size, 2.2, size);
+    for (let r = 0; r < 3; r++) {
+      for (let c = 0; c < 4; c++) {
+        ctx.fillStyle = (r + c) % 2 ? "#ffffff" : EDGE;
+        ctx.fillRect(1 + c * cell, -size + r * cell + Math.sin(c * 0.9) * 1.2, cell, cell);
+      }
+    }
+    ctx.strokeStyle = EDGE;
+    ctx.lineWidth = 1;
+    ctx.strokeRect(1, -size, 4 * cell, 3 * cell);
+    ctx.restore();
+  };
+
+  const drawCrossedFlags = (x, y) => {
+    for (const side of [-1, 1]) {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate(side * 0.45);
+      drawCheckFlag(0, 10, 22, side < 0);
+      ctx.restore();
+    }
+  };
+
+  const drawHouse = (x, y, s, fill) => {
+    ctx.beginPath();
+    ctx.moveTo(x - s, y);
+    ctx.lineTo(x, y - s);
+    ctx.lineTo(x + s, y);
+    ctx.lineTo(x + s * 0.78, y);
+    ctx.lineTo(x + s * 0.78, y + s * 0.85);
+    ctx.lineTo(x - s * 0.78, y + s * 0.85);
+    ctx.lineTo(x - s * 0.78, y);
+    ctx.closePath();
+    ctx.fillStyle = fill;
+    ctx.fill();
+  };
+
+  const drawFinish = (bar) => {
+    // bar
+    ctx.fillStyle = "rgba(0,0,0,0.3)";
+    roundRect(bar.x, bar.y + 3, bar.w, BAR_H, BAR_H / 2);
+    ctx.fill();
+    const g = ctx.createLinearGradient(0, bar.y, 0, bar.y + BAR_H);
+    g.addColorStop(0, "#fff19a");
+    g.addColorStop(0.45, "#ffd62e");
+    g.addColorStop(1, "#e09a00");
+    roundRect(bar.x, bar.y, bar.w, BAR_H, BAR_H / 2);
+    ctx.fillStyle = g;
+    ctx.fill();
+    ctx.lineWidth = 2.5;
+    ctx.strokeStyle = EDGE;
+    ctx.stroke();
+    ctx.fillStyle = "rgba(255,255,255,0.7)";
+    roundRect(bar.x + 8, bar.y + 2, bar.w - 16, 2.5, 1.25);
+    ctx.fill();
+    // flags on both ends
+    drawCheckFlag(bar.x + 22, bar.y, 22, false);
+    drawCheckFlag(bar.x + bar.w - 22, bar.y, 22, true);
+    // the FINISH plate
+    roundRect(W / 2 - 48, bar.y + BAR_H / 2 - 13, 96, 26, 7);
+    ctx.fillStyle = "#ffffff";
+    ctx.fill();
+    ctx.lineWidth = 2;
+    ctx.strokeStyle = EDGE;
+    ctx.stroke();
+    setFont(14);
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillStyle = EDGE;
+    ctx.fillText("FINISH", W / 2, bar.y + BAR_H / 2 + 1);
+    // home below the line, between crossed flags
+    const hy = bar.y + 78;
+    drawHouse(W / 2, hy + 2, 25, "rgba(33,33,48,0.85)");
+    drawHouse(W / 2, hy, 21, "#ffd62e");
+    ctx.fillStyle = EDGE;
+    ctx.fillRect(W / 2 - 4.5, hy + 6, 9, 11);
+    drawCrossedFlags(W / 2 - 74, hy + 4);
+    drawCrossedFlags(W / 2 + 74, hy + 4);
+  };
+
+  // Map-level hurdle bars: their colour with a dark outline, which shows on every zone.
+  const drawHurdleBar = (bar) => {
+    const alpha = bar.hurdle === "blinking" && !bar.solid ? 0.18 : 1;
+    ctx.globalAlpha = alpha * 0.25;
+    ctx.fillStyle = "#000000";
+    roundRect(bar.x, bar.y + 2.5, bar.w, BAR_H, BAR_H / 2);
+    ctx.fill();
+    ctx.globalAlpha = alpha;
+    roundRect(bar.x, bar.y, bar.w, BAR_H, BAR_H / 2);
+    ctx.fillStyle = HURDLE_FILL[bar.hurdle];
+    ctx.fill();
+    ctx.lineWidth = 2.5;
+    ctx.strokeStyle = EDGE;
+    ctx.stroke();
+    if (bar.hurdle === "conveyor") {
+      setFont(10, 900, false);
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillStyle = "rgba(26,26,28,0.75)";
+      ctx.fillText(bar.dir < 0 ? "‹ ‹ ‹" : "› › ›", bar.x + bar.w / 2, bar.y + BAR_H / 2 + 0.5);
+    } else if (bar.hurdle === "crumbling" && bar.crumble != null) {
+      ctx.strokeStyle = "rgba(33,33,48,0.6)";
+      ctx.lineWidth = 1.2;
+      for (let k = 1; k < 4; k++) line2(bar.x + (bar.w * k) / 4, bar.y + 1, bar.x + (bar.w * k) / 4 + 4, bar.y + BAR_H - 1);
+    }
+    ctx.globalAlpha = 1;
+  };
+  const line2 = (x1, y1, x2, y2) => {
+    ctx.beginPath();
+    ctx.moveTo(x1, y1);
+    ctx.lineTo(x2, y2);
+    ctx.stroke();
+  };
+
   const draw = () => {
     const s = state;
     const c = colors;
     ctx.fillStyle = c.bg;
     ctx.fillRect(0, 0, W, H);
+    if (game === "level") drawZoneScene(zone(), zoneIndex + 1);
 
     // the faint red wash and the red line along the top edge
     ctx.fillStyle = `rgba(${c.danger},0.08)`;
@@ -695,26 +1003,21 @@
     // bars, each with a soft shadow just below
     for (const bar of s.bars) {
       if (bar.finish) {
-        roundRect(bar.x, bar.y, bar.w, BAR_H, BAR_H / 2);
-        ctx.fillStyle = "#ffd62e";
-        ctx.fill();
-        ctx.lineWidth = 2;
-        ctx.strokeStyle = "#b88000";
-        ctx.stroke();
-        setFont(13);
-        ctx.textAlign = "center";
-        ctx.textBaseline = "alphabetic";
-        ctx.fillStyle = "#e0a800";
-        ctx.fillText("FINISH", W / 2, bar.y - 8);
+        drawFinish(bar);
         continue;
       }
-      ctx.globalAlpha = 0.15;
-      ctx.fillStyle = c.ink;
-      roundRect(bar.x, bar.y + 2.5, bar.w, BAR_H, BAR_H / 2);
-      ctx.fill();
-      ctx.globalAlpha = 1;
-      roundRect(bar.x, bar.y, bar.w, BAR_H, BAR_H / 2);
-      ctx.fill();
+      if (bar.gone) continue;
+      if (bar.hurdle) {
+        drawHurdleBar(bar);
+      } else {
+        ctx.globalAlpha = 0.15;
+        ctx.fillStyle = c.ink;
+        roundRect(bar.x, bar.y + 2.5, bar.w, BAR_H, BAR_H / 2);
+        ctx.fill();
+        ctx.globalAlpha = 1;
+        roundRect(bar.x, bar.y, bar.w, BAR_H, BAR_H / 2);
+        ctx.fill();
+      }
       for (const ring of bar.rings) {
         if (!ring.got) drawRing(bar.x + ring.dx, bar.y - RING_HOVER, RING);
       }
@@ -825,7 +1128,10 @@
   });
 
   elAgain.addEventListener("click", () => {
-    if (state.passed) mapLevel += 1;
+    if (state.passed) {
+      zoneIndex = (zoneIndex + 1) % ZONES.length;
+      caption();
+    }
     reset();
     start();
   });
