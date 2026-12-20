@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261221b">
+  <link rel="stylesheet" href="styles.css?v=20261221c">
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -54,13 +54,13 @@
       <h1 class="hero__title" id="hero-title">Daura</h1>
       <p class="hero__lede">Read and listen to the Qur’an, learn to recite it step by step, and keep your prayer times, all in one free app made for the Qur’an school <span class="nowrap">Daura-e-Ilmiyah</span> Shariyah.</p>
       <div class="hero__actions">
-        <!-- APP STORE LINK: Daura is not on the App Store yet. When it is live, replace the
-             <span> below with a link (and do the same in the "Get Daura" section):
+        <!-- APP STORE LINK: Daura is not on the App Store yet, so this goes to the coming-soon page.
+             When it is live, replace the link below (and the one in the "Get Daura" section) with:
              <a class="btn btn--primary" href="APP-STORE-URL" target="_blank" rel="noopener noreferrer">…same icon… Download on the App Store</a> -->
-        <span class="btn btn--soon">
+        <a class="btn btn--soon" href="/daura-ilmiyah/coming-soon/">
           <svg class="apple-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
           Coming soon to the App Store
-        </span>
+        </a>
         <a class="btn btn--ghost" href="#quran">See what’s inside</a>
       </div>
       <ul class="hero__meta" aria-label="Highlights">
@@ -71,26 +71,25 @@
       </ul>
     </section>
 
-    <!-- SCREENSHOTS (hero strip): there are no screenshots yet. When they are ready, put the
-         files in /daura-ilmiyah/screenshots/ and uncomment this block. The styles already exist.
-    <div class="shots" aria-label="Daura screenshots">
-      <figure class="shot"><img src="screenshots/01-today.png" alt="…" width="1320" height="2868" loading="eager"></figure>
-      <figure class="shot"><img src="screenshots/02-quran.png" alt="…" width="1320" height="2868" loading="eager"></figure>
-      <figure class="shot"><img src="screenshots/03-nazra.png" alt="…" width="1320" height="2868" loading="eager"></figure>
+    <div class="shots">
+      <div class="phone phone--side"><img src="screenshots/qaida.webp" alt="Noorani Qaida page 1 in Daura: the single Arabic letters in a grid, with playback controls below" width="603" height="1311"></div>
+      <div class="phone phone--main"><img src="screenshots/today.webp" alt="Daura’s Today screen: the Hijri date, the current and next prayer with a countdown, and the prayer tracker" width="603" height="1311"></div>
+      <div class="phone phone--side"><img src="screenshots/mushaf.webp" alt="Surah Al-Fatihah in the Madinah Mushaf, with the word being recited highlighted" width="603" height="1311"></div>
     </div>
-    -->
 
     <div class="ornament" aria-hidden="true">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5l3.08 3.07h4.35v4.35L22.5 12l-3.07 3.08v4.35h-4.35L12 22.5l-3.08-3.07H4.57v-4.35L1.5 12l3.07-3.08V4.57h4.35z"/></svg>
     </div>
 
     <section class="section" id="quran" aria-labelledby="quran-title">
+      <div class="split">
+      <div class="split__body">
       <div class="section__head reveal">
         <p class="section__label">Qur’an</p>
         <h2 id="quran-title">Read it, and hear it recited</h2>
         <p>Open any surah with its translation, listen to a reciter you know, or turn the pages of a mushaf laid out the way it is in print.</p>
       </div>
-      <ul class="cards reveal">
+      <ul class="cards cards--2 reveal">
         <li class="card">
           <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.6C10.2 5.4 8 4.8 5.6 4.8H4v12.8h1.6c2.4 0 4.6.6 6.4 1.8 1.8-1.2 4-1.8 6.4-1.8H20V4.8h-1.6c-2.4 0-4.6.6-6.4 1.8zM12 6.6v12.8"/></svg></span>
           <h3>Read by surah</h3>
@@ -111,22 +110,28 @@
           </ul>
         </li>
       </ul>
-      <!-- SCREENSHOTS (Qur’an): add <div class="group__media"><figure class="shot">…</figure></div> here. -->
+      </div>
+      <div class="split__media reveal">
+        <div class="phone"><img src="screenshots/surah.webp" alt="Surah Al-Baqarah in Daura: each ayah in Arabic with its English translation, and a reciter playing at the bottom" width="603" height="1311" loading="lazy"></div>
+      </div>
+      </div>
     </section>
 
     <section class="section" id="learn" aria-labelledby="learn-title">
+      <div class="split split--flip">
+      <div class="split__body">
       <div class="section__head reveal">
         <p class="section__label">Learn</p>
         <h2 id="learn-title">From the first letter to reciting from memory</h2>
         <p>Start with the Noorani Qaida, practise reading with the app listening, then test what you have memorised.</p>
       </div>
-      <ul class="cards reveal">
+      <ul class="cards cards--2 reveal">
         <li class="card">
           <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.5 10v4h3l4 3.4V6.6L7.5 10zM15 9.4a3.6 3.6 0 0 1 0 5.2M17.4 7a7 7 0 0 1 0 10"/></svg></span>
           <h3>Noorani Qaida</h3>
           <p>Tap any letter or line to hear how it is read.</p>
         </li>
-        <li class="card card--wide card--gold">
+        <li class="card card--gold">
           <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="3.5" width="6" height="10.5" rx="3"/><path d="M6 11.5a6 6 0 0 0 12 0M12 17.5v3M9 20.5h6"/></svg></span>
           <h3>Nazra Quran</h3>
           <p>The app recites an ayah, then listens while you recite it. Each word is marked, and you get a report you can share.</p>
@@ -152,16 +157,22 @@
           <p>The prayer, step by step.</p>
         </li>
       </ul>
-      <!-- SCREENSHOTS (Learn): add <div class="group__media"><figure class="shot">…</figure></div> here. -->
+      </div>
+      <div class="split__media reveal">
+        <div class="phone"><img src="screenshots/nazra-lesson.webp" alt="A Nazra Quran lesson on Al-Fatihah: the ayah to recite, earlier attempts marked word by word, and the microphone listening" width="603" height="1311" loading="lazy"></div>
+      </div>
+      </div>
     </section>
 
     <section class="section" id="prayer" aria-labelledby="prayer-title">
+      <div class="split">
+      <div class="split__body">
       <div class="section__head reveal">
         <p class="section__label">Prayer</p>
         <h2 id="prayer-title">Your prayers, on time</h2>
         <p>Prayer times are worked out on your device using the Umm al-Qura method.</p>
       </div>
-      <ul class="cards cards--4 reveal">
+      <ul class="cards cards--2 reveal">
         <li class="card">
           <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.4V12l3 2"/></svg></span>
           <h3>Prayer times</h3>
@@ -183,7 +194,57 @@
           <p>Optional reminders for each prayer. Off until you turn them on.</p>
         </li>
       </ul>
-      <!-- SCREENSHOTS (Prayer): add <div class="group__media"><figure class="shot">…</figure></div> here. -->
+      </div>
+      <div class="split__media reveal">
+        <div class="phone"><img src="screenshots/prayer.webp" alt="Daura’s Prayer tab: the current and next prayer, and today’s times from Fajr to Isha" width="603" height="1311" loading="lazy"></div>
+      </div>
+      </div>
+    </section>
+
+    <section class="section" id="screens" aria-labelledby="screens-title">
+      <div class="section__head section__head--center reveal">
+        <p class="section__label">The app</p>
+        <h2 id="screens-title">Screen by screen</h2>
+        <p>From the Today screen to a Hifz report.</p>
+      </div>
+      <div class="reel reveal">
+        <div class="reel__track" id="reel" tabindex="0" aria-label="Screenshots, scroll sideways">
+          <figure class="shot"><div class="phone"><img src="screenshots/today.webp" alt="The Today screen with the next prayer and the prayer tracker" width="603" height="1311" loading="lazy"></div><figcaption>Today</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/surah.webp" alt="Surah Al-Baqarah with a translation under each ayah" width="603" height="1311" loading="lazy"></div><figcaption>Read by surah</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/mushaf.webp" alt="Al-Fatihah on a page of the Madinah Mushaf" width="603" height="1311" loading="lazy"></div><figcaption>Madinah Mushaf</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/learn.webp" alt="The Learn tab: Noorani Qaida, Nazra Quran, Practice Hifz, Duas and Learn Salah" width="603" height="1311" loading="lazy"></div><figcaption>Learn</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/qaida.webp" alt="Page 1 of the Noorani Qaida with the single letters" width="603" height="1311" loading="lazy"></div><figcaption>Noorani Qaida</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/nazra-lesson.webp" alt="A Nazra lesson with attempts marked and the microphone listening" width="603" height="1311" loading="lazy"></div><figcaption>Nazra lesson</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/nazra-report.webp" alt="A Nazra report: 89%, 26 of 29 words correct, and the words to work on" width="603" height="1311" loading="lazy"></div><figcaption>Nazra report</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/hifz.webp" alt="Practice Hifz: the words of Al-Fatihah appearing as they are recited from memory" width="603" height="1311" loading="lazy"></div><figcaption>Practice Hifz</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/hifz-report.webp" alt="A Hifz report: 100%, 27 of 27 words from memory" width="603" height="1311" loading="lazy"></div><figcaption>Hifz report</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="screenshots/prayer.webp" alt="The Prayer tab with today’s prayer times" width="603" height="1311" loading="lazy"></div><figcaption>Prayer times</figcaption></figure>
+        </div>
+        <div class="reel__controls">
+          <button type="button" class="round-btn" id="reel-prev" aria-label="Previous screenshot">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <span class="reel__count" id="reel-count" aria-live="polite">01 / 10</span>
+          <button type="button" class="round-btn" id="reel-next" aria-label="Next screenshot">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ipad" aria-labelledby="ipad-title">
+      <div class="split split--flip split--tablet">
+        <div class="split__body">
+          <div class="section__head reveal">
+            <p class="section__label">iPad</p>
+            <h2 id="ipad-title">Room to read on iPad</h2>
+            <p>On iPad, a sidebar keeps the surahs, the mushafs, your lessons and the prayer times one tap away, and the page gets the rest of the screen.</p>
+          </div>
+        </div>
+        <div class="split__media reveal">
+          <div class="tablet"><img src="screenshots/ipad-quran.webp" alt="Daura on iPad: a sidebar with every part of the app, beside the three mushafs and the list of surahs" width="1032" height="1376" loading="lazy"></div>
+        </div>
+      </div>
     </section>
 
     <section class="section" id="who" aria-labelledby="who-title">
@@ -225,11 +286,11 @@
     <section class="section final-cta reveal" id="get" aria-labelledby="get-title">
       <h2 id="get-title">Get Daura</h2>
       <p>Free, for iPhone and iPad with iOS 18 or later.</p>
-      <!-- APP STORE LINK: replace this <span> with the App Store link when the app is live (see the note in the hero). -->
-      <span class="btn btn--soon">
+      <!-- APP STORE LINK: replace this link with the App Store link when the app is live (see the note in the hero). -->
+      <a class="btn btn--soon" href="/daura-ilmiyah/coming-soon/">
         <svg class="apple-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
         Coming soon to the App Store
-      </span>
+      </a>
     </section>
   </main>
 
@@ -264,6 +325,45 @@
       { threshold: 0.1, rootMargin: "0px 0px -40px 0px" }
     );
     document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+    // Screenshot reel: arrows step one screenshot at a time, and the counter follows the scroll.
+    const reel = document.getElementById("reel");
+    const shots = Array.from(reel.querySelectorAll(".shot"));
+    const prev = document.getElementById("reel-prev");
+    const next = document.getElementById("reel-next");
+    const count = document.getElementById("reel-count");
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const pad = (n) => String(n).padStart(2, "0");
+    const current = () => {
+      const left = reel.scrollLeft;
+      let best = 0;
+      shots.forEach((shot, i) => {
+        if (Math.abs(shot.offsetLeft - reel.offsetLeft - left) < Math.abs(shots[best].offsetLeft - reel.offsetLeft - left)) best = i;
+      });
+      return best;
+    };
+    const update = () => {
+      const atEnd = reel.scrollLeft + reel.clientWidth >= reel.scrollWidth - 4;
+      count.textContent = `${pad(atEnd ? shots.length : current() + 1)} / ${pad(shots.length)}`;
+      prev.disabled = reel.scrollLeft <= 4;
+      next.disabled = atEnd;
+    };
+    // The arrows step from the screenshot last asked for, so a second click during a scroll still counts.
+    let target = 0;
+    let settle;
+    const go = (step) => {
+      target = Math.max(0, Math.min(shots.length - 1, target + step));
+      reel.scrollTo({ left: shots[target].offsetLeft - reel.offsetLeft, behavior: reduceMotion ? "auto" : "smooth" });
+    };
+    prev.addEventListener("click", () => go(-1));
+    next.addEventListener("click", () => go(1));
+    reel.addEventListener("scroll", () => {
+      window.requestAnimationFrame(update);
+      clearTimeout(settle);
+      settle = setTimeout(() => { target = current(); }, 200);
+    }, { passive: true });
+    window.addEventListener("resize", update);
+    update();
   </script>
 </body>
 </html>
