@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coming Soon · Daura</title>
+  <meta name="description" content="Daura is coming soon to the App Store. A free Qur’an learning app for iPhone and iPad.">
+  <meta name="theme-color" content="#1f6438">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://mujassir.com/daura-ilmiyah/coming-soon/">
+  <link rel="icon" href="../mark.png" type="image/png">
+  <link rel="apple-touch-icon" href="../icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mujassir.com/daura-ilmiyah/coming-soon/">
+  <meta property="og:title" content="Coming Soon · Daura">
+  <meta property="og:description" content="Daura is coming soon to the App Store.">
+  <meta property="og:image" content="https://mujassir.com/daura-ilmiyah/icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=20261221c">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="/daura-ilmiyah/">
+        <img src="../logo.png?v=1" width="600" height="134" alt="Daura-e-Ilmiyah Shariyah">
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li class="nav-hide-sm"><a href="/daura-ilmiyah/">Home</a></li>
+          <li><a href="/daura-ilmiyah/privacy/">Privacy</a></li>
+          <li><a href="/daura-ilmiyah/terms/">Terms</a></li>
+          <li><a href="/daura-ilmiyah/support/">Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- When Daura is live on the App Store, point the "Coming soon" buttons on the landing page
+       and the home page card at the App Store link; this page is then no longer needed. -->
+  <main id="main" class="coming-soon">
+    <img class="hero__icon" src="../icon.png" width="512" height="512" alt="Daura app icon: an open Qur’an on a stand">
+    <p class="hero__eyebrow">App Store</p>
+    <h1>Coming soon</h1>
+    <p class="coming-soon__lede">Daura isn’t on the App Store yet. It is being prepared for release, and the download link will appear here as soon as it is live.</p>
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="/daura-ilmiyah/">Back to Daura</a>
+      <a class="btn btn--ghost" href="/daura-ilmiyah/#screens">See the screenshots</a>
+    </div>
+    <p class="coming-soon__note">It will be free, for iPhone and iPad with iOS 18 or later.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p>© 2026 Mujassir Nasir · Daura</p>
+      <p>
+        <a href="/daura-ilmiyah/">Home</a>
+        ·
+        <a href="/daura-ilmiyah/privacy/">Privacy</a>
+        ·
+        <a href="/daura-ilmiyah/terms/">Terms</a>
+        ·
+        <a href="/daura-ilmiyah/support/">Support</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    const header = document.getElementById("site-header");
+    const onScroll = () => header.classList.toggle("is-scrolled", window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+  </script>
+</body>
+</html>
