@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:21:06Z",
+ "generated_at": "2026-12-20T21:59:17Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
@@ -510,6 +510,19 @@
   },
   "mujassir/game-stay-low": {
    "issues": [
+    {
+     "number": 65,
+     "title": "App Review: Stay Low 1.5.3 (online play, voice chat) readiness, What's New and release tasks",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/65",
+     "labels": [],
+     "milestone": null,
+     "created_at": "2026-12-20T21:48:13Z",
+     "closed_at": null,
+     "updated_at": "2026-12-20T21:56:17Z",
+     "assignees": [],
+     "comments": 0
+    },
     {
      "number": 64,
      "title": "Quick Match: random matchmaking for online multiplayer",
