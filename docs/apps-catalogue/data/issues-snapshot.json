@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:58:37Z",
+ "generated_at": "2026-12-21T12:54:12Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
@@ -566,9 +566,9 @@
      "milestone": null,
      "created_at": "2026-12-21T09:05:27Z",
      "closed_at": null,
-     "updated_at": "2026-12-21T09:05:27Z",
+     "updated_at": "2026-12-21T11:54:16Z",
      "assignees": [],
-     "comments": 0
+     "comments": 1
     },
     {
      "number": 70,
@@ -596,9 +596,9 @@
      "milestone": null,
      "created_at": "2026-12-21T09:04:22Z",
      "closed_at": null,
-     "updated_at": "2026-12-21T09:04:22Z",
+     "updated_at": "2026-12-21T11:54:19Z",
      "assignees": [],
-     "comments": 0
+     "comments": 1
     },
     {
      "number": 68,
@@ -641,9 +641,9 @@
      "milestone": null,
      "created_at": "2026-12-21T09:02:58Z",
      "closed_at": null,
-     "updated_at": "2026-12-21T09:02:58Z",
+     "updated_at": "2026-12-21T11:54:18Z",
      "assignees": [],
-     "comments": 0
+     "comments": 1
     },
     {
      "number": 65,
