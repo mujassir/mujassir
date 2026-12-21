@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:00:06Z",
+ "generated_at": "2026-12-21T15:15:45Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
@@ -663,13 +663,13 @@
     {
      "number": 65,
      "title": "App Review: Stay Low 1.5.3 (online play, voice chat) readiness, What's New and release tasks",
-     "state": "closed",
+     "state": "open",
      "html_url": "https://github.com/mujassir/game-stay-low/issues/65",
      "labels": [],
      "milestone": null,
      "created_at": "2026-12-20T21:48:13Z",
-     "closed_at": "2026-12-21T08:56:42Z",
-     "updated_at": "2026-12-21T13:35:33Z",
+     "closed_at": null,
+     "updated_at": "2026-12-21T14:37:24Z",
      "assignees": [],
      "comments": 0
     },
