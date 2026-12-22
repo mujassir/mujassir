@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:15:45Z",
+ "generated_at": "2026-12-22T12:21:38Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
@@ -510,6 +510,21 @@
   },
   "mujassir/game-stay-low": {
    "issues": [
+    {
+     "number": 76,
+     "title": "Optional login to save a player profile (Apple first, Google with Android)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/76",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-22T11:39:26Z",
+     "closed_at": null,
+     "updated_at": "2026-12-22T11:39:31Z",
+     "assignees": [],
+     "comments": 0
+    },
     {
      "number": 75,
      "title": "Invite an offline friend with a push notification",
