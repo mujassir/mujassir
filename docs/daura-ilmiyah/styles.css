@@ -196,17 +196,6 @@ a.btn--ghost:hover {
   border-color: var(--gold-light);
 }
 
-/* "Coming soon to the App Store": goes to the coming-soon page. Swap for .btn--primary when the app is live. */
-.btn--soon {
-  background: var(--green-deep);
-  color: #fff;
-  box-shadow: inset 0 0 0 1px rgba(217, 174, 85, 0.55), 0 10px 26px rgba(19, 60, 41, 0.22);
-}
-
-.btn--soon .apple-icon {
-  color: var(--gold-light);
-}
-
 .apple-icon {
   width: 1.15rem;
   height: 1.15rem;
@@ -857,51 +846,6 @@ a.btn--ghost:hover {
 
 .doc-page .back {
   margin-top: 2.5rem;
-}
-
-/* Coming soon page */
-/* Fills the window between the header and the footer, so the footer sits at the bottom. */
-.coming-soon {
-  max-width: 36rem;
-  min-height: calc(100vh - 9.75rem);
-  margin: 0 auto;
-  padding: 3.5rem 1.25rem 4rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-}
-
-.coming-soon .hero__icon {
-  width: 6.5rem;
-  height: 6.5rem;
-  margin: 0 0 1.75rem;
-  border-radius: 1.5rem;
-}
-
-.coming-soon h1 {
-  margin: 0;
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: clamp(2.6rem, 7vw, 3.6rem);
-  letter-spacing: -0.02em;
-  line-height: 1.05;
-  color: var(--green-deep);
-}
-
-.coming-soon__lede {
-  margin: 1.1rem auto 0;
-  color: var(--muted);
-  font-size: 1.15rem;
-  max-width: 32rem;
-  text-wrap: pretty;
-}
-
-.coming-soon__note {
-  margin: 1.6rem 0 0;
-  color: var(--muted);
-  font-size: 0.95rem;
 }
 
 /* Scroll reveal: only hides content when the page's script is running. */
