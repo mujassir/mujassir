@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:23:24Z",
+ "generated_at": "2026-12-22T15:23:45Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
@@ -511,6 +511,36 @@
   "mujassir/game-stay-low": {
    "issues": [
     {
+     "number": 80,
+     "title": "Watch link: anyone with the link can watch an online game live, with smileys and preset comments",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/80",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-22T14:48:52Z",
+     "closed_at": null,
+     "updated_at": "2026-12-22T14:48:52Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
+     "number": 79,
+     "title": "iPhone: a late resume in a map level can put the finish bar above the ball, so the level cannot be finished",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/79",
+     "labels": [
+      "bug"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-22T14:42:57Z",
+     "closed_at": null,
+     "updated_at": "2026-12-22T14:42:57Z",
+     "assignees": [],
+     "comments": 0
+    },
+    {
      "number": 78,
      "title": "Android app: native version in Kotlin and Jetpack Compose (phase 1 single player and levels, phase 2 multiplayer)",
      "state": "open",
@@ -656,7 +686,7 @@
      "milestone": null,
      "created_at": "2026-12-21T09:04:22Z",
      "closed_at": null,
-     "updated_at": "2026-12-21T12:57:22Z",
+     "updated_at": "2026-12-22T14:49:51Z",
      "assignees": [],
      "comments": 1
     },
@@ -693,17 +723,17 @@
     {
      "number": 66,
      "title": "Report and block players (Quick Match safety, App Review 1.2)",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/game-stay-low/issues/66",
      "labels": [
       "enhancement"
      ],
      "milestone": null,
      "created_at": "2026-12-21T09:02:58Z",
-     "closed_at": null,
-     "updated_at": "2026-12-21T11:54:18Z",
+     "closed_at": "2026-12-22T14:52:04Z",
+     "updated_at": "2026-12-22T14:52:04Z",
      "assignees": [],
-     "comments": 1
+     "comments": 2
     },
     {
      "number": 65,
@@ -781,7 +811,7 @@
     {
      "number": 60,
      "title": "Update website and HTML game view for Arcade, multiplayer and the level map",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/game-stay-low/issues/60",
      "labels": [
       "documentation",
@@ -789,10 +819,10 @@
      ],
      "milestone": null,
      "created_at": "2026-12-19T08:53:52Z",
-     "closed_at": null,
-     "updated_at": "2026-12-19T08:53:52Z",
+     "closed_at": "2026-12-22T14:53:09Z",
+     "updated_at": "2026-12-22T14:53:09Z",
      "assignees": [],
-     "comments": 0
+     "comments": 1
     },
     {
      "number": 59,
