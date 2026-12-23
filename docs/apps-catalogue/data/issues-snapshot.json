@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T08:58:17Z",
+ "generated_at": "2026-12-23T20:44:34Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
@@ -510,6 +510,21 @@
   },
   "mujassir/game-stay-low": {
    "issues": [
+    {
+     "number": 90,
+     "title": "Android: lobby after a match is frozen, Start Game and Ready can't be tapped (and the mic can't be turned on)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/90",
+     "labels": [
+      "bug"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-23T20:38:15Z",
+     "closed_at": null,
+     "updated_at": "2026-12-23T20:38:27Z",
+     "assignees": [],
+     "comments": 0
+    },
     {
      "number": 83,
      "title": "Admin web page to change the remote config (Cloudflare Access login, publish, history, restore)",
