@@ -44,7 +44,7 @@
     <div class="sf-field" data-only="issue" hidden>
       <label for="sf-device">Device and app version</label>
       <input id="sf-device" name="device" maxlength="200" aria-describedby="sf-device-hint">
-      <p class="sf-hint" id="sf-device-hint">Optional. For example: iPhone 16, iOS 26, version 1.4.</p>
+      <p class="sf-hint" id="sf-device-hint">Optional. For example: <span class="sf-example">iPhone 16, iOS 26, version 1.4</span>.</p>
     </div>
     <p class="sf-tick" role="status"></p>
     <div class="sf-check"></div>
@@ -61,6 +61,7 @@
   const $ = (selector) => form.querySelector(selector);
   const failed = $(".sf-failed");
   const button = $("button");
+  if (section.dataset.device) $(".sf-example").textContent = section.dataset.device;
   if (section.dataset.note) {
     $(".sf-note").textContent = section.dataset.note;
     $(".sf-note").hidden = false;
