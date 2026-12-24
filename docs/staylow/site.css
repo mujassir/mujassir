@@ -172,9 +172,19 @@ p { margin: 0; }
 @media (max-width: 760px) {
   .topbar__links { gap: 0.9rem; }
 }
+/* Phones: only Support stays, next to the App Store button. */
 @media (max-width: 720px) {
-  .topbar__links { display: none; }
-  .pill--dark { margin-left: auto; }
+  .topbar__links li:not(.topbar__support) { display: none; }
+  .topbar__support a { display: block; padding: 0.6rem 0.25rem; }
+  .brand { white-space: nowrap; }
+}
+@media (max-width: 430px) {
+  .topbar__inner { gap: 0.5rem; }
+  .topbar .apple { display: none; }
+}
+/* The smallest phones: the icon alone; the name is right below in large letters. */
+@media (max-width: 350px) {
+  .brand span { display: none; }
 }
 
 /* ---------- Buttons ---------- */

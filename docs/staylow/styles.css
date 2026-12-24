@@ -39,6 +39,19 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* Support and FAQ: the home page's background (site.css). */
+body.page-home-bg {
+  --bg: #efecff;
+  --line: rgba(29, 26, 61, 0.1);
+  --ink: #1d1a3d;
+  --muted: #5d5884;
+  background: linear-gradient(180deg, #efecff 0%, #f8f7ff 60%, #efecff 100%);
+}
+
+.page-home-bg .site-header {
+  background: rgba(248, 247, 255, 0.85);
+}
+
 img {
   max-width: 100%;
   height: auto;
