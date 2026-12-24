@@ -127,13 +127,19 @@
       const input = choices.querySelector(`[value="${value}"]`);
       if (input) input.checked = true;
     }
-    choices.addEventListener("change", (event) => show(event.target.value));
+    // Each answer has its own address to share: #ask, #join and #joined.
+    const linked = () => ["ask", "join", "joined"].find((value) => location.hash === `#${value}`);
+    choices.addEventListener("change", (event) => {
+      show(event.target.value);
+      history.replaceState(null, "", `#${event.target.value}`);
+    });
+    window.addEventListener("hashchange", () => { if (linked()) show(linked()); });
     document.getElementById("test-link").addEventListener("click", () => {
       try { localStorage.setItem(KEY, "joined"); } catch {}
     });
     let known = "";
     try { known = localStorage.getItem(KEY) ?? ""; } catch {}
-    show(["ask", "join", "joined"].includes(location.hash.slice(1)) ? location.hash.slice(1) : known);
+    show(linked() ?? known);
   </script>
   <script src="/support-form/form.js?v=20261224g" defer></script>
 </body>
