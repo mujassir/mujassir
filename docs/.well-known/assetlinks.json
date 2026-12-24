@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mujassir.staylow",
+      "sha256_cert_fingerprints": ["88:09:3D:53:11:CD:1B:CA:94:81:4D:4F:43:EC:0E:92:33:A3:F8:C9:70:B5:16:F2:D7:21:DC:F7:63:D2:81:7B"]
+    }
+  }
+]
