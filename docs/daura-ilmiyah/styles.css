@@ -982,3 +982,56 @@ a.btn--ghost:hover {
     transform: none;
   }
 }
+
+/* The Android test page: one question, then the part that answers it. */
+.doc-page .choices {
+  display: grid;
+  gap: 0.6rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.doc-page .choices legend {
+  margin-bottom: 0.75rem;
+  padding: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.35rem;
+}
+
+.doc-page .choices label {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-height: 3.25rem;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.9rem;
+  background: var(--bg-elevated);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.doc-page .choices label:has(:checked) {
+  border-color: var(--green);
+  background: var(--green-soft);
+}
+
+.doc-page .choices label:has(:focus-visible) {
+  outline: 3px solid var(--green);
+  outline-offset: 2px;
+}
+
+.doc-page .choices input {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0;
+  accent-color: var(--green);
+}
+
+/* Without JavaScript, there is no question and everything shows. */
+html:not(.js) .choices,
+.js .choice:not(.is-chosen) {
+  display: none;
+}

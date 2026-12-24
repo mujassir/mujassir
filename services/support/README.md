@@ -7,6 +7,8 @@ A Cloudflare Worker behind the form on every app's support page (`docs/<app>/sup
 3. Adding the **`publish`** label to an inbox issue raises a public issue in the app's own repository, with only the title and the message. Each inbox issue links to that repository. The inbox issue gets a comment with the link. The public issue has no link back.
 4. After 12 months the request is deleted from D1 and its inbox issue is labelled `delete-due`. **Delete those issues by hand.**
 
+**Testers.** An app with `testing` in `src/apps.ts` also takes requests to join its Google Play test, from its testing page (`docs/<app>/android/`). They arrive labelled `type: tester`, and can't be published. Add the email to the closed test's tester list in Play Console, tell the person by email, and close the issue.
+
 Before adding `publish`, edit anything personal out of the title and message. The Worker refuses if it finds an email address there, but it cannot spot names or other details.
 
 | | |

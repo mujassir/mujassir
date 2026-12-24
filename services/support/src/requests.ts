@@ -108,9 +108,24 @@ export const MESSAGE_HEADING = "### Message";
 const HOW_TO_PUBLISH =
   "_To raise this in the app's public repository, add the `publish` label. Only the title and the message below are copied, so first edit out anything personal._";
 
+const HOW_TO_ADD = [
+  "1. In Play Console, add this email to the closed test's tester list.",
+  "2. Email the person that they have been added, with the link to the app's testing page.",
+  "3. Close this issue.",
+].join("\n");
+
 const marker = (row: Row) => `**Reference:** \`${row.reference}\`\n`;
 
 export function issueFor(row: Row, test: boolean): { title: string; body: string; labels: string[] } {
+  const labels = [`app: ${row.app}`, `type: ${row.type}`, ...(test ? ["test"] : [])];
+  if (row.type === "tester") {
+    const phone = row.device ? `**Phone:** ${code(row.device)}\n` : "";
+    return {
+      title: `[${APPS.get(row.app)?.name ?? row.app}] Tester: ${row.name}`,
+      body: `${marker(row)}**Name:** ${code(row.name)}\n${phone}**Google account email:**\n\n${block(row.email ?? "")}\n\n${HOW_TO_ADD}\n`,
+      labels,
+    };
+  }
   const type = TYPES.get(row.type) ?? row.type;
   const first = row.message.split("\n")[0].trim();
   const short = first.length > 80 ? `${first.slice(0, 79).trimEnd()}…` : first;
@@ -124,7 +139,7 @@ export function issueFor(row: Row, test: boolean): { title: string; body: string
   return {
     title: `[${APPS.get(row.app)?.name ?? row.app}] ${type}: ${short}`,
     body: `${lines[0]}\n${lines.slice(1).join("\n")}\n\n${HOW_TO_PUBLISH}\n\n${MESSAGE_HEADING}\n\n${block(row.message)}\n`,
-    labels: [`app: ${row.app}`, `type: ${row.type}`, ...(test ? ["test"] : [])],
+    labels,
   };
 }
 

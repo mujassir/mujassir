@@ -39,6 +39,7 @@ export async function publish(env: Env, inbox: InboxIssue, now = Date.now()): Pr
   const refused = (why: string) => giveBack(env, inbox.number, why);
   const label = (kind: string) => inbox.labels.find(({ name }) => name.startsWith(`${kind}: `))?.name.slice(kind.length + 2) ?? "";
   if (inbox.labels.some(({ name }) => name === "test")) return refused("This is a test request, so it was not published.");
+  if (label("type") === "tester") return refused("Not published: this is a tester's request, with their email address.");
   const app = APPS.get(label("app"));
   if (!app) return refused("Not published: this issue needs one `app:` label.");
 

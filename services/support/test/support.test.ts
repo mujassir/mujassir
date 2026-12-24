@@ -148,6 +148,39 @@ async function send(body: unknown, headers: Record<string, string> = {}): Promis
 
 const rows = async () => (await env.DB.prepare("SELECT * FROM requests ORDER BY number").all<any>()).results;
 
+describe("asking to join a test", () => {
+  const ask = (fields = {}) => form({ app: "daura-ilmiyah", type: "tester", message: undefined, device: "Pixel 8", ...fields });
+
+  it("files it with the email and what to do", async () => {
+    const answer = await send(ask());
+    expect(answer.status).toBe(201);
+    const [issue] = outside.in(INBOX);
+    expect(issue.title).toBe("[Daura] Tester: Sam");
+    expect(issue.labels).toEqual(["app: daura-ilmiyah", "type: tester"]);
+    expect(issue.body.startsWith(`**Reference:** \`${answer.body.reference}\`\n`)).toBe(true);
+    for (const part of ["```text\nsam@example.com\n```", "Pixel 8", "Play Console"]) expect(issue.body).toContain(part);
+    expect(issue.body).not.toContain("publish");
+  });
+
+  it("needs an email address", async () => {
+    for (const email of [undefined, "", "sam"]) {
+      const answer = await send(ask({ email }));
+      expect(answer).toMatchObject({ status: 400, body: { field: "email" } });
+    }
+    expect(await rows()).toEqual([]);
+  });
+
+  it("is only for apps with a test", async () => {
+    expect(await send(ask({ app: "runcheck" }))).toMatchObject({ status: 400, body: { field: "type" } });
+    expect(await rows()).toEqual([]);
+  });
+
+  it("ignores a message sent along", async () => {
+    await send(ask({ message: "Buy cheap things" }));
+    expect(outside.in(INBOX)[0].body).not.toContain("cheap");
+  });
+});
+
 describe("sending a request", () => {
   it.each([
     ["runcheck", "RUN", "ios-fitness-app"],
@@ -346,6 +379,13 @@ describe("the publish label", () => {
     expect(outside.issues.has(RUN)).toBe(false);
     expect(outside.comments[0].body).toContain("email address");
     expect(outside.labelsRemoved).toEqual(["publish"]);
+  });
+
+  it("never publishes a tester's request", async () => {
+    await hook((event) => (event.issue.labels = [{ name: "app: daura-ilmiyah" }, { name: "type: tester" }, { name: "publish" }]));
+    expect([...outside.issues.keys()].filter((repo) => repo !== INBOX)).toEqual([]);
+    expect(outside.comments[0].body).toContain("tester");
+    expect(outside.labelsRemoved).toContain("publish");
   });
 
   it("never publishes test requests", async () => {

@@ -45,11 +45,15 @@ export function check(body: Record<string, unknown>): Submission {
   if (typeof body.app !== "string" || !APPS.has(body.app)) throw new Invalid("unknown app");
   if (typeof body.type !== "string" || !TYPES.has(body.type)) throw new Invalid("unknown type", "type");
 
+  const tester = body.type === "tester";
+  if (tester && !APPS.get(body.app)!.testing) throw new Invalid("unknown type", "type");
+
   const name = clean(body.name, "name", 80);
   if (!name) throw new Invalid("name missing", "name");
-  const message = clean(body.message, "message", 4000, true);
+  const message = tester ? "Wants to join the Android test." : clean(body.message, "message", 4000, true);
   if (!message || message.length < 10) throw new Invalid("message too short", "message");
   const email = clean(body.email, "email", 254);
+  if (tester && !email) throw new Invalid("email missing", "email");
   if (email && !EMAIL.test(email)) throw new Invalid("bad email", "email");
 
   const token = body.turnstileToken;
