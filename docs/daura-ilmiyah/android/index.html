@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Android test · Daura</title>
-  <meta name="description" content="Daura for Android is in testing. Ask to join, or install it from Google Play if you’re already a tester.">
+  <meta name="description" content="Daura for Android is in testing. Join the testers’ group, become a tester, then install it from Google Play.">
   <meta name="theme-color" content="#1f6438">
   <link rel="canonical" href="https://mujassir.com/daura-ilmiyah/android/">
   <link rel="icon" href="../mark.png" type="image/png">
@@ -13,15 +13,13 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mujassir.com/daura-ilmiyah/android/">
   <meta property="og:title" content="Daura for Android: join the test">
-  <meta property="og:description" content="Daura for Android is in testing. Ask to join, or install it from Google Play if you’re already a tester.">
+  <meta property="og:description" content="Daura for Android is in testing. Join the testers’ group, become a tester, then install it from Google Play.">
   <meta property="og:image" content="https://mujassir.com/daura-ilmiyah/icon.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css?v=20261224u">
-  <link rel="stylesheet" href="/support-form/form.css?v=20261224d">
-  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -47,52 +45,37 @@
     <p class="updated">Last updated: December 24, 2026</p>
 
     <p>Daura’s Android app is in testing before its release on Google Play. Testers get it early and for free, and tell us what doesn’t work. You need a phone with Android 10 or later and a 64-bit processor, which most have.</p>
-    <p>Google Play only lets in people we have added, so there are two steps: we add your email, then you join.</p>
+    <p>There are three steps. Do them in order, with the same Google account you use for Google Play on your phone.</p>
 
-    <fieldset class="choices" id="choices">
-      <legend>Have we added you as a tester?</legend>
-      <label><input type="radio" name="tester" value="ask"> Not yet</label>
-      <label><input type="radio" name="tester" value="join"> Yes, I got your email</label>
-      <label><input type="radio" name="tester" value="joined"> I’ve already joined</label>
-    </fieldset>
+    <ol>
+      <li id="ask">
+        <h2>Join the testers’ group</h2>
+        <p>Sign in to Google Groups and tap <strong>Join group</strong>. If it says <strong>Ask to join group</strong>, send the request and wait until we accept it. Google Play only lets in members of this group.</p>
+        <p><a class="btn btn--primary" href="https://groups.google.com/g/mujassir-app-testers" target="_blank" rel="noopener noreferrer">Join the group</a></p>
+      </li>
+      <li id="join">
+        <h2>Become a tester</h2>
+        <p>Open the test page and tap <strong>Become a tester</strong>.</p>
+        <p><a class="btn btn--primary" href="https://play.google.com/apps/testing/com.mujassir.daura" target="_blank" rel="noopener noreferrer">Open the test page</a></p>
+      </li>
+      <li id="joined">
+        <h2>Install Daura</h2>
+        <p>Get it from Google Play. Updates come the same way.</p>
+        <p><a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.mujassir.daura" target="_blank" rel="noopener noreferrer">Get it from Google Play</a></p>
+      </li>
+    </ol>
 
-    <div class="choice" id="ask">
-      <h2>Ask to join</h2>
-      <p>Send us the email address of the Google account you use on your phone. We’ll email you when you’ve been added.</p>
-      <noscript><p>The form needs JavaScript. Turn it on, or write to <a href="mailto:support@mujassir.com">support@mujassir.com</a> from that address.</p></noscript>
-      <section class="support-form" data-app="daura-ilmiyah" data-kind="tester" data-note="For adults. For a child, a parent or guardian should join with their own account." hidden></section>
-    </div>
-
-    <div class="choice" id="join">
-      <h2>Join and install</h2>
-      <p>Use the Google account you sent us for both steps.</p>
-      <ol>
-        <li>
-          <p>Open the test page and tap <strong>Become a tester</strong>.</p>
-          <p><a class="btn btn--primary" id="test-link" href="https://play.google.com/apps/testing/com.mujassir.daura" target="_blank" rel="noopener noreferrer">Open the test page</a></p>
-        </li>
-        <li>
-          <p>Come back here and install Daura from Google Play.</p>
-          <p><a class="btn btn--ghost" href="https://play.google.com/store/apps/details?id=com.mujassir.daura" target="_blank" rel="noopener noreferrer">Get it from Google Play</a></p>
-        </li>
-      </ol>
-    </div>
-
-    <div class="choice" id="joined">
-      <h2>Install or update Daura</h2>
-      <p>Open Google Play with the account you joined with.</p>
-      <p><a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.mujassir.daura" target="_blank" rel="noopener noreferrer">Get it from Google Play</a></p>
-    </div>
+    <p>Joining the group gives us your Google account’s email address. The test is for adults. For a child, a parent or guardian should join with their own account.</p>
 
     <h2>Good to know</h2>
-    <p class="faq"><strong>Google says the app isn’t available.</strong><br>
-    The page is probably open with another Google account. Switch to the one we added, on the test page and in the Google Play app. If you have only just joined, it can take a few hours to appear.</p>
+    <p class="faq"><strong>Google says the app isn’t available, or the page isn’t found.</strong><br>
+    Check that you have joined the group and become a tester. If you have, the page is probably open with another Google account. Switch to the one you joined with, on the test page and in the Google Play app. If you have only just joined, it can take a few hours to appear.</p>
     <p class="faq"><strong>How long does the test last?</strong><br>
     Please stay in it for at least 14 days, and use the app as you normally would. That helps us get Daura released.</p>
     <p class="faq"><strong>Something doesn’t work.</strong><br>
     That’s what the test is for. Tell us on the <a href="/daura-ilmiyah/support/">support page</a>, and choose Issue.</p>
     <p class="faq"><strong>How do I leave?</strong><br>
-    Open the test page again and choose to leave, then uninstall the app. To have your email removed from our list, write to <a href="mailto:support@mujassir.com">support@mujassir.com</a>. The <a href="/daura-ilmiyah/privacy/">privacy policy</a> says what we keep.</p>
+    Open the test page again and choose to leave, leave the group in Google Groups, then uninstall the app. If you need help, write to <a href="mailto:support@mujassir.com">support@mujassir.com</a>. The <a href="/daura-ilmiyah/privacy/">privacy policy</a> says what we keep.</p>
 
     <p class="back">
       <a class="btn btn--ghost" href="/daura-ilmiyah/">← Back to Daura</a>
@@ -118,29 +101,5 @@
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
   </script>
-  <script>
-    // Google Play can't tell a page who has joined, so it asks, and remembers someone who opened the test page.
-    const KEY = "daura-android-test";
-    const choices = document.getElementById("choices");
-    function show(value) {
-      for (const part of document.querySelectorAll(".choice")) part.classList.toggle("is-chosen", part.id === value);
-      const input = choices.querySelector(`[value="${value}"]`);
-      if (input) input.checked = true;
-    }
-    // Each answer has its own address to share: #ask, #join and #joined.
-    const linked = () => ["ask", "join", "joined"].find((value) => location.hash === `#${value}`);
-    choices.addEventListener("change", (event) => {
-      show(event.target.value);
-      history.replaceState(null, "", `#${event.target.value}`);
-    });
-    window.addEventListener("hashchange", () => { if (linked()) show(linked()); });
-    document.getElementById("test-link").addEventListener("click", () => {
-      try { localStorage.setItem(KEY, "joined"); } catch {}
-    });
-    let known = "";
-    try { known = localStorage.getItem(KEY) ?? ""; } catch {}
-    show(linked() ?? known);
-  </script>
-  <script src="/support-form/form.js?v=20261224g" defer></script>
 </body>
 </html>
