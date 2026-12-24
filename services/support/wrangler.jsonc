@@ -1,0 +1,51 @@
+{
+  // Support requests from the app support pages. See README.md.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "app-support",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  // Errors only. Never log what people write.
+  "observability": { "enabled": true, "logs": { "invocation_logs": false } },
+  // Every 15 minutes: requests that did not reach GitHub. Daily: requests older than 12 months.
+  "triggers": { "crons": ["*/15 * * * *", "41 3 * * *"] },
+  "dev": { "port": 8788 },
+  "d1_databases": [{ "binding": "DB", "database_name": "app-support-local", "migrations_dir": "migrations" }],
+  "ratelimits": [{ "name": "SEND_LIMIT", "namespace_id": "8101", "simple": { "limit": 5, "period": 60 } }],
+  // Local: TURNSTILE_SECRET comes from .dev.vars (see README.md).
+  "vars": {
+    "ALLOWED_ORIGINS": "http://localhost:8080,http://127.0.0.1:8080",
+    // Empty only where Turnstile's test keys are used: they answer for another hostname.
+    "TURNSTILE_HOSTNAMES": "",
+    "INBOX_REPO": "mujassir/support-inbox",
+    "TEST_REQUESTS": "true"
+  },
+  "env": {
+    "staging": {
+      "name": "app-support-staging",
+      "workers_dev": false,
+      "routes": [{ "pattern": "support-api-staging.mujassir.com", "custom_domain": true }],
+      // Add "database_id" from: npx wrangler d1 create app-support-staging
+      "d1_databases": [{ "binding": "DB", "database_name": "app-support-staging", "migrations_dir": "migrations" }],
+      "ratelimits": [{ "name": "SEND_LIMIT", "namespace_id": "8111", "simple": { "limit": 5, "period": 60 } }],
+      "vars": {
+        "ALLOWED_ORIGINS": "http://localhost:8080,http://127.0.0.1:8080",
+        "TURNSTILE_HOSTNAMES": "localhost,127.0.0.1",
+        "INBOX_REPO": "mujassir/support-inbox",
+        "TEST_REQUESTS": "true"
+      }
+    },
+    "production": {
+      "name": "app-support",
+      "workers_dev": false,
+      "routes": [{ "pattern": "support-api.mujassir.com", "custom_domain": true }],
+      "d1_databases": [{ "binding": "DB", "database_name": "app-support-production", "database_id": "82601897-e034-43e4-9793-c7c560beec20", "migrations_dir": "migrations" }],
+      "ratelimits": [{ "name": "SEND_LIMIT", "namespace_id": "8121", "simple": { "limit": 5, "period": 60 } }],
+      "vars": {
+        "ALLOWED_ORIGINS": "https://mujassir.com",
+        "TURNSTILE_HOSTNAMES": "mujassir.com",
+        "INBOX_REPO": "mujassir/support-inbox",
+        "TEST_REQUESTS": "false"
+      }
+    }
+  }
+}

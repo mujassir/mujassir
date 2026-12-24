@@ -1,0 +1,229 @@
+// The support form, shared by every app's support page. Each page has:
+//   <section class="support-form" data-app="runcheck" hidden><h2>Send a message</h2></section>
+// The service is in services/support. It stays hidden until SITE_KEY is filled in, and without
+// JavaScript, so the page's other contact links must always work by themselves.
+(() => {
+  // Turnstile's public site key, from the Cloudflare dashboard. Not a secret.
+  const SITE_KEY = "0x4AAAAAAG_mGOjYp3cNS55d";
+  const LOCAL = ["localhost", "127.0.0.1"].includes(location.hostname);
+  const API = LOCAL ? "http://127.0.0.1:8788" : "https://support-api.mujassir.com";
+  // Turnstile's published test key, which always passes.
+  const KEY = LOCAL ? "1x00000000000000000000AA" : SITE_KEY;
+
+  const section = document.querySelector(".support-form[data-app]");
+  if (!section || !KEY) return;
+
+  const form = document.createElement("form");
+  form.noValidate = true;
+  form.innerHTML = `
+    <p class="sf-hint">Your message goes privately to the developer. Fields marked * are required.</p>
+    <p class="sf-hint sf-note" hidden></p>
+    <div class="sf-field">
+      <label for="sf-name">Name *</label>
+      <input id="sf-name" name="name" autocomplete="name" maxlength="80" required aria-describedby="sf-name-error">
+      <p class="sf-error" id="sf-name-error"></p>
+    </div>
+    <div class="sf-field">
+      <label for="sf-email">Email</label>
+      <input id="sf-email" name="email" type="email" autocomplete="email" maxlength="254" aria-describedby="sf-email-hint sf-email-error">
+      <p class="sf-hint" id="sf-email-hint">Optional, but without it we can’t reply.</p>
+      <p class="sf-error" id="sf-email-error"></p>
+    </div>
+    <fieldset class="sf-field sf-types">
+      <legend>What is it about? *</legend>
+      <label><input type="radio" name="type" value="question" checked> Question</label>
+      <label><input type="radio" name="type" value="issue"> Issue</label>
+      <label><input type="radio" name="type" value="idea"> Idea</label>
+    </fieldset>
+    <div class="sf-field">
+      <label for="sf-message">Message *</label>
+      <textarea id="sf-message" name="message" rows="6" maxlength="4000" required aria-describedby="sf-message-error"></textarea>
+      <p class="sf-error" id="sf-message-error"></p>
+    </div>
+    <div class="sf-field" data-only="issue" hidden>
+      <label for="sf-device">Device and app version</label>
+      <input id="sf-device" name="device" maxlength="200" aria-describedby="sf-device-hint">
+      <p class="sf-hint" id="sf-device-hint">Optional. For example: iPhone 16, iOS 26, version 1.4.</p>
+    </div>
+    <div class="sf-check"></div>
+    <p class="sf-error sf-failed" role="alert"></p>
+    <button class="btn btn--primary" type="submit">Send</button>
+    <p class="sf-hint">See the <a href="../privacy/">privacy policy</a> for what we keep and for how long.</p>`;
+  const done = document.createElement("div");
+  done.className = "sf-done";
+  done.tabIndex = -1;
+  done.hidden = true;
+  section.append(form, done);
+  section.hidden = false;
+
+  const $ = (selector) => form.querySelector(selector);
+  const failed = $(".sf-failed");
+  const button = $("button");
+  if (section.dataset.note) {
+    $(".sf-note").textContent = section.dataset.note;
+    $(".sf-note").hidden = false;
+  }
+
+  // One ID per message, so that sending again after a lost answer saves it once.
+  let id = newId();
+  let widget;
+  let token = "";
+  let waiting = [];
+
+  function newId() {
+    const b = crypto.getRandomValues(new Uint8Array(16));
+    b[6] = (b[6] & 15) | 64;
+    b[8] = (b[8] & 63) | 128;
+    return [...b].map((x) => x.toString(16).padStart(2, "0")).join("").replace(/^(.{8})(.{4})(.{4})(.{4})/, "$1-$2-$3-$4-");
+  }
+
+  // Turnstile loads only once someone starts on the form, not for everyone reading the page.
+  let loading;
+  function loadCheck() {
+    loading ??= new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+      // Not turnstile.ready(): it refuses scripts added this way. Once loaded, it is ready.
+      script.onload = resolve;
+      script.onerror = () => {
+        script.remove();
+        loading = undefined;
+        reject(new Error("check did not load"));
+      };
+      document.head.append(script);
+    }).then(() => {
+      widget = window.turnstile.render($(".sf-check"), {
+        sitekey: KEY,
+        action: "support",
+        appearance: "interaction-only",
+        callback: (value) => {
+          token = value;
+          waiting.forEach(({ resolve }) => resolve(value));
+          waiting = [];
+        },
+        "expired-callback": () => (token = ""),
+        "error-callback": () => {
+          waiting.forEach(({ reject }) => reject(new Error("check failed")));
+          waiting = [];
+          return true;
+        },
+      });
+    });
+    return loading;
+  }
+  form.addEventListener("focusin", () => loadCheck().catch(() => {}), { once: true });
+
+  async function getToken() {
+    await loadCheck();
+    if (token) return token;
+    return new Promise((resolve, reject) => {
+      waiting.push({ resolve, reject });
+      // Long enough for someone to complete a check by hand.
+      setTimeout(() => reject(new Error("check timed out")), 60_000);
+    });
+  }
+
+  function newToken() {
+    token = "";
+    if (widget !== undefined) window.turnstile.reset(widget);
+  }
+
+  form.addEventListener("change", (event) => {
+    if (event.target.name === "type") $("[data-only]").hidden = event.target.value !== "issue";
+  });
+
+  function showError(name, text) {
+    const field = form.elements[name];
+    $(`#sf-${name}-error`).textContent = text;
+    if (text) field.setAttribute("aria-invalid", "true");
+    else field.removeAttribute("aria-invalid");
+  }
+
+  const PROBLEMS = {
+    name: "Enter your name.",
+    email: "Check the email address, or leave it empty.",
+    message: "Write at least 10 characters.",
+  };
+
+  /** Shows what needs correcting; true when nothing does. */
+  function check() {
+    const wrong = {
+      name: !form.elements.name.value.trim(),
+      email: Boolean(form.elements.email.value.trim()) && !form.elements.email.validity.valid,
+      message: form.elements.message.value.trim().length < 10,
+    };
+    for (const name of Object.keys(PROBLEMS)) showError(name, wrong[name] ? PROBLEMS[name] : "");
+    const first = Object.keys(PROBLEMS).find((name) => wrong[name]);
+    if (first) form.elements[first].focus();
+    return !first;
+  }
+
+  form.addEventListener("input", (event) => {
+    if (event.target.getAttribute("aria-invalid")) showError(event.target.name, "");
+  });
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (button.disabled) return;
+    failed.textContent = "";
+    if (!check()) return;
+    button.disabled = true;
+    button.textContent = "Sending…";
+    try {
+      const values = Object.fromEntries(new FormData(form));
+      const response = await fetch(`${API}/v1/requests`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          id,
+          app: section.dataset.app,
+          type: values.type,
+          name: values.name,
+          email: values.email,
+          message: values.message,
+          device: values.type === "issue" ? values.device : "",
+          turnstileToken: await getToken(),
+        }),
+        signal: AbortSignal.timeout(30_000),
+      });
+      const answer = await response.json().catch(() => ({}));
+      if (response.ok && answer.reference) return finish(answer.reference, Boolean(values.email.trim()));
+      if (response.status === 400 && PROBLEMS[answer.field]) {
+        showError(answer.field, PROBLEMS[answer.field]);
+        form.elements[answer.field].focus();
+      } else if (response.status === 429) {
+        failed.textContent = "Too many messages were sent in a short time. Wait a minute, then send again.";
+      } else if (response.status === 403) {
+        failed.textContent = "We couldn’t confirm that you’re a person. Send again, or use another way to contact us on this page.";
+      } else {
+        throw new Error("not sent");
+      }
+      newToken();
+    } catch {
+      failed.textContent = "Your message was not sent. Check your connection and send again, or use another way to contact us on this page.";
+      newToken();
+    } finally {
+      button.disabled = false;
+      button.textContent = "Send";
+    }
+  });
+
+  function finish(reference, canReply) {
+    done.innerHTML = `<p><strong>Your message was sent.</strong></p>
+      <p>Your reference is <strong class="sf-reference"></strong>. <span></span></p>
+      <button class="btn btn--ghost" type="button">Send another message</button>`;
+    done.querySelector(".sf-reference").textContent = reference;
+    done.querySelector("span").textContent = canReply ? "We’ll reply by email." : "You didn’t give an email address, so we can’t reply.";
+    done.querySelector("button").addEventListener("click", () => {
+      done.hidden = true;
+      form.hidden = false;
+      form.elements.message.focus();
+    });
+    id = newId();
+    form.elements.message.value = "";
+    newToken();
+    form.hidden = true;
+    done.hidden = false;
+    done.focus();
+  }
+})();

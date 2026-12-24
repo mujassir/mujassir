@@ -1,0 +1,58 @@
+/* The support form. Colours and fonts come from each app's own styles.css. */
+.support-form {
+  --sf-accent: var(--accent-ink, var(--green, #1f5fbf));
+  --sf-error: #b3261e;
+  margin: 2rem 0;
+}
+.support-form [hidden] { display: none !important; }
+.support-form form,
+.support-form .sf-done {
+  padding: clamp(1rem, 4vw, 1.75rem);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--bg-elevated);
+  color: var(--ink);
+}
+.support-form .sf-done:focus { outline: none; }
+.support-form form p,
+.support-form .sf-done p { margin: 0 0 0.75rem; }
+.support-form .sf-field { min-width: 0; margin: 0 0 1.1rem; padding: 0; border: 0; }
+.support-form .sf-field > label,
+.support-form legend { display: block; margin: 0 0 0.35rem; padding: 0; font-weight: 600; }
+.support-form input:not([type="radio"]),
+.support-form textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.7rem 0.85rem;
+  /* Dark enough to see the field's edge. */
+  border: 1px solid color-mix(in srgb, var(--ink) 50%, transparent);
+  border-radius: 10px;
+  background: var(--bg-elevated);
+  color: var(--ink);
+  /* 16px or more: iPhone zooms in on smaller fields. */
+  font: 400 1rem/1.5 var(--font-body);
+}
+.support-form textarea { min-height: 8rem; resize: vertical; }
+.support-form input:focus-visible,
+.support-form textarea:focus-visible,
+.support-form button:focus-visible { outline: 3px solid var(--sf-accent); outline-offset: 2px; }
+.support-form [aria-invalid="true"] { border-color: var(--sf-error) !important; }
+.support-form .sf-types label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  margin-right: 1.25rem;
+  cursor: pointer;
+}
+.support-form .sf-types input { width: 1.15rem; height: 1.15rem; margin: 0; accent-color: var(--sf-accent); }
+.support-form p.sf-hint { margin: 0.35rem 0 0; color: var(--muted); font-size: 0.92rem; }
+.support-form form > p.sf-hint { margin: 0 0 1rem; }
+.support-form form > p.sf-hint:last-child { margin: 1rem 0 0; }
+.support-form p.sf-error { margin: 0.35rem 0 0; color: var(--sf-error); font-size: 0.92rem; font-weight: 600; }
+.support-form p.sf-error:empty { display: none; }
+.support-form p.sf-failed { margin: 0 0 1rem; }
+.support-form .sf-check:not(:empty) { margin: 0 0 1rem; }
+.support-form button { min-height: 44px; font-family: inherit; cursor: pointer; }
+.support-form button:disabled { opacity: 0.65; cursor: default; }

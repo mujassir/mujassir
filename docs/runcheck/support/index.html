@@ -17,6 +17,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css?v=20261126c">
+  <link rel="stylesheet" href="/support-form/form.css?v=20261224">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -42,24 +43,25 @@
 
   <main id="main" class="privacy-page">
     <h1>Support</h1>
-    <p class="updated">Last updated: December 9, 2026</p>
+    <p class="updated">Last updated: December 24, 2026</p>
 
     <p>Need help with RunCheck? This page covers how to get support, how to report a problem, and answers to a few common questions.</p>
 
-    <h2>How to get help</h2>
-    <p>The fastest way to reach the developer is to open an issue on GitHub. Describe what you expected, what happened instead, and which iPhone and iOS version you are on. Screenshots help when something looks wrong on a screen.</p>
+    <section class="support-form" data-app="runcheck" data-note="Please leave out Health data. We don’t need it to help you." hidden>
+      <h2>Send a message</h2>
+    </section>
+
+    <h2>GitHub issues</h2>
+    <p>If you use GitHub, you can also open an issue there. Issues are public, so leave out anything personal. Describe what you expected, what happened instead, and which iPhone and iOS version you are on. Screenshots help when something looks wrong on a screen.</p>
     <p>Open an issue at <a href="https://github.com/mujassir/ios-fitness-app/issues" target="_blank" rel="noopener noreferrer">github.com/mujassir/ios-fitness-app/issues</a>.</p>
 
-    <h2>How to report issues</h2>
+    <h2>What to write about</h2>
     <ul>
       <li>Bugs — unexpected behavior, crashes, or incorrect stats.</li>
       <li>Feature ideas — something you wish RunCheck did.</li>
-      <li>Privacy questions — see the <a href="/runcheck/privacy/">privacy policy</a>, or open an issue if something is unclear.</li>
+      <li>Privacy questions — see the <a href="/runcheck/privacy/">privacy policy</a>, or ask us if something is unclear.</li>
     </ul>
-    <p>Please do not include Health data or other personal information in an issue. RunCheck keeps your data on your iPhone; support does not need your Health records to investigate most problems.</p>
-
-    <h2>Contact</h2>
-    <p>Questions, bug reports, and feedback: <a href="https://github.com/mujassir/ios-fitness-app/issues" target="_blank" rel="noopener noreferrer">github.com/mujassir/ios-fitness-app/issues</a>.</p>
+    <p>Please do not include Health data or other personal information in a message or an issue. RunCheck keeps your data on your iPhone; support does not need your Health records to investigate most problems.</p>
 
     <h2>FAQ</h2>
     <p><strong>Why is my data missing or incomplete?</strong><br>
@@ -101,5 +103,6 @@
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
   </script>
+  <script src="/support-form/form.js?v=20261224" defer></script>
 </body>
 </html>
