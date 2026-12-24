@@ -169,6 +169,9 @@ p { margin: 0; }
 .pill--dark { background: var(--ink); color: var(--bg); }
 .pill--light { background: #fff; color: #1d1a3d; }
 .apple { width: 1.05em; height: 1.05em; flex: none; }
+@media (max-width: 760px) {
+  .topbar__links { gap: 0.9rem; }
+}
 @media (max-width: 720px) {
   .topbar__links { display: none; }
   .pill--dark { margin-left: auto; }
