@@ -56,5 +56,7 @@
 .support-form p.sf-tick { margin: 0 0 0.5rem; font-weight: 600; }
 .support-form p.sf-tick:empty { display: none; }
 .support-form .sf-check:not(:empty) { margin: 0 0 1rem; }
-.support-form button { min-height: 44px; font-family: inherit; cursor: pointer; }
+/* The apps' .btn styles were made for links: a <button> also brings the browser's own border and font. */
+.support-form button { min-height: 48px; font-family: inherit; font-size: 1rem; line-height: 1.2; cursor: pointer; -webkit-appearance: none; appearance: none; }
+.support-form .btn--primary { min-width: 9rem; border: 0; }
 .support-form button:disabled { opacity: 0.65; cursor: default; }

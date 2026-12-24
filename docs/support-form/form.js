@@ -1,7 +1,7 @@
 // The support form, shared by every app's support page. Each page has:
 //   <section class="support-form" data-app="runcheck" hidden><h2>Send a message</h2></section>
 // The service is in services/support. It stays hidden until SITE_KEY is filled in, and without
-// JavaScript, so the page's other contact links must always work by themselves.
+// JavaScript, so each page has a <noscript> note.
 (() => {
   // Turnstile's public site key, from the Cloudflare dashboard. Not a secret.
   const SITE_KEY = "0x4AAAAAAG_mGOjYp3cNS55d";
@@ -219,7 +219,7 @@
       } else if (response.status === 429) {
         failed.textContent = "Too many messages were sent in a short time. Wait a minute, then send again.";
       } else if (response.status === 403) {
-        failed.textContent = "We couldn’t confirm that you’re a person. Send again, or use another way to contact us on this page.";
+        failed.textContent = "We couldn’t confirm that you’re a person. Please send again.";
       } else {
         throw new Error("not sent");
       }
@@ -228,7 +228,7 @@
       failed.textContent =
         error instanceof CheckError
           ? "The check that you’re a person didn’t finish, so your message was not sent. Send again. If you use a VPN or a content blocker, try without it."
-          : "Your message was not sent, because our support service couldn’t be reached. Wait a moment and send again, or use another way to contact us on this page.";
+          : "Your message was not sent, because our support service couldn’t be reached. Your text is still here: wait a moment and send again.";
       newToken();
     } finally {
       button.disabled = false;
