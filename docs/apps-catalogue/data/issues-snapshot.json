@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:44:34Z",
+ "generated_at": "2026-12-24T12:21:08Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
@@ -513,15 +513,15 @@
     {
      "number": 90,
      "title": "Android: lobby after a match is frozen, Start Game and Ready can't be tapped (and the mic can't be turned on)",
-     "state": "open",
+     "state": "closed",
      "html_url": "https://github.com/mujassir/game-stay-low/issues/90",
      "labels": [
       "bug"
      ],
      "milestone": null,
      "created_at": "2026-12-23T20:38:15Z",
-     "closed_at": null,
-     "updated_at": "2026-12-23T20:38:27Z",
+     "closed_at": "2026-12-24T12:05:49Z",
+     "updated_at": "2026-12-24T12:05:50Z",
      "assignees": [],
      "comments": 0
     },
@@ -2101,6 +2101,21 @@
   },
   "mujassir/ios-fitness-app": {
    "issues": [
+    {
+     "number": 49,
+     "title": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc a pretium libero.…",
+     "state": "closed",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/49",
+     "labels": [
+      "question"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-24T11:42:42Z",
+     "closed_at": "2026-12-24T11:50:03Z",
+     "updated_at": "2026-12-24T11:50:03Z",
+     "assignees": [],
+     "comments": 0
+    },
     {
      "number": 48,
      "title": "Riyadh Marathon: race preset, training plan and tracking against the plan",
