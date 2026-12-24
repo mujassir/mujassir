@@ -53,6 +53,8 @@
 .support-form p.sf-error { margin: 0.35rem 0 0; color: var(--sf-error); font-size: 0.92rem; font-weight: 600; }
 .support-form p.sf-error:empty { display: none; }
 .support-form p.sf-failed { margin: 0 0 1rem; }
+.support-form p.sf-tick { margin: 0 0 0.5rem; font-weight: 600; }
+.support-form p.sf-tick:empty { display: none; }
 .support-form .sf-check:not(:empty) { margin: 0 0 1rem; }
 .support-form button { min-height: 44px; font-family: inherit; cursor: pointer; }
 .support-form button:disabled { opacity: 0.65; cursor: default; }

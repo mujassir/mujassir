@@ -45,6 +45,7 @@
       <input id="sf-device" name="device" maxlength="200" aria-describedby="sf-device-hint">
       <p class="sf-hint" id="sf-device-hint">Optional. For example: iPhone 16, iOS 26, version 1.4.</p>
     </div>
+    <p class="sf-tick" role="status"></p>
     <div class="sf-check"></div>
     <p class="sf-error sf-failed" role="alert"></p>
     <button class="btn btn--primary" type="submit">Send</button>
@@ -69,6 +70,11 @@
   let widget;
   let token = "";
   let waiting = [];
+  // Turnstile wants the person to tick its box.
+  let mustTick = false;
+
+  /** Turnstile gave no answer: a different problem from the service being out of reach. */
+  class CheckError extends Error {}
 
   function newId() {
     const b = crypto.getRandomValues(new Uint8Array(16));
@@ -88,7 +94,7 @@
       script.onerror = () => {
         script.remove();
         loading = undefined;
-        reject(new Error("check did not load"));
+        reject(new CheckError("did not load"));
       };
       document.head.append(script);
     }).then(() => {
@@ -98,12 +104,14 @@
         appearance: "interaction-only",
         callback: (value) => {
           token = value;
+          askToTick(false);
           waiting.forEach(({ resolve }) => resolve(value));
           waiting = [];
         },
+        "before-interactive-callback": () => askToTick(true),
         "expired-callback": () => (token = ""),
         "error-callback": () => {
-          waiting.forEach(({ reject }) => reject(new Error("check failed")));
+          waiting.forEach(({ reject }) => reject(new CheckError("failed")));
           waiting = [];
           return true;
         },
@@ -113,18 +121,34 @@
   }
   form.addEventListener("focusin", () => loadCheck().catch(() => {}), { once: true });
 
+  function askToTick(yes) {
+    mustTick = yes;
+    $(".sf-tick").textContent = yes ? "Tick the box below to confirm you’re a person." : "";
+    if (yes && button.disabled) showTick();
+  }
+
+  function showTick() {
+    button.textContent = "Waiting for you to tick the box…";
+    $(".sf-tick").scrollIntoView({ block: "center" });
+  }
+
   async function getToken() {
     await loadCheck();
     if (token) return token;
-    return new Promise((resolve, reject) => {
+    if (mustTick) showTick();
+    const value = await new Promise((resolve, reject) => {
       waiting.push({ resolve, reject });
-      // Long enough for someone to complete a check by hand.
-      setTimeout(() => reject(new Error("check timed out")), 60_000);
+      // By itself it takes seconds; a person needs time to find the box.
+      setTimeout(() => mustTick || reject(new CheckError("timed out")), 20_000);
+      setTimeout(() => reject(new CheckError("timed out")), 180_000);
     });
+    button.textContent = "Sending…";
+    return value;
   }
 
   function newToken() {
     token = "";
+    askToTick(false);
     if (widget !== undefined) window.turnstile.reset(widget);
   }
 
@@ -199,8 +223,11 @@
         throw new Error("not sent");
       }
       newToken();
-    } catch {
-      failed.textContent = "Your message was not sent. Check your connection and send again, or use another way to contact us on this page.";
+    } catch (error) {
+      failed.textContent =
+        error instanceof CheckError
+          ? "The check that you’re a person didn’t finish, so your message was not sent. Send again. If you use a VPN or a content blocker, try without it."
+          : "Your message was not sent, because our support service couldn’t be reached. Wait a moment and send again, or use another way to contact us on this page.";
       newToken();
     } finally {
       button.disabled = false;
