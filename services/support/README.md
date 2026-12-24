@@ -4,7 +4,7 @@ A Cloudflare Worker behind the form on every app's support page (`docs/<app>/sup
 
 1. The form sends a request. The Worker checks it, asks Turnstile whether a person sent it, and saves it in D1.
 2. It opens an issue in the private repository `mujassir/support-inbox`, labelled `app: …` and `type: …`. If GitHub is down, a job tries again every 15 minutes.
-3. Adding the **`publish`** label to an inbox issue raises a public issue in the app's own repository, with only the title and the message. The inbox issue gets a comment with the link. The public issue has no link back.
+3. Adding the **`publish`** label to an inbox issue raises a public issue in the app's own repository, with only the title and the message. Each inbox issue links to that repository. The inbox issue gets a comment with the link. The public issue has no link back.
 4. After 12 months the request is deleted from D1 and its inbox issue is labelled `delete-due`. **Delete those issues by hand.**
 
 Before adding `publish`, edit anything personal out of the title and message. The Worker refuses if it finds an email address there, but it cannot spot names or other details.

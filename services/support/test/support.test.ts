@@ -150,13 +150,13 @@ const rows = async () => (await env.DB.prepare("SELECT * FROM requests ORDER BY 
 
 describe("sending a request", () => {
   it.each([
-    ["runcheck", "RUN"],
-    ["staylow", "STAY"],
-    ["offload", "OFF"],
-    ["cassette", "CAS"],
-    ["daura-ilmiyah", "DAU"],
-    ["cutnweld", "CUT"],
-  ])("saves and files one for %s", async (app, prefix) => {
+    ["runcheck", "RUN", "ios-fitness-app"],
+    ["staylow", "STAY", "game-stay-low"],
+    ["offload", "OFF", "ios-storage-manager"],
+    ["cassette", "CAS", "ios-music-player"],
+    ["daura-ilmiyah", "DAU", "daura-ilmiyah"],
+    ["cutnweld", "CUT", "video-editor"],
+  ])("saves and files one for %s", async (app, prefix, repo) => {
     const answer = await send(form({ app }));
     expect(answer.status).toBe(201);
     expect(answer.body.reference).toMatch(new RegExp(`^${prefix}-\\d{4,}$`));
@@ -167,6 +167,7 @@ describe("sending a request", () => {
     expect(issue.labels).toEqual([`app: ${app}`, "type: issue"]);
     expect(issue.title).toMatch(/Issue: My sleep tab is empty\.$/);
     expect(issue.body).toContain("sam@example.com");
+    expect(issue.body).toContain(`[New issue](https://github.com/mujassir/${repo}/issues/new)`);
     expect(outside.tokensFor).toEqual([{ repositories: ["support-inbox"], permissions: { issues: "write" } }]);
   });
 

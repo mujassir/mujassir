@@ -119,12 +119,20 @@ export function issueFor(row: Row, test: boolean): { title: string; body: string
     `**Name:** ${code(row.name)}`,
     `**Email:** ${row.email ? code(row.email) : "not given, so no reply is possible"}`,
     ...(row.device ? [`**Device:** ${code(row.device)}`] : []),
+    ...repoLinks(row.app),
   ];
   return {
     title: `[${APPS.get(row.app)?.name ?? row.app}] ${type}: ${short}`,
     body: `${lines[0]}\n${lines.slice(1).join("\n")}\n\n${HOW_TO_PUBLISH}\n\n${MESSAGE_HEADING}\n\n${block(row.message)}\n`,
     labels: [`app: ${row.app}`, `type: ${row.type}`, ...(test ? ["test"] : [])],
   };
+}
+
+function repoLinks(key: string): string[] {
+  const app = APPS.get(key);
+  if (!app) return [];
+  const url = `https://github.com/${app.repo}`;
+  return [`**App repo:** [${app.repo}](${url}) · [Issues](${url}/issues) · [New issue](${url}/issues/new)`];
 }
 
 // What people write is shown as code: no @mentions, links, pictures or HTML.
