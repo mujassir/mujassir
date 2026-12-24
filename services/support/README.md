@@ -35,11 +35,10 @@ Serve `docs` on port 8080 to use the form with it: on `localhost` it talks to po
    - Install it on `support-inbox` and the six app repositories in `src/apps.ts`.
    - Note the App ID and generate a private key (a `.pem` file).
 2. **Turnstile** (Cloudflare dashboard): add a widget for `mujassir.com`, mode Managed. Put its site key in `SITE_KEY` in `docs/support-form/form.js`. For staging, add another widget for `localhost`.
-3. **Database**: `npx wrangler d1 create app-support-production`, then add the `database_id` it prints to `wrangler.jsonc`.
-4. **Tables and secrets**:
+3. **Database**: `app-support-production` exists and has its tables. After adding a migration: `npx wrangler d1 migrations apply DB --remote --env production`. For staging, run `npx wrangler d1 create app-support-staging`, add the `database_id` it prints to `wrangler.jsonc`, then apply the migrations with `--env staging`.
+4. **Secrets**, then deploy:
 
 ```bash
-npx wrangler d1 migrations apply DB --remote --env production
 npx wrangler secret put TURNSTILE_SECRET --env production
 npx wrangler secret put GITHUB_APP_ID --env production
 npx wrangler secret put GITHUB_WEBHOOK_SECRET --env production
