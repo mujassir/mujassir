@@ -11,7 +11,8 @@ Before adding `publish`, edit anything personal out of the title and message. Th
 
 | | |
 |---|---|
-| Production | `https://support-api.mujassir.com` |
+| Production, the form | `https://mujassir.com/api/support/requests` |
+| Production, GitHub's webhook | `https://support-api.mujassir.com/v1/github` |
 | Staging | `https://support-api-staging.mujassir.com`. Its issues are labelled `test` and can't be published |
 | Local | `npm run dev` (port 8788) |
 

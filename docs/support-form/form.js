@@ -6,7 +6,8 @@
   // Turnstile's public site key, from the Cloudflare dashboard. Not a secret.
   const SITE_KEY = "0x4AAAAAAG_mGOjYp3cNS55d";
   const LOCAL = ["localhost", "127.0.0.1"].includes(location.hostname);
-  const API = LOCAL ? "http://127.0.0.1:8788" : "https://support-api.mujassir.com";
+  // The service answers under this path on mujassir.com itself (routes in wrangler.jsonc).
+  const API = `${LOCAL ? "http://127.0.0.1:8788" : ""}/api/support/requests`;
   // Turnstile's published test key, which always passes.
   const KEY = LOCAL ? "1x00000000000000000000AA" : SITE_KEY;
 
@@ -195,7 +196,7 @@
     button.textContent = "Sending…";
     try {
       const values = Object.fromEntries(new FormData(form));
-      const response = await fetch(`${API}/v1/requests`, {
+      const response = await fetch(API, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

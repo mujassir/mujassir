@@ -202,6 +202,14 @@ describe("sending a request", () => {
     expect(preflight.headers.get("Access-Control-Allow-Headers")).toBe("Content-Type");
   });
 
+  it("answers on the site's own address too", async () => {
+    const init = { method: "POST", headers: { Origin: ORIGIN }, body: JSON.stringify(form()) };
+    expect((await fetchWorker("/api/support/requests", init)).status).toBe(201);
+    expect((await fetchWorker("/api/support/health", {})).status).toBe(200);
+    expect((await fetchWorker("/api/support/other", {})).status).toBe(404);
+    expect((await fetchWorker("/api/support/requests", { headers: { Origin: ORIGIN } })).status).toBe(405);
+  });
+
   it("offers no way to read requests", async () => {
     expect((await fetchWorker("/v1/requests", { method: "GET", headers: { Origin: ORIGIN } })).status).toBe(405);
     expect((await fetchWorker("/v1/requests/1001", { method: "GET", headers: { Origin: ORIGIN } })).status).toBe(404);

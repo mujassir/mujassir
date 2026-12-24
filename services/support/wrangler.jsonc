@@ -37,7 +37,12 @@
     "production": {
       "name": "app-support",
       "workers_dev": false,
-      "routes": [{ "pattern": "support-api.mujassir.com", "custom_domain": true }],
+      // The form uses the site's own address, so no visitor needs to look up a second one.
+      // GitHub's webhook uses the custom domain.
+      "routes": [
+        { "pattern": "support-api.mujassir.com", "custom_domain": true },
+        { "pattern": "mujassir.com/api/support/*", "zone_name": "mujassir.com" }
+      ],
       "d1_databases": [{ "binding": "DB", "database_name": "app-support-production", "database_id": "82601897-e034-43e4-9793-c7c560beec20", "migrations_dir": "migrations" }],
       "ratelimits": [{ "name": "SEND_LIMIT", "namespace_id": "8121", "simple": { "limit": 5, "period": 60 } }],
       "vars": {

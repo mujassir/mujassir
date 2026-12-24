@@ -8,11 +8,14 @@ import { Invalid, readSubmission } from "./submission";
 import { isRealVisitor } from "./turnstile";
 
 const DAILY = "41 3 * * *";
+/** On mujassir.com itself, the service has only the paths under this. */
+const ON_SITE = "/api/support/";
 
 export default {
   async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
-    const { pathname } = new URL(request.url);
-    if (pathname === "/health") return json({ ok: true });
+    const path = new URL(request.url).pathname;
+    const pathname = path.startsWith(ON_SITE) ? `/v1/${path.slice(ON_SITE.length)}` : path;
+    if (pathname === "/health" || pathname === "/v1/health") return json({ ok: true });
     if (pathname === "/v1/github" && request.method === "POST") return await fromGitHub(request, env, ctx);
     if (pathname !== "/v1/requests") return json({ error: "not found" }, 404);
 
