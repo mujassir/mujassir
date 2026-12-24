@@ -13,7 +13,7 @@ export interface App {
 
 export const APPS: ReadonlyMap<string, App> = new Map([
   ["runcheck", { name: "RunCheck", prefix: "RUN", repo: "mujassir/ios-fitness-app" }],
-  ["staylow", { name: "Stay Low", prefix: "STAY", repo: "mujassir/game-stay-low" }],
+  ["staylow", { name: "Stay Low", prefix: "STAY", repo: "mujassir/game-stay-low", testing: true }],
   ["offload", { name: "Offload", prefix: "OFF", repo: "mujassir/ios-storage-manager" }],
   ["cassette", { name: "Cassette", prefix: "CAS", repo: "mujassir/ios-music-player" }],
   ["daura-ilmiyah", { name: "Daura", prefix: "DAU", repo: "mujassir/daura-ilmiyah", testing: true }],
