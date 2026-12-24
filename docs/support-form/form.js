@@ -4,7 +4,7 @@
 // JavaScript, so the page's other contact links must always work by themselves.
 (() => {
   // Turnstile's public site key, from the Cloudflare dashboard. Not a secret.
-  const SITE_KEY = "";
+  const SITE_KEY = "0x4AAAAAAG_mGOjYp3cNS55d";
   const LOCAL = ["localhost", "127.0.0.1"].includes(location.hostname);
   const API = LOCAL ? "http://127.0.0.1:8788" : "https://support-api.mujassir.com";
   // Turnstile's published test key, which always passes.
