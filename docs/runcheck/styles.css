@@ -792,3 +792,52 @@ a {
     transform: none;
   }
 }
+
+/* Phones: the name and the button on one row, the links on the next. */
+@media (max-width: 520px) {
+  .site-header__inner {
+    position: relative;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    padding: 0.75rem 1.25rem 0.5rem;
+  }
+
+  .site-header .brand {
+    display: flex;
+    align-items: center;
+    min-height: 2.5rem;
+    white-space: nowrap;
+  }
+
+  .site-header nav {
+    flex-basis: 100%;
+  }
+
+  .nav-links {
+    gap: 1.25rem;
+  }
+
+  .nav-links a:not(.btn) {
+    display: block;
+    padding: 0.4rem 0;
+  }
+
+  .nav-links li:has(> .btn) {
+    position: absolute;
+    top: 0.75rem;
+    right: 1.25rem;
+    display: flex;
+    align-items: center;
+    height: 2.5rem;
+  }
+
+  .nav-links .btn {
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 350px) {
+  .nav-links .apple-icon {
+    display: none;
+  }
+}
