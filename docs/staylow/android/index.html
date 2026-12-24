@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Android test · Stay Low</title>
-  <meta name="description" content="Stay Low for Android is in testing. Ask to join, or install it from Google Play if you’re already a tester.">
+  <meta name="description" content="Stay Low for Android is in testing. Join the testers’ group, become a tester, then install it from Google Play.">
   <meta name="theme-color" content="#ece8ff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#14112b" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://mujassir.com/staylow/android/">
@@ -13,15 +13,13 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mujassir.com/staylow/android/">
   <meta property="og:title" content="Stay Low for Android: join the test">
-  <meta property="og:description" content="Stay Low for Android is in testing. Ask to join, or install it from Google Play if you’re already a tester.">
+  <meta property="og:description" content="Stay Low for Android is in testing. Join the testers’ group, become a tester, then install it from Google Play.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../site.css?v=20261224b">
-  <link rel="stylesheet" href="/support-form/form.css?v=20261224d">
-  <link rel="stylesheet" href="android.css?v=20261224a">
-  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="android.css?v=20261224b">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -68,39 +66,27 @@
 
     <section class="section section--tint" id="test" aria-label="Join the test">
       <div class="join">
-        <fieldset class="choices" id="choices">
-          <legend>are you on the list?</legend>
-          <label><input type="radio" name="tester" value="ask"> Not yet</label>
-          <label><input type="radio" name="tester" value="join"> Yes, I got your email</label>
-          <label><input type="radio" name="tester" value="joined"> I’ve already joined</label>
-        </fieldset>
-
-        <div class="card card--big choice" id="ask">
-          <h2>ask to join.</h2>
-          <p>Google Play only lets in people we have added. Send us the email address of the Google account you use on your phone, and we’ll email you when you’re in.</p>
-          <noscript><p>The form needs JavaScript. Turn it on, or write to <a href="mailto:support@mujassir.com">support@mujassir.com</a> from that address.</p></noscript>
-          <section class="support-form" data-app="staylow" data-kind="tester" data-note="For players aged 13 or over." hidden></section>
-        </div>
-
-        <div class="card card--big choice" id="join">
-          <h2>two taps to go.</h2>
-          <p>Use the Google account you sent us for both.</p>
+        <div class="card card--big choice">
+          <h2>three steps to go.</h2>
+          <p>Do them in order, with the same Google account you use for Google Play on your phone.</p>
           <ol class="todo">
-            <li>
-              <p>Open the test page and tap <strong>Become a tester</strong>.</p>
-              <a class="btn btn--go" id="test-link" href="https://play.google.com/apps/testing/com.mujassir.staylow" target="_blank" rel="noopener noreferrer">Open the test page</a>
+            <li id="ask">
+              <h3>Join the testers’ group</h3>
+              <p>Sign in to Google Groups and tap <strong>Join group</strong>. If it says <strong>Ask to join group</strong>, send the request and wait until we accept it. Google Play only lets in members of this group.</p>
+              <a class="btn btn--go" href="https://groups.google.com/g/mujassir-app-testers" target="_blank" rel="noopener noreferrer">Join the group</a>
             </li>
-            <li>
-              <p>Come back here and install Stay Low.</p>
-              <a class="btn btn--soft" href="https://play.google.com/store/apps/details?id=com.mujassir.staylow" target="_blank" rel="noopener noreferrer">Get it from Google Play</a>
+            <li id="join">
+              <h3>Become a tester</h3>
+              <p>Open the test page and tap <strong>Become a tester</strong>.</p>
+              <a class="btn btn--go" href="https://play.google.com/apps/testing/com.mujassir.staylow" target="_blank" rel="noopener noreferrer">Open the test page</a>
+            </li>
+            <li id="joined">
+              <h3>Install Stay Low</h3>
+              <p>Get it from Google Play. Updates come the same way.</p>
+              <a class="btn btn--go" href="https://play.google.com/store/apps/details?id=com.mujassir.staylow" target="_blank" rel="noopener noreferrer">Get it from Google Play</a>
             </li>
           </ol>
-        </div>
-
-        <div class="card card--big choice" id="joined">
-          <h2>you’re in. go play.</h2>
-          <p>Install or update Stay Low in Google Play, with the account you joined with.</p>
-          <a class="btn btn--go" href="https://play.google.com/store/apps/details?id=com.mujassir.staylow" target="_blank" rel="noopener noreferrer">Get it from Google Play</a>
+          <p class="todo__note">Joining the group gives us your Google account’s email address. For players aged 13 or over.</p>
         </div>
       </div>
     </section>
@@ -112,8 +98,8 @@
       </header>
       <div class="faq">
         <details open>
-          <summary>Google says the app isn’t available</summary>
-          <p>The page is probably open with another Google account. Switch to the one we added, on the test page and in the Google Play app. If you have only just joined, it can take a few hours to appear.</p>
+          <summary>Google says the app isn’t available, or the page isn’t found</summary>
+          <p>Check that you have joined the group and become a tester. If you have, the page is probably open with another Google account. Switch to the one you joined with, on the test page and in the Google Play app. If you have only just joined, it can take a few hours to appear.</p>
         </details>
         <details>
           <summary>How long does the test last?</summary>
@@ -125,7 +111,7 @@
         </details>
         <details>
           <summary>How do I leave?</summary>
-          <p>Open the test page again and choose to leave, then uninstall the app. To have your email removed from our list, write to <a href="mailto:support@mujassir.com">support@mujassir.com</a>. The <a href="/staylow/privacy/">privacy policy</a> says what we keep.</p>
+          <p>Open the test page again and choose to leave, leave the group in Google Groups, then uninstall the app. If you need help, write to <a href="mailto:support@mujassir.com">support@mujassir.com</a>. The <a href="/staylow/privacy/">privacy policy</a> says what we keep.</p>
         </details>
       </div>
     </section>
@@ -159,29 +145,5 @@
     </div>
   </footer>
 
-  <script>
-    // Google Play can't tell a page who has joined, so it asks, and remembers someone who opened the test page.
-    const KEY = "staylow-android-test";
-    const choices = document.getElementById("choices");
-    function show(value) {
-      for (const part of document.querySelectorAll(".choice")) part.classList.toggle("is-chosen", part.id === value);
-      const input = choices.querySelector(`[value="${value}"]`);
-      if (input) input.checked = true;
-    }
-    // Each answer has its own address to share: #ask, #join and #joined.
-    const linked = () => ["ask", "join", "joined"].find((value) => location.hash === `#${value}`);
-    choices.addEventListener("change", (event) => {
-      show(event.target.value);
-      history.replaceState(null, "", `#${event.target.value}`);
-    });
-    window.addEventListener("hashchange", () => { if (linked()) show(linked()); });
-    document.getElementById("test-link").addEventListener("click", () => {
-      try { localStorage.setItem(KEY, "joined"); } catch {}
-    });
-    let known = "";
-    try { known = localStorage.getItem(KEY) ?? ""; } catch {}
-    show(linked() ?? known);
-  </script>
-  <script src="/support-form/form.js?v=20261224g" defer></script>
 </body>
 </html>

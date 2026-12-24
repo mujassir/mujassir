@@ -16,36 +16,13 @@
 .hero .phone { width: min(70%, 270px); margin: 0 auto; }
 
 .join { max-width: 680px; margin: 0 auto; }
-.choices { display: grid; gap: 10px; margin: 0 0 24px; padding: 0; border: 0; }
-.choices legend { padding: 0; margin: 0 auto 1.4rem; font: 700 clamp(1.9rem, 5vw, 2.8rem)/1.05 var(--font-display); text-align: center; }
-.choices label {
-  display: flex;
-  align-items: center;
-  gap: 0.8rem;
-  min-height: 60px;
-  padding: 0.8rem 1.25rem;
-  border: 2px solid var(--line);
-  border-radius: 20px;
-  background: var(--surface);
-  box-shadow: 0 5px 0 var(--line);
-  font: 600 1.12rem/1.3 var(--font-display);
-  cursor: pointer;
-}
-.choices label:has(:checked) {
-  border-color: var(--lime-deep);
-  background: color-mix(in srgb, var(--lime) 20%, var(--surface));
-  box-shadow: 0 5px 0 var(--lime-deep);
-}
-.choices label:has(:focus-visible) { outline: 3px solid var(--sky); outline-offset: 3px; }
-.choices input { width: 1.25rem; height: 1.25rem; margin: 0; flex: none; accent-color: var(--lime-deep); }
-.choices input:focus-visible { outline: none; }
-html:not(.js) .choices, .js .choice:not(.is-chosen) { display: none; }
-.choice + .choice { margin-top: 24px; }
 .choice h2 { font-size: clamp(1.8rem, 4.5vw, 2.4rem); margin-bottom: 0.7rem; }
 .choice .btn { margin: 0.9rem 0 6px; }
 .choice a:not(.btn) { color: var(--accent-ink); font-weight: 700; }
 .todo { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; gap: 1.4rem; counter-reset: todo; }
 .todo li { position: relative; padding-left: 58px; counter-increment: todo; }
+.todo h3 { margin: 0 0 0.4rem; }
+.todo__note { margin-top: 1.4rem; }
 .todo li::before {
   content: counter(todo);
   position: absolute;
@@ -62,13 +39,6 @@ html:not(.js) .choices, .js .choice:not(.is-chosen) { display: none; }
   font: 700 1.2rem/1 var(--font-display);
 }
 
-/* The form sits in the card already, and takes the home page's buttons. */
-.choice .support-form { margin: 1.3rem 0 0; }
-.choice .support-form form, .choice .support-form .sf-done { padding: 0; border: 0; background: none; }
-.choice .support-form input:not([type="radio"]) { border-radius: 14px; background: var(--surface-2); }
-.choice .support-form .btn--primary, .choice .support-form .btn--ghost { min-height: 54px; border: 0; border-radius: 18px; font-weight: 700; }
-.choice .support-form .btn--primary { background: var(--lime); color: #12230a; box-shadow: 0 6px 0 var(--lime-deep); }
-.choice .support-form .btn--ghost { background: var(--surface-2); color: var(--ink); box-shadow: 0 6px 0 var(--line); }
-@media (prefers-color-scheme: dark) { .support-form { --sf-error: #ff8f88; } .faq a { color: #b98cff; } }
+@media (prefers-color-scheme: dark) { .faq a { color: #b98cff; } }
 
 @media (max-width: 860px) { .wordmark__tag { align-self: center; } }
