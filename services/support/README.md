@@ -1,6 +1,6 @@
 # App support service
 
-A Cloudflare Worker behind the form on every app's support page (`docs/<app>/support/`, form in `docs/support-form/`).
+A Cloudflare Worker behind the form on every app's support page (`docs/<app>/support/`, or `sites/staylow/public/support/`; form in `docs/support-form/`).
 
 1. The form sends a request. The Worker checks it, asks Turnstile whether a person sent it, and saves it in D1.
 2. It opens an issue in the private repository `mujassir/support-inbox`, labelled `app: …` and `type: …`. If GitHub is down, a job tries again every 15 minutes.
@@ -13,7 +13,7 @@ Before adding `publish`, edit anything personal out of the title and message. Th
 
 | | |
 |---|---|
-| Production, the form | `https://mujassir.com/api/support/requests` |
+| Production, the form | `https://mujassir.com/api/support/requests`, and `https://staylow.io/api/support/requests` for Stay Low |
 | Production, GitHub's webhook | `https://support-api.mujassir.com/v1/github` |
 | Staging | `https://support-api-staging.mujassir.com`. Its issues are labelled `test` and can't be published |
 | Local | `npm run dev` (port 8788) |
@@ -37,7 +37,7 @@ Serve `docs` on port 8080 to use the form with it: on `localhost` it talks to po
    - Webhook URL: `https://support-api.mujassir.com/v1/github`, with a long random secret. Subscribe to the event **Issues**.
    - Install it on `support-inbox` and the six app repositories in `src/apps.ts`.
    - Note the App ID and generate a private key (a `.pem` file).
-2. **Turnstile** (Cloudflare dashboard): add a widget for `mujassir.com`, mode Managed. Put its site key in `SITE_KEY` in `docs/support-form/form.js`. For staging, add another widget for `localhost`.
+2. **Turnstile** (Cloudflare dashboard): add a widget for `mujassir.com` and `staylow.io`, mode Managed. Put its site key in `SITE_KEY` in `docs/support-form/form.js`. For staging, add another widget for `localhost`.
 3. **Database**: `app-support-production` exists and has its tables. After adding a migration: `npx wrangler d1 migrations apply DB --remote --env production`. For staging, run `npx wrangler d1 create app-support-staging`, add the `database_id` it prints to `wrangler.jsonc`, then apply the migrations with `--env staging`.
 4. **Secrets**, then deploy:
 

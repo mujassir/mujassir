@@ -1,0 +1,17 @@
+{
+  // staylow.io. See README.md.
+  "name": "staylow-site",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": { "enabled": true, "logs": { "invocation_logs": false } },
+  "assets": { "directory": "public", "binding": "ASSETS", "run_worker_first": true, "not_found_handling": "404-page" },
+  "routes": [
+    { "pattern": "staylow.io", "custom_domain": true },
+    { "pattern": "www.staylow.io", "custom_domain": true },
+    // The old address. Installed apps, both stores and invite links still use it: keep these.
+    { "pattern": "mujassir.com/staylow", "zone_name": "mujassir.com" },
+    { "pattern": "mujassir.com/staylow/*", "zone_name": "mujassir.com" }
+  ]
+}

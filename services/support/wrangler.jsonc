@@ -41,13 +41,14 @@
       // GitHub's webhook uses the custom domain.
       "routes": [
         { "pattern": "support-api.mujassir.com", "custom_domain": true },
-        { "pattern": "mujassir.com/api/support/*", "zone_name": "mujassir.com" }
+        { "pattern": "mujassir.com/api/support/*", "zone_name": "mujassir.com" },
+        { "pattern": "staylow.io/api/support/*", "zone_name": "staylow.io" }
       ],
       "d1_databases": [{ "binding": "DB", "database_name": "app-support-production", "database_id": "82601897-e034-43e4-9793-c7c560beec20", "migrations_dir": "migrations" }],
       "ratelimits": [{ "name": "SEND_LIMIT", "namespace_id": "8121", "simple": { "limit": 5, "period": 60 } }],
       "vars": {
-        "ALLOWED_ORIGINS": "https://mujassir.com",
-        "TURNSTILE_HOSTNAMES": "mujassir.com",
+        "ALLOWED_ORIGINS": "https://mujassir.com,https://staylow.io",
+        "TURNSTILE_HOSTNAMES": "mujassir.com,staylow.io",
         "INBOX_REPO": "mujassir/support-inbox",
         "TEST_REQUESTS": "false"
       }

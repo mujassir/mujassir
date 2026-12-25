@@ -7,7 +7,7 @@
   // Turnstile's public site key, from the Cloudflare dashboard. Not a secret.
   const SITE_KEY = "0x4AAAAAAG_mGOjYp3cNS55d";
   const LOCAL = ["localhost", "127.0.0.1"].includes(location.hostname);
-  // The service answers under this path on mujassir.com itself (routes in wrangler.jsonc).
+  // The service answers under this path on the page's own site (routes in wrangler.jsonc).
   const API = `${LOCAL ? "http://127.0.0.1:8788" : ""}/api/support/requests`;
   // Turnstile's published test key, which always passes.
   const KEY = LOCAL ? "1x00000000000000000000AA" : SITE_KEY;
