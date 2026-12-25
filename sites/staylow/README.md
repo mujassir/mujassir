@@ -6,7 +6,7 @@ Stay Low's website: the pages in `public/`, served by a Cloudflare Worker. Mergi
 npx wrangler deploy
 ```
 
-`mujassir.com/staylow/…` redirects here, with the same page and query. Installed apps, the App Store, Google Play and invite links use that address, so keep the redirect. Invite links open the game through `docs/.well-known/` on mujassir.com, which stays there.
+`mujassir.com/staylow/…` redirects here, with the same page and query. Installed apps, the App Store, Google Play and invite links use that address, so keep the redirect. Invite links open the game through `docs/.well-known/` on mujassir.com, which stays there. `public/.well-known/` here does the same for `staylow.io/join/`, for app versions that ask for that address.
 
 To try it locally: `npx wrangler dev --host localhost`.
 

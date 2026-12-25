@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["KMW97A6XG2.com.mujassir.staylow"],
+        "components": [
+          { "/": "/join", "comment": "Stay Low multiplayer invite" },
+          { "/": "/join/*", "comment": "Stay Low multiplayer invite" }
+        ]
+      }
+    ]
+  }
+}
