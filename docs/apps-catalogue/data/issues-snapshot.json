@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:49:11Z",
+ "generated_at": "2026-12-26T07:52:44Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
@@ -884,6 +884,21 @@
   },
   "mujassir/ios-fitness-app": {
    "issues": [
+    {
+     "number": 50,
+     "title": "Suggestions for specific section of the exercise type running or jogging etc",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/ios-fitness-app/issues/50",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2026-12-26T07:05:33Z",
+     "closed_at": null,
+     "updated_at": "2026-12-26T07:05:33Z",
+     "assignees": [],
+     "comments": 0
+    },
     {
      "number": 49,
      "title": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc a pretium libero.…",
