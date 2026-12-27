@@ -54,7 +54,11 @@
 .is-full .game__tool[data-tool="close"] { display: grid; }
 .is-full .game__panel { inset: 0; border-radius: 22px; }
 .is-full .game__tools { z-index: 3; }
-@media (max-width: 520px) { .is-playing.is-full .game__modes { display: none; } }
+@media (max-width: 520px) {
+  .is-playing.is-full .game__modes { display: none; }
+  .game.is-full.is-playing { padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom); }
+  .is-playing.is-full .game__canvas { border-radius: 0; }
+}
 
 /* The page of its own: /play/ */
 .play-page { height: 100dvh; display: flex; flex-direction: column; background: #14112b; }
@@ -63,5 +67,22 @@
 .play-page .is-playing .game__tool[data-tool="close"] { display: grid !important; }
 .play-bar { flex: none; display: flex; align-items: center; justify-content: space-between; padding: 10px 14px 4px; color: #fff; }
 .play-bar .pill { background: #fff; color: #1b1440; }
+/* Phones: during a run the game has the whole screen. */
+@media (max-width: 520px) { .play-page:has(.is-playing) .play-bar { display: none; } }
+
+/* Wide windows: the game is as tall as the window, and the buttons are in a column on its left.
+   The field is 390 x 640 there (layout() in game.js), so half its width is 30.5% of the height. */
+@media (min-width: 900px) and (min-aspect-ratio: 5/4) {
+  .game.is-full, .play-page { --side: calc(50% - 30.5dvh - 208px); position: relative; }
+  .game.is-full { padding: 0; }
+  .is-full .game__canvas, .is-full .game__panel { border-radius: 0; }
+  .is-full .game__modes { position: absolute; z-index: 3; left: var(--side); top: 50%; width: 180px; margin: 0; padding: 6px; flex-direction: column; border-radius: 24px; transform: translateY(-50%); }
+  .is-full .game__modes button { flex: none; min-height: 48px; border-radius: 18px; }
+  .is-full .game__tools { left: var(--side); right: auto; top: calc(50% + 98px); bottom: auto; grid-auto-flow: column; }
+  .play-bar { display: contents; }
+  .play-bar > * { position: absolute; z-index: 4; left: var(--side); }
+  .play-bar .brand { top: 20px; }
+  .play-bar .pill { bottom: 20px; }
+}
 
 @media (prefers-reduced-motion: reduce) { .game__play { transition: none; } }
