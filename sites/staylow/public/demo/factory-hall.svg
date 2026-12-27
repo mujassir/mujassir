@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="330" viewBox="0 0 152 330">
+<path d="M0 0h152v330h-152z" fill="#E3E6EA"/>
+<path d="M30 34h92v98h-92z" fill="#F3F6F8"/>
+<path d="M30 34v98M53 34v98M76 34v98M99 34v98M122 34v98M30 34h92M30 58h92M30 83h92M30 108h92M30 132h92" fill="none" stroke="#C5CBD3" stroke-width="2"/>
+<path d="M30 132H122L152 252v78H0v-78z" fill="#EDF0F2"/>
+<path d="M53 132h23l-6 198h-62z" fill="#F6F8F9"/>
+<path d="M0 0h152v10h-152z" fill="#C2C8D0"/>
+<path d="M0 0h14v330h-14z" fill="#C2C8D0"/>
+<path d="M138 0h14v330h-14z" fill="#C2C8D0"/>
+<path d="M3 0h3v330h-3z" fill="#D3D8DE"/>
+<path d="M146 0h3v330h-3z" fill="#D3D8DE"/>
+<path d="M14 10l20.67 18l20.67 -18l20.67 18l20.67 -18l20.67 18l20.67 -18" fill="none" stroke="#B4BBC5" stroke-width="3"/>
+<path d="M0 26h152v5h-152z" fill="#B4BBC5"/>
+<path d="M44 30v20" fill="none" stroke="#8A919C" stroke-width="1.5"/>
+<path d="M33 60q1 -10 11 -10t11 10z" fill="#A3AAB4"/>
+<path d="M35 60h18l-2 3h-14z" fill="#FFF4CF"/>
+<path d="M108 30v20" fill="none" stroke="#8A919C" stroke-width="1.5"/>
+<path d="M97 60q1 -10 11 -10t11 10z" fill="#A3AAB4"/>
+<path d="M99 60h18l-2 3h-14z" fill="#FFF4CF"/>
+<path d="M0 296h152v34h-152z" fill="#D5DADF"/>
+<path d="M0 296h152" fill="none" stroke="#BCC3CC" stroke-width="2"/>
+</svg>
