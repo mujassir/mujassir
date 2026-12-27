@@ -11,3 +11,5 @@ npx wrangler deploy
 To try it locally: `npx wrangler dev --host localhost`.
 
 The support form is the shared one: the script is `docs/support-form/` on mujassir.com, and `services/support` answers at `staylow.io/api/support/`.
+
+On Android the App Store buttons go to the Android test page instead: `public/store.js`. When the app is public on Google Play, change the address and words there.

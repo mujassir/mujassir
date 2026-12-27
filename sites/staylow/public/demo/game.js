@@ -1559,7 +1559,8 @@ if (b.left && b.vy >= 0 && b.y + R < b.left.y + 14 && b.x > b.left.x - 24 && b.x
     panel.querySelector("button:not([disabled])")?.focus({ preventScroll: true });
   };
   const hidePanel = () => { panel.hidden = true; panel.innerHTML = ""; };
-  const getApp = { text: "get the full game, free", href: STORE, kind: "store" };
+  const android = window.stayLowAndroid; // store.js
+  const getApp = android ? { text: android.short, href: android.url, kind: "store" } : { text: "get the full game, free", href: STORE, kind: "store" };
   const row = (a, b) => `<li><span>${esc(a)}</span><b>${esc(b)}</b></li>`;
 
   const gameOver = () => {
