@@ -17,21 +17,24 @@
   root.innerHTML = `
     <div class="game${PAGE ? " is-full" : ""}">
       <div class="game__modes" role="group" aria-label="Game">
-        <button type="button" data-game="match" aria-pressed="true">with friends</button>
-        <button type="button" data-game="arcade" aria-pressed="false">arcade</button>
-        <button type="button" data-game="level" aria-pressed="false">levels</button>
+        <button type="button" data-game="match" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="8" cy="9" r="5" fill="#ff8c1f"/><circle cx="17" cy="11" r="4.5" fill="#ff4da8"/><path d="M2.5 19.5h19" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>with friends</button>
+        <button type="button" data-game="arcade" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 16V9" stroke="#9aa0bd" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="6.5" r="4.5" fill="#f0424b"/><path d="M5.5 14.5h13l2 6.5h-17z" fill="currentColor"/></svg>arcade</button>
+        <button type="button" data-game="level" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 21V4" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M7 4l12 4.5L7 13z" fill="#7fd41c"/><path d="M3 21h18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>levels</button>
       </div>
       <div class="game__stage">
         <canvas class="game__canvas" tabindex="0" role="img" aria-label="Stay Low. A ball drops down through rising bars, collecting gold rings, between the red line at the top and the saw at the bottom. Left and right arrow keys move, space fires Burst, X is two times speed, P pauses."></canvas>
         <button type="button" class="game__play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><span>play it now</span></button>
         <div class="game__tools">
-          <button type="button" class="game__tool" data-tool="sound" aria-pressed="false" aria-label="Sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="on" d="M4 9.5v5h3.5L12 19V5L7.5 9.5zM15 9a4 4 0 0 1 0 6m2.3-8.5a8 8 0 0 1 0 11"/><path class="off" d="M4 9.5v5h3.5L12 19V5L7.5 9.5zM16 9.5l5 5m0-5-5 5"/></svg></button>
+          <button type="button" class="game__tool" data-tool="sound" aria-pressed="false" aria-label="Sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="on" d="M4 9.5v5h3.5L12 19V5L7.5 9.5zM15 9a4 4 0 0 1 0 6m2.3-8.5a8 8 0 0 1 0 11"/><path class="off" d="M4 9.5v5h3.5L12 19V5L7.5 9.5zM16 9.5l5 5m0-5-5 5"/></svg><span class="on">sound on</span><span class="off">sound off</span></button>
           <button type="button" class="game__tool" data-tool="full" aria-label="Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
-          <button type="button" class="game__tool" data-tool="close" aria-label="Close the game"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+          <button type="button" class="game__tool" data-tool="close" aria-label="Close the game"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span>close</span></button>
         </div>
         <div class="game__panel" role="group" aria-live="polite" hidden></div>
       </div>
-      <p class="game__cap"></p>
+      <div class="game__info">
+        <p class="game__cap"></p>
+        <p class="game__keys"><span><kbd>←</kbd><kbd>→</kbd> move</span><span><kbd>space</kbd> Burst</span><span><kbd>P</kbd> pause</span></p>
+      </div>
     </div>`;
   const shell = root.firstElementChild;
   const $ = (q) => shell.querySelector(q);
