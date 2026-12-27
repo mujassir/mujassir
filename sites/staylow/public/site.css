@@ -679,3 +679,6 @@ p { margin: 0; }
   .hero__actions { margin-top: 1.2rem; }
 }
 @media (prefers-reduced-motion: reduce) { .talk i { animation: none; transform: scaleY(0.6); } .talk i:nth-child(even) { transform: scaleY(0.9); } }
+/* The demo sits beside the headline on wide screens, below it on phones */
+.hero__try { display: none; }
+@media (max-width: 860px) { .hero .hero__try { display: inline-flex; } }
