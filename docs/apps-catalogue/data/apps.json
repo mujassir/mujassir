@@ -1,6 +1,6 @@
 {
   "_note": "Seed data. App Store status as shown in App Store Connect on 4 Dec 2026 (app list: version and status icon; builds are not shown there). 'version' is the newest version in App Store Connect, 'live' the version on sale. Edits made in the web app are saved in the browser; use Export to save them back to this file.",
-  "updated": "2026-12-30T10:01:16.063Z",
+  "updated": "2026-12-30T11:20:29.188Z",
   "apps": [
     {
       "id": "offload",
@@ -14,7 +14,7 @@
       "minOS": "iOS 26.0",
       "category": "Utilities",
       "description": "Frees iPhone storage by moving videos to cloud storage. File Provider and Home Screen widget extensions.",
-      "devVersion": "1.4.4 (1)",
+      "devVersion": "1.4.5 (1)",
       "appStore": {
         "version": "1.4.1",
         "build": "1",
@@ -77,7 +77,7 @@
       "icon": "icons/offload.png",
       "github": {
         "defaultBranch": "main",
-        "pushedAt": "2026-12-30T09:36:20Z",
+        "pushedAt": "2026-12-30T10:49:40Z",
         "stars": 0,
         "openIssues": 4,
         "archived": false,
@@ -142,7 +142,7 @@
       "mainVersion": "1.1.0 (4)",
       "github": {
         "defaultBranch": "main",
-        "pushedAt": "2026-12-30T09:53:12Z",
+        "pushedAt": "2026-12-30T10:17:01Z",
         "stars": 0,
         "openIssues": 41,
         "archived": false,
@@ -192,7 +192,7 @@
       "mainVersion": "1.2.0 (2)",
       "github": {
         "defaultBranch": "main",
-        "pushedAt": "2026-12-17T21:45:06Z",
+        "pushedAt": "2026-12-30T10:45:16Z",
         "stars": 0,
         "openIssues": 17,
         "archived": false,
@@ -217,7 +217,7 @@
       "minOS": "iOS 18.0",
       "category": "Health & Fitness / Sports",
       "description": "Personal fitness app to track walks and runs, progress and goals. Includes a WidgetKit extension.",
-      "devVersion": "1.6.0 (1)",
+      "devVersion": "1.6.1 (1)",
       "appStore": {
         "version": "1.5.0",
         "build": "2",
@@ -275,7 +275,7 @@
       "mainVersion": "1.4.1 (2)",
       "github": {
         "defaultBranch": "main",
-        "pushedAt": "2026-12-30T09:56:19Z",
+        "pushedAt": "2026-12-30T11:12:04Z",
         "stars": 0,
         "openIssues": 17,
         "archived": false,
