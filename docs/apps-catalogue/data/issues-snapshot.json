@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:01:08Z",
+ "generated_at": "2027-01-01T12:36:15Z",
  "repos": {
   "mujassir/ios-storage-manager": {
    "issues": [
@@ -510,6 +510,21 @@
   },
   "mujassir/game-stay-low": {
    "issues": [
+    {
+     "number": 156,
+     "title": "Idea: weekly titles for how players are doing (On Fire, Deep Diver)",
+     "state": "open",
+     "html_url": "https://github.com/mujassir/game-stay-low/issues/156",
+     "labels": [
+      "enhancement"
+     ],
+     "milestone": null,
+     "created_at": "2027-01-01T12:07:46Z",
+     "closed_at": null,
+     "updated_at": "2027-01-01T12:07:46Z",
+     "assignees": [],
+     "comments": 0
+    },
     {
      "number": 146,
      "title": "Profile pic upload, Merge ranking career or season",
